@@ -6506,3 +6506,4 @@ window.dailyStories = window.dailyStories.filter(story => !nov28StagingStories.s
 window.dailyStories.unshift(...nov28StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 // November 28 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
 // November 28 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
+// November 28 social release authorized after storefront, product-image and permanent-page verification.
