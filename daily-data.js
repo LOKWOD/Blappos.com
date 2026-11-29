@@ -6461,7 +6461,7 @@ const nov28StagingStories = [
     "date": "Nov 28, 2026",
     "place": "New York City",
     "image": "assets/cards/nov28-parade-do-over.jpg",
-    "title": "Macy's Reschedules Thanksgiving With 100 Balloons and 1,000 Clowns",
+    "title": "Macy's Reschedules Thanksgiving With 100 Balloons and 1,000 Clowns","magnetUrl":"https://blappos.printify.me/product/35222183","magnetPrice":"$9.99",
     "facts": "The 100th Macy's Thanksgiving Day Parade rolled through Manhattan on Saturday, November 28, two days after severe weather caused the first postponement in the event's history. The Associated Press reported that the do-over included 100 balloons and 1,000 clowns. Organizers had to deflate the complete balloon lineup, pack it, return it to the parade studio and prepare it all again before the rescheduled start.",
     "why": "A spectacle usually experienced as a few television hours is also a large temporary logistics system: lifting gas, weather limits, street permits, performers, handlers, security and broadcast plans all had to survive a two-day shift. The reported figures describe the parade lineup, not its audience, and 'first postponement' is distinct from the World War II years when the parade was suspended rather than rescheduled.",
     "angle": "The November 28 event, the Associated Press account and postponement-versus-suspension distinction end above. The Blappos interpretation: Thanksgiving was rescheduled for Saturday. The generic balloons, clowns, band, Manhattan street and packing crate are disclosed original AI-generated editorial illustration—not AP photography, a copied parade character, a Macy's logo or a claim that the holiday itself changed dates.",
