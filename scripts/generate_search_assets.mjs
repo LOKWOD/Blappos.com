@@ -50,6 +50,9 @@ function isoDate(story) {
 
 function verificationLink(story) {
   const anchors = {
+    'nov28-indoor-species': 'nov28-indoor-species',
+    'nov28-parade-do-over': 'nov28-parade-do-over',
+    'nov28-cash-pinata': 'nov28-cash-pinata',
     'nov27-narwhal-tusk': 'nov27-narwhal-tusk',
     'nov27-pvc-oil': 'nov27-pvc-oil',
     'nov27-wooden-dj': 'nov27-wooden-dj',
@@ -271,6 +274,9 @@ const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadSto
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
 const topicLinks = {
+  'nov28-indoor-species': ['oct27-spider-sleep', 'nov19-sea-pig-symbiont', 'nov13-inflated-alligator'],
+  'nov28-parade-do-over': ['nov19-liberty-43-seconds', 'sep28-hula-team', 'oct16-scrapple-sculpture'],
+  'nov28-cash-pinata': ['oct26-evidence-detour', 'nov24-drone-shampoo', 'nov10-ai-lion-escape'],
   'nov27-narwhal-tusk': ['nov26-westlothiana-xray', 'oct27-earwax-barrier', 'nov19-sea-pig-symbiont'],
   'nov27-pvc-oil': ['nov15-mylar-moon', 'nov24-purple-highway', 'sep20-turf-heat'],
   'nov27-wooden-dj': ['oct19-cube-robot', 'nov5-two-tool-beak', 'oct26-prosthetic-sense'],
@@ -281,7 +287,7 @@ const topicLinks = {
   'nov25-donkey-tail': ['nov13-sheep-roper', 'nov11-horses-bus', 'oct25-madrid-sheep-detour'],
   'nov25-positron-tenant': ['nov21-quantum-clock', 'nov24-gravity-message', 'nov18-voyager-light-day'],
   'nov11-sixpence': ['nov26-artifact-dumpster', 'nov25-mario-cib', 'nov21-westminster-sarcophagus'],
-  'nov24-drone-shampoo': ['nov4-flight-path', 'sep13-self-driving-cab', 'sep18-air-traffic-glitch'],
+  'nov24-drone-shampoo': ['nov28-cash-pinata', 'nov4-flight-path', 'sep18-air-traffic-glitch'],
   'nov24-gravity-message': ['nov18-voyager-light-day', 'nov21-quantum-clock', 'nov14-ed138'],
   'nov24-purple-highway': ['nov27-pvc-oil', 'sep20-turf-heat', 'sep26-clean-air'],
   'nov4-flight-path': ['nov24-drone-shampoo', 'nov18-peanut-baggage', 'sep18-air-traffic-glitch'],
@@ -295,8 +301,8 @@ const topicLinks = {
   'nov21-westminster-sarcophagus': ['nov26-artifact-dumpster', 'nov11-sixpence', 'nov17-owl-frog-bones'],
   'nov21-quantum-clock': ['nov25-positron-tenant', 'nov18-voyager-light-day', 'nov14-ed138'],
   'nov21-sea-lion-patio': ['oct23-lionfish-tasting', 'nov16-red-crab-commute', 'oct8-water-mammal'],
-  'nov19-liberty-43-seconds': ['sep30-fire-handstand', 'sep28-hula-team', 'oct16-scrapple-sculpture'],
-  'nov19-sea-pig-symbiont': ['nov23-virus-shell-game', 'nov22-jonathan-genome', 'nov15-metal-potatoes'],
+  'nov19-liberty-43-seconds': ['nov28-parade-do-over', 'sep30-fire-handstand', 'sep28-hula-team'],
+  'nov19-sea-pig-symbiont': ['nov28-indoor-species', 'nov23-virus-shell-game', 'nov22-jonathan-genome'],
   'nov19-manhole-dog': ['sep22-storm-drain-dogs', 'nov13-sheep-roper', 'nov15-mcnugget-monkey'],
   'sep30-fire-handstand': ['nov19-liberty-43-seconds', 'sep28-hula-team', 'oct27-knuckle-handstand'],
   'sep22-storm-drain-dogs': ['nov19-manhole-dog', 'nov13-sheep-roper', 'sep9-recliner-dog'],
@@ -472,7 +478,7 @@ fs.writeFileSync(indexPath, homepage);
 const urls = [
   { loc: `${origin}/`, lastmod: stories.map(isoDate).sort().at(-1) || '2026-01-01' },
   { loc: `${origin}/standards/`, lastmod: '2026-09-17' },
-  { loc: `${origin}/verification/`, lastmod: '2026-11-27' },
+  { loc: `${origin}/verification/`, lastmod: '2026-11-29' },
   { loc: `${origin}/merch/`, lastmod: '2026-09-24' },
   ...stories.map(story => ({ loc: `${origin}/stories/${story.id}/`, lastmod: isoDate(story) }))
 ];

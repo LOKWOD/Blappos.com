@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-11-29 — November 28 dataset, event and incident matrix
+
+### NC State indoor-ecology research and communications team
+- Target: Bradley Allf, Rob Dunn and the communications staff responsible for the Never Home Alone data release
+- Route: https://news.ncsu.edu/2026/11/creatures-that-live-in-our-homes/
+- Asset match: https://blappos.com/verification/#nov28-indoor-species
+- Honest angle: A denominator-and-bias digest that links the Ecology paper and open Zenodo records, preserves the 23,782 observations and nearly 2,100 species, and explains why uncontrolled citizen-science effort supports a continental inventory but not a per-home prevalence claim. A correction or resource-share opportunity only if the team considers the summary accurate and useful.
+
+### Macy's media relations and parade-studio team
+- Target: Communications and operations staff responsible for the 100th Thanksgiving Day Parade do-over
+- Route: https://www.macysinc.com/newsroom/media-assets
+- Asset match: https://blappos.com/verification/#nov28-parade-do-over
+- Honest angle: A postponement-versus-suspension logistics digest that credits the Associated Press, preserves the deflate-pack-return-and-reinflate sequence and distinguishes the 100 balloons and 1,000 clowns from audience figures. No request for preferential access or commercial placement.
+
+### Clackamas County Sheriff's Office public-information team
+- Target: Public-information staff responsible for the Clackamas Town Center incident account and any later case update
+- Route: https://www.clackamas.us/sheriff/contact
+- Asset match: https://blappos.com/verification/#nov28-cash-pinata
+- Honest angle: A report-versus-allegation public-safety digest that preserves the agency's no-shooter, no-shots conclusion, explains the sound-and-crowd sequence and keeps arrest, charge and conviction separate. No outreach has been sent.
+
 ## 2026-11-28 — November 27 structure, conversion and function matrix
 
 ### Paul Scherrer Institute media relations
