@@ -6508,3 +6508,80 @@ window.dailyStories.unshift(...nov28StagingStories.filter(story => story.magnetU
 // November 28 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
 // November 28 social release authorized after storefront, product-image and permanent-page verification.
 // November 28 social retry follows successful Pages deployment 886 and live permanent-page verification.
+
+const nov29StagingStories = [
+  {
+    "id": "nov29-melon-dna",
+    "isoDate": "2026-11-29",
+    "month": "November 2026",
+    "date": "Nov 29, 2026",
+    "place": "Wenzhou, China",
+    "image": "assets/cards/nov29-melon-dna.jpg",
+    "title": "Two Waterlogged Seeds Reveal That Song-Dynasty Melons Had Not Invented Dessert Yet","magnetUrl":"","magnetPrice":"",
+    "facts": "ScienceDaily's November 29 digest revisited a peer-reviewed ancient-DNA study of two melon seeds recovered from waterlogged deposits at Shuomen Gugang, a Song-dynasty port in Wenzhou. The genomes place both seeds in the cultivated East Asian agrestis group. Neither carried the allele associated with orange flesh; the trait analysis supports light-green flesh, a yellow or orange peel in at least one seed and fruit that was probably eaten fresh, as a vegetable or for its seeds rather than as a modern high-sugar dessert melon.",
+    "why": "Ancient DNA can distinguish crop lineages and reconstruct some traits when seed shape alone cannot. The genomes favor a South Asian ancestry for these Song-period melons, but they do not rule out an earlier independent domestication in China, prove a single trade route or show that every medieval melon tasted the same. The PNAS paper and WashU release appeared September 8; November 29 is the selected public-digest clock. The proposed parallel between jade-green fruit and celadon aesthetics is an interpretation, not a genetic measurement of artistic taste.",
+    "angle": "The two genomes, reconstructed traits, route uncertainty and separate publication clocks end above. The Blappos interpretation: the melon had reached the port before it finished inventing dessert. The green melon, two seeds, celadon vessel and harbor are disclosed original AI-generated editorial illustration—not an excavation photograph, copied artifact, literal reconstruction of one fruit or proof that a Song-dynasty diner rejected it for insufficient sugar.",
+    "amazonLinks": [
+      {"title":"Melons for the Passionate Grower","image":"https://m.media-amazon.com/images/P/1579652131.01.LZZZZZZZ.jpg","alt":"Cover of Melons for the Passionate Grower by Amy Goldman","quip":"A richly photographed guide to melon diversity for comparing modern heirlooms with two very old genomes.","salesPriority":5,"url":"https://www.amazon.com/dp/1579652131?tag=blappos-20"},
+      {"title":"The Seed Garden: The Art and Practice of Seed Saving","image":"https://m.media-amazon.com/images/P/0988474913.01.LZZZZZZZ.jpg","alt":"Cover of The Seed Garden from Seed Savers Exchange","quip":"The practical genetics-and-gardening companion for understanding why a seed can carry a crop's history.","salesPriority":5,"url":"https://www.amazon.com/dp/0988474913?tag=blappos-20"},
+      {"title":"OXO Good Grips Melon Baller","image":"https://m.media-amazon.com/images/P/B00004OCM4.01.LZZZZZZZ.jpg","alt":"OXO Good Grips melon baller","quip":"For the modern dessert-melon era, in which the fruit has both sugar and dedicated spherical paperwork.","salesPriority":4,"url":"https://www.amazon.com/dp/B00004OCM4?tag=blappos-20"}
+    ],
+    "source": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+    "sourceName": "Read the November 29 ScienceDaily digest, WashU primary release and PNAS paper",
+    "sourcePublisher": "ScienceDaily / Washington University in St. Louis / PNAS",
+    "xSourcePublisher": "ScienceDaily / WashU",
+    "socialSummary": "Ancient DNA from two Song-dynasty melon seeds places them in an East Asian cultivated lineage and supports pale-green, less-sweet fruit; the genomes favor South Asian ancestry but do not rule out earlier Chinese domestication.",
+    "socialPunchline": "Blappos: The melon reached the port before it finished inventing dessert."
+  },
+  {
+    "id": "nov29-first-souvenirs",
+    "isoDate": "2026-11-29",
+    "month": "November 2026",
+    "date": "Nov 29, 2026",
+    "place": "Israel / Lower Palaeolithic",
+    "image": "assets/cards/nov29-first-souvenirs.jpg",
+    "title": "Researchers Propose That Early Humans Opened the Souvenir Drawer 500,000 Years Ago","magnetUrl":"","magnetPrice":"",
+    "facts": "ScienceDaily highlighted a Tel Aviv University-led review on November 29. The paper synthesizes evidence for unusual objects retained from roughly 500,000 years ago onward: transported colorful pebbles with no identified practical use at Qesem Cave, Sakhnin Valley handaxes shaped around visible fossils or geological patterns, and older patinated tools that were collected, sometimes resharpened and kept with much of their earlier surface intact. The authors call this recurring curation a possible 'souvenir niche.'",
+    "why": "The review connects material culture with research on autobiographical memory and proposes that portable objects could cue personal experiences, help people distinguish lived events from heard or imagined ones and support social trust. It is a testable evolutionary hypothesis, not proof of any individual object's motive: archaeology can show transport, selection and preservation, but it cannot interview the collector. The paper first appeared online October 19; November 29 is the selected digest clock.",
+    "angle": "The archaeological pattern, cognitive proposal and motive boundary end above. The Blappos interpretation: the first souvenir shop had no register, no gift wrap and a 500,000-year returns policy. The hand, striped pebble, fossil-centered handaxe, cave and memory thread are disclosed original AI-generated editorial reconstruction—not a portrait of a specific hominin, a copied artifact, excavation photograph or proof that one object marked one named memory.",
+    "amazonLinks": [
+      {"title":"National Geographic Rock Collection with 200 Gemstones and Minerals","image":"https://m.media-amazon.com/images/P/B07TNNCSJD.01.LZZZZZZZ.jpg","alt":"National Geographic collection of rocks, minerals and gemstones","quip":"A modern, labeled version of the enduring human urge to bring the interesting stone home.","salesPriority":5,"url":"https://www.amazon.com/dp/B07TNNCSJD?tag=blappos-20"},
+      {"title":"National Geographic Break Open 10 Premium Geodes","image":"https://m.media-amazon.com/images/P/B0160JB7IS.01.LZZZZZZZ.jpg","alt":"National Geographic break-open geode kit","quip":"For seeing why a conspicuous geological feature might remain visible at the center of a kept object.","salesPriority":5,"url":"https://www.amazon.com/dp/B0160JB7IS?tag=blappos-20"},
+      {"title":"The Archaeology of Mind","image":"https://m.media-amazon.com/images/P/0393705315.01.LZZZZZZZ.jpg","alt":"Cover of The Archaeology of Mind by Jaak Panksepp and Lucy Biven","quip":"A neuroevolutionary companion for the paper's broader question about objects, memory and the developing self.","salesPriority":4,"url":"https://www.amazon.com/dp/0393705315?tag=blappos-20"}
+    ],
+    "source": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+    "sourceName": "Read the November 29 ScienceDaily digest, Tel Aviv University explanation and peer-reviewed review",
+    "sourcePublisher": "ScienceDaily / Tel Aviv University / Evolutionary Anthropology",
+    "xSourcePublisher": "ScienceDaily / TAU",
+    "socialSummary": "A peer-reviewed synthesis argues that selected pebbles, fossil-centered handaxes and retained older tools are consistent with keepsake collecting from about 500,000 years ago; the memory function is a hypothesis, not a proven motive for every object.",
+    "socialPunchline": "Blappos: The first souvenir shop had a 500,000-year returns policy."
+  },
+  {
+    "id": "nov29-clean-mars-ice",
+    "isoDate": "2026-11-29",
+    "month": "November 2026",
+    "date": "Nov 29, 2026",
+    "place": "North Polar Region, Mars",
+    "image": "assets/cards/nov29-clean-mars-ice.jpg",
+    "title": "Mars' North Pole Turns Out to Be an Ice-Cream Sandwich With Much Less Dirt","magnetUrl":"","magnetPrice":"",
+    "facts": "ScienceDaily's November 29 digest highlighted a University of Washington analysis combining Phoenix lander data with orbital observations and an Earth-tested snow-and-ice reflectance method. The authors estimate that exposed older water ice around Mars' north pole generally contains less than 3% dust by mass, far below some earlier estimates of roughly 25%. Seasonal observations support cleaner ice slabs separated by dustier layers: dusty frost forms in winter and disappears during summer, exposing the older material.",
+    "why": "Dust changes how ice reflects and absorbs sunlight, so revising its abundance changes models of polar stability and the climate record stored in the layers. The result does not mean every Martian ice deposit is 97% pure, prove liquid water or establish present life; it applies to exposed north-polar ice inferred with a revised method. The paper appeared September 8 and UW's release September 29; November 29 is the selected digest clock.",
+    "angle": "The revised dust estimate, seasonal layering and geographic limit end above. The Blappos interpretation: Mars ordered the clean ice and kept the dust as sandwich filling. The polar spiral and ice-sandwich cutaway are disclosed original AI-generated editorial illustration—not spacecraft imagery, a literal core sample, a NASA or ESA graphic or evidence of a habitable pocket.",
+    "amazonLinks": [
+      {"title":"LEGO Technic Mars Crew Exploration Rover","image":"https://m.media-amazon.com/images/P/B0CGY2RW9V.01.LZZZZZZZ.jpg","alt":"LEGO Technic Mars Crew Exploration Rover building set","quip":"A mechanical Mars mission for the desk while the real result comes from lander and orbital reflectance data.","salesPriority":5,"url":"https://www.amazon.com/dp/B0CGY2RW9V?tag=blappos-20"},
+      {"title":"MOVA Mars Self-Rotating Globe","image":"https://m.media-amazon.com/images/P/B00K5VQ71K.01.LZZZZZZZ.jpg","alt":"MOVA self-rotating globe of Mars","quip":"A rotating Red Planet reference for locating the polar cap without confusing artwork for orbital data.","salesPriority":5,"url":"https://www.amazon.com/dp/B00K5VQ71K?tag=blappos-20"},
+      {"title":"The Case for Mars","image":"https://m.media-amazon.com/images/P/145160811X.01.LZZZZZZZ.jpg","alt":"Cover of The Case for Mars by Robert Zubrin","quip":"A classic settlement argument for the longer conversation about why accessible water ice matters.","salesPriority":4,"url":"https://www.amazon.com/dp/145160811X?tag=blappos-20"}
+    ],
+    "source": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+    "sourceName": "Read the November 29 ScienceDaily digest, University of Washington primary release and npj paper",
+    "sourcePublisher": "ScienceDaily / University of Washington / npj Space Exploration",
+    "xSourcePublisher": "ScienceDaily / UW",
+    "socialSummary": "A revised reflectance analysis estimates exposed older ice near Mars' north pole has under 3% dust by mass, versus earlier estimates near 25%, with seasonal dusty frost over cleaner layered ice; it does not describe every Martian deposit.",
+    "socialPunchline": "Blappos: Mars ordered the clean ice and kept the dust as sandwich filling."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !nov29StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...nov29StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// November 29 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
+// November 29 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
