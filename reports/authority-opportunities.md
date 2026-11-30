@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-11-30 — November 29 trait, motive and model matrix
+
+### Washington University in St. Louis archaeology and research communications
+- Target: Xinyi Liu, Susanne Renner, the ancient-melon team and the communications staff responsible for the primary release
+- Route: https://source.washu.edu/2026/09/waterlogged-seeds-reveal-melons-ancient-journey/
+- Asset match: https://blappos.com/verification/#nov29-melon-dna
+- Honest angle: A trait-versus-history digest that links the open PNAS paper, preserves the two genome-coverage values and reconstructed fruit traits, and keeps South Asian ancestry, Chinese domestication and celadon interpretation at their actual confidence levels. A correction or resource-share opportunity only if the team considers the summary accurate and useful.
+
+### Tel Aviv University research communications
+- Target: Yoav Ram, Ran Barkai, Ella Assaf and the communications staff responsible for the keepsake explanation
+- Route: https://english.tau.ac.il/research/early-humans-collect-keepsakes
+- Asset match: https://blappos.com/verification/#nov29-first-souvenirs
+- Honest angle: A direct-pattern-versus-motive reference that links the peer-reviewed review, names the pebbles, fossil-centered handaxes and retained old tools, and clearly labels the “souvenir niche” and autobiographical-memory function as a hypothesis rather than a recovered personal intention.
+
+### University of Washington News and Applied Physics Laboratory
+- Target: Pari Mohan, Aditya Khuller and the science-communications staff responsible for the north-polar-ice release
+- Route: https://www.washington.edu/news/2026/09/29/the-north-pole-of-mars-is-less-dusty-than-scientists-thought/
+- Asset match: https://blappos.com/verification/#nov29-clean-mars-ice
+- Honest angle: A measurement-method-versus-geographic-scope explainer that preserves the under-3%-versus-25% comparison, names Phoenix and orbital observations and refuses to convert a reflectance estimate for exposed north-polar ice into a universal Mars-water or life claim. No outreach has been sent.
+
 ## 2026-11-29 — November 28 dataset, event and incident matrix
 
 ### NC State indoor-ecology research and communications team
