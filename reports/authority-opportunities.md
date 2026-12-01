@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-01 — November 30 object, device and vote matrix
+
+### Maine State Police Public Information Office
+- Target: Public-information staff for the Bomb Team, which handles actual or suspected explosive devices
+- Route: https://www.maine.gov/dps/msp/specialty-units/bomb-explosives-unit
+- Asset match: https://blappos.com/verification/#nov30-blasting-cap
+- Honest angle: A concise public-safety case study that credits the bomb team, explicitly preserves the live-versus-inert uncertainty and turns one detectorist's admitted mistake into a reusable “do not touch, move or test” boundary. No outreach has been sent.
+
+### Princeton Engineering communications
+- Target: The engineering communications team responsible for the 3D biological-neural-network release
+- Route: https://engineering.princeton.edu/news/2026/04/27/new-3d-device-harnesses-living-brain-cells-computing
+- Asset match: https://blappos.com/verification/#nov30-living-neurons
+- Honest angle: A capability matrix that keeps the 70,000-neuron device, six-month observation and pulse-pattern tests visible while declining to upgrade them into sentience, general intelligence or a finished low-energy computer. No outreach has been sent.
+
+### La Garnache town hall
+- Target: Municipal officials maintaining the historic carillon and November 22 consultation record
+- Route: https://www.lagarnache.fr/
+- Asset match: https://blappos.com/verification/#nov30-all-night-bells
+- Honest angle: An English-language vote-and-denominator reference that distinguishes 726 individual chimes from 37 ringing occasions and preserves the 749-of-5,515 turnout rather than flattening the result into “the whole town decided.” No outreach has been sent.
+
 ## 2026-11-30 — November 29 trait, motive and model matrix
 
 ### Washington University in St. Louis archaeology and research communications
