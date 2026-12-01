@@ -467,3 +467,5 @@ if (process.env.BUFFER_CAPTION_PREVIEW === 'true') {
   if (!token) throw new Error('BUFFER_API_KEY is not set');
   await main();
 }
+
+// December 1, 2026: release the verified November 30 edition after live Pages QA.
