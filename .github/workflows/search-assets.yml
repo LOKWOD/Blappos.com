@@ -40,3 +40,5 @@ jobs:
           git commit -m "Update Blappos search pages and sitemap"
           git push
 # December 1, 2026: rebuild after the November 30 magnet purchase gate completed.
+
+# December 2, 2026: rebuild after the December 1 magnet purchase gate completed.
