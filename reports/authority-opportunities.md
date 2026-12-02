@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-02 — December 1 physical-link, material and species-name matrix
+
+### BleepingComputer / Ax Sharma
+- Target: Ax Sharma and the editorial team responsible for the Xerox legacy-domain report
+- Route: https://www.bleepingcomputer.com/contact/
+- Asset match: https://blappos.com/verification/#dec1-xerox-qr
+- Honest angle: A reusable physical-QR lifecycle case study that credits the original report, preserves its unverified-redirect caveat and separates abandoned-domain control from a compromise of Xerox systems. A correction or resource-share opportunity only if the newsroom considers the matrix accurate and useful. No outreach has been sent.
+
+### Hebrew University research communications and the BioPykrete team
+- Target: Ido Braslavsky, the BioPykrete authors and university research communications
+- Route: https://cris.huji.ac.il/en/publications/biomimetic-engineering-of-a-fortified-ice-composite-with-enhanced/
+- Asset match: https://blappos.com/verification/#dec1-super-ice
+- Honest angle: A plain-language measurement-and-readiness digest that links the DOI, preserves the 10× compression and 70× energy-to-failure results and keeps the authors' durability, freeze-thaw, creep and life-cycle requirements attached to the concrete comparison. No outreach has been sent.
+
+### ZooKeys / Pensoft editorial team
+- Target: ZooKeys editors and Pensoft science-communications staff responsible for new-species records
+- Route: https://zookeys.pensoft.net/
+- Asset match: https://blappos.com/verification/#dec1-mud-ghost-spider
+- Honest angle: A taxonomy-versus-folklore reference that links the species DOI, explains the first Thai genus record and unknown mud-covering function, and prevents the memorable Dorotabo name from being repeated as morphology or behavior. No outreach has been sent.
+
 ## 2026-12-01 — November 30 object, device and vote matrix
 
 ### Maine State Police Public Information Office

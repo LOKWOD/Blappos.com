@@ -6664,3 +6664,80 @@ window.dailyStories = window.dailyStories.filter(story => !nov30StagingStories.s
 window.dailyStories.unshift(...nov30StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 // November 30 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
 // November 30 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
+
+const dec1StagingStories = [
+  {
+    "id": "dec1-xerox-qr",
+    "isoDate": "2026-12-01",
+    "month": "December 2026",
+    "date": "Dec 1, 2026",
+    "place": "United Kingdom",
+    "image": "assets/cards/dec1-xerox-qr.jpg",
+    "title": "Xerox Replaces Printer Labels After the Support QR Code Opens an Adult Site",
+    "facts": "BleepingComputer reported on December 1 that Xerox is replacing service labels on certain UK printers after a legacy Arena Group domain referenced by their QR codes expired and was registered by a new owner. The old address now displays Chinese-language adult content. Xerox told the publication the domain is no longer associated with the company, advised affected customers not to scan the legacy codes and began a replacement-label program. BleepingComputer found the changed domain but said it had not independently verified readers' reports that the printed codes themselves redirected there.",
+    "why": "A printed QR code is a permanent sign pointing at a temporary piece of internet infrastructure. If an organization stops controlling the destination but leaves thousands of labels in the field, someone else can inherit the trust built into the sticker. Xerox said this was not a compromise of its systems or accounts, making the episode a domain-lifecycle and physical-asset inventory failure rather than evidence that the printers were hacked.",
+    "angle": "The reported domain history, customer warning, replacement program and verification caveat end above. The Blappos interpretation: the printer did not get hacked; the sticker simply outlived the domain name, which may be the most office-supply way possible to create a cybersecurity meeting. The printer, broken non-scannable code, curtain, unplugged cable and calendar are disclosed original AI-generated editorial illustration—not a Xerox device photograph, a usable QR code, the adult site or proof of any specific customer's redirect.",
+    "amazonLinks": [
+      {"title":"Brother P-touch PT-D210 Label Maker","image":"https://m.media-amazon.com/images/P/B013DG2FNW.01.LZZZZZZZ.jpg","alt":"Brother P-touch PT-D210 label maker with keyboard and display","quip":"A label maker for the replacement-label phase of the physical-link lifecycle, ideally after someone confirms the destination will remain controlled.","salesPriority":5,"url":"https://www.amazon.com/dp/B013DG2FNW?tag=blappos-20"},
+      {"title":"QR Codes For Dummies, Portable Edition","image":"https://m.media-amazon.com/images/P/1118337034.01.LZZZZZZZ.jpg","alt":"Cover of QR Codes For Dummies, Portable Edition","quip":"A compact guide to the squares that can survive on hardware much longer than the domain behind them.","salesPriority":4,"url":"https://www.amazon.com/dp/1118337034?tag=blappos-20"},
+      {"title":"Cybersecurity For Dummies, 2nd Edition","image":"https://m.media-amazon.com/images/P/1119867185.01.LZZZZZZZ.jpg","alt":"Cover of Cybersecurity For Dummies, 2nd Edition","quip":"A broad security reference for the meeting that begins with the sentence: the printer itself was not hacked.","salesPriority":5,"url":"https://www.amazon.com/dp/1119867185?tag=blappos-20"}
+    ],
+    "source": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "sourceName": "Read BleepingComputer's December 1 report and Xerox's response",
+    "sourcePublisher": "BleepingComputer / Xerox",
+    "xSourcePublisher": "BleepingComputer",
+    "socialSummary": "Xerox is replacing service labels on certain UK printers after a legacy QR-code domain expired and began displaying adult content; Xerox says its systems and accounts were not compromised.",
+    "socialPunchline": "Blappos: The QR code needs HR."
+  },
+  {
+    "id": "dec1-super-ice",
+    "isoDate": "2026-12-01",
+    "month": "December 2026",
+    "date": "Dec 1, 2026",
+    "place": "Rehovot, Israel",
+    "image": "assets/cards/dec1-super-ice.jpg",
+    "title": "Scientists Give Ice Plant Crystals and Protein Until It Starts Competing With Concrete",
+    "facts": "A December 1 ScienceDaily digest highlighted Hebrew University researchers' BioPykrete: ice reinforced with cellulose nanocrystals and a chimeric protein engineered to bind both the plant-derived crystals and the ice matrix. In compression and fracture-energy tests, the composite reached about ten times the compressive strength and seventy times the energy-to-failure of standard ice. Its compressive strength approached that of conventional concrete, and it deformed progressively instead of failing with ordinary ice's sudden brittleness.",
+    "why": "The large gain comes from engineering the interface between materials, not merely mixing fiber into ice. The cellulose forms a three-dimensional network that obstructs cracks, while the protein acts as a molecular bridge between that network and the frozen matrix. The peer-reviewed paper calls this a promising proof of concept for cold-region construction—not an infrastructure-ready product—and explicitly says durability, freeze-thaw, creep and life-cycle testing are still required.",
+    "angle": "The composition, measurements, proposed crack mechanism and readiness boundary end above. The Blappos interpretation: humanity looked at frozen water, added plant crystals and protein, and accidentally created a snow fort with a structural engineer. The compression rig, luminous fiber lattice, hardhat and gauge are disclosed original AI-generated editorial illustration—not the researchers' test photograph, a scale diagram, a certified building product or a claim that the pictured readings are data.",
+    "amazonLinks": [
+      {"title":"Tovolo Large King Cube Silicone Ice Mold","image":"https://m.media-amazon.com/images/P/B00395FHRO.01.LZZZZZZZ.jpg","alt":"Tovolo silicone tray for large square ice cubes","quip":"For making ordinary giant cubes that remain decisively outside the construction-material approval process.","salesPriority":5,"url":"https://www.amazon.com/dp/B00395FHRO?tag=blappos-20"},
+      {"title":"Stuff Matters by Mark Miodownik","image":"https://m.media-amazon.com/images/P/0544483944.01.LZZZZZZZ.jpg","alt":"Cover of Stuff Matters by Mark Miodownik","quip":"A materials-science tour for readers wondering why interfaces, structure and failure modes can matter as much as ingredients.","salesPriority":5,"url":"https://www.amazon.com/dp/0544483944?tag=blappos-20"},
+      {"title":"The Ice Book by Camper English","image":"https://m.media-amazon.com/images/P/1684352053.01.LZZZZZZZ.jpg","alt":"Cover of The Ice Book by Camper English","quip":"A practical encyclopedia of ice shapes and techniques from the less load-bearing side of frozen-water engineering.","salesPriority":4,"url":"https://www.amazon.com/dp/1684352053?tag=blappos-20"}
+    ],
+    "source": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "sourceName": "Read ScienceDaily's December 1 digest, the Hebrew University record and the peer-reviewed paper",
+    "sourcePublisher": "ScienceDaily / Hebrew University of Jerusalem / Colloids and Surfaces B",
+    "xSourcePublisher": "Hebrew University / Colloids and Surfaces B",
+    "socialSummary": "Hebrew University researchers reinforced ice with cellulose nanocrystals and a binding protein, producing a lab composite about 10 times stronger in compression and 70 times tougher by energy-to-failure than standard ice.",
+    "socialPunchline": "Blappos: The ice got a building permit."
+  },
+  {
+    "id": "dec1-mud-ghost-spider",
+    "isoDate": "2026-12-01",
+    "month": "December 2026",
+    "date": "Dec 1, 2026",
+    "place": "Phuket, Thailand",
+    "image": "assets/cards/dec1-mud-ghost-spider.jpg",
+    "title": "Thailand Finds a Mud-Coated Spider and Names It After a One-Eyed Ghost",
+    "facts": "Popular Science reported on December 1 that taxonomists described Cryptothele dorotabo, a tiny ground-dwelling spider collected in Thailand and named for Dorotabo, a one-eyed mud ghost from Japanese folklore. The ZooKeys paper makes the species Thailand's first formal record of the genus Cryptothele. Researchers collected 34 specimens in 2018 and later used micro-CT analysis and reproductive anatomy to distinguish the species; adults and juveniles were observed wearing thick layers of soil debris.",
+    "why": "A formal species description turns field specimens into a durable, testable record by documenting the traits that separate the animal from its relatives. The mud covering is real, but researchers said they do not yet know how or why the spiders attach it. The folklore explains the scientific name; it is not evidence that the spider has supernatural behavior, a single eye or any relationship to the Japanese rice-field story beyond the taxonomists' chosen allusion.",
+    "angle": "The specimens, diagnostic work, country record, camouflage observation and unknown function end above. The Blappos interpretation: taxonomy has finally admitted that if a creature crawls out of mud looking haunted, folklore already filed the paperwork. The large spider, Thai rice field and one-eyed ghost reflection are disclosed original AI-generated editorial illustration—not a specimen photograph, a scale rendering, a real Dorotabo sighting or evidence of the mud-covering mechanism.",
+    "amazonLinks": [
+      {"title":"Carson BugView 5x Quick-Release Bug Catcher","image":"https://m.media-amazon.com/images/P/B000JQ5AZK.01.LZZZZZZZ.jpg","alt":"Carson BugView magnifying bug catcher with long handle","quip":"A no-touch viewing tool for household arthropods that have not yet received a peer-reviewed folklore name.","salesPriority":5,"url":"https://www.amazon.com/dp/B000JQ5AZK?tag=blappos-20"},
+      {"title":"National Geographic Kids Ultimate Bugopedia","image":"https://m.media-amazon.com/images/P/1426313764.01.LZZZZZZZ.jpg","alt":"Cover of National Geographic Kids Ultimate Bugopedia","quip":"A richly illustrated starting point for the many small animals whose paperwork is less haunted than this one.","salesPriority":5,"url":"https://www.amazon.com/dp/1426313764?tag=blappos-20"},
+      {"title":"Yokai Attack! The Japanese Monster Survival Guide","image":"https://m.media-amazon.com/images/P/480531219X.01.LZZZZZZZ.jpg","alt":"Cover of Yokai Attack! The Japanese Monster Survival Guide","quip":"A field guide to the folklore category that supplied the spider's one-eyed, mud-rising namesake.","salesPriority":4,"url":"https://www.amazon.com/dp/480531219X?tag=blappos-20"}
+    ],
+    "source": "https://www.popsci.com/environment/spider-named-after-japanese-ghost/",
+    "sourceName": "Read Popular Science's December 1 report and the ZooKeys species description",
+    "sourcePublisher": "Popular Science / ZooKeys / Pensoft",
+    "xSourcePublisher": "Popular Science / ZooKeys",
+    "socialSummary": "Taxonomists described Cryptothele dorotabo, Thailand's first formal record of the mud-coating spider genus, and named it after the one-eyed Dorotabo ghost from Japanese folklore.",
+    "socialPunchline": "Blappos: The ghost has eight legs."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec1StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec1StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 1 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
+// December 1 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
