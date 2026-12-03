@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-03 — December 2 property, count and route matrix
+
+### CBS News / Associated Press Supreme Court team
+- Target: The reporters and editors responsible for the Jouppi forfeiture report
+- Route: https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/
+- Asset match: https://blappos.com/verification/#dec2-plane-six-pack
+- Honest angle: A compact forfeiture-verification reference that links the Court transcript, distinguishes 72 beers aboard from the six-pack minimum-knowledge assumption, identifies Justice Thomas's line as a joke and preserves the undecided argument-stage boundary. A correction or resource-share opportunity only if the newsroom considers the matrix accurate and useful. No outreach has been sent.
+
+### Guinness World Records editorial team
+- Target: The records and editorial staff responsible for the largest-marching-band adjudication
+- Route: https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band
+- Asset match: https://blappos.com/verification/#dec2-largest-marching-band
+- Honest angle: A count-method digest that keeps the 13,919 total attached to its one-mile completion requirement, on-site adjudicator and sensor bibs, rather than repeating the figure as an unqualified crowd estimate. No outreach has been sent.
+
+### KFYR News newsroom
+- Target: The local newsroom responsible for the original Blueberry rescue account
+- Route: https://www.kfyrtv.com/2026/12/01/blueberry-cat-travels-600-miles-accidental-delivery/
+- Asset match: https://blappos.com/verification/#dec2-cat-return
+- Honest angle: A route-and-rescue digest that credits the local account, identifies Belle Fourche and Omaha, preserves the owner–rescue group–veterinarian handoff and avoids turning an accidental hiding place into carrier fault or a safe travel method. No outreach has been sent.
+
 ## 2026-12-02 — December 1 physical-link, material and species-name matrix
 
 ### BleepingComputer / Ax Sharma

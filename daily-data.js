@@ -6741,3 +6741,80 @@ window.dailyStories = window.dailyStories.filter(story => !dec1StagingStories.so
 window.dailyStories.unshift(...dec1StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 // December 1 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
 // December 1 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
+
+const dec2StagingStories = [
+  {
+    "id": "dec2-plane-six-pack",
+    "isoDate": "2026-12-02",
+    "month": "December 2026",
+    "date": "Dec 2, 2026",
+    "place": "Washington, D.C. / Alaska",
+    "image": "assets/cards/dec2-plane-six-pack.jpg",
+    "title": "The Supreme Court Debates Whether Beer Can Cost a Pilot His $95,000 Plane",
+    "facts": "CBS News and the Associated Press reported on December 2 that the U.S. Supreme Court heard Ken Jouppi's challenge to Alaska's forfeiture of a 1969 Cessna valued at about $95,000 after a passenger tried to carry alcohol to a dry village. Seventy-two beers were aboard, but the passenger owned them and Jouppi says he did not know they were there. The trial judge found forfeiture excessive; Alaska's appellate courts reinstated it. During argument, the justices tested how much a court should weigh the abstract seriousness of the offense against the defendant's actual conduct. Justice Clarence Thomas's line about the “most dangerous six-pack in history” was a joke during questioning, not a factual description of the load or the Court's decision.",
+    "why": "The dispute tests the Eighth Amendment's Excessive Fines Clause when the government takes property used in an offense. The transcript shows why the headline needs two numbers: 72 beers were physically on the plane, while the Alaska courts analyzed minimum culpability on the assumption that Jouppi knew about at least the visible six-pack. The justices had not decided the case, and the public record did not resolve exactly how much alcohol Jouppi knew about. December 2 is the selected report clock; oral argument occurred December 1.",
+    "angle": "The aircraft value, alcohol count, ownership, procedural history, unresolved knowledge and argument-stage status end above. The Blappos interpretation: Alaska introduced a baggage fee payable in one whole airplane. The snowy bush plane, six-pack carrier, scale and courthouse are disclosed original AI-generated editorial illustration—not Jouppi's aircraft, evidence from the case, a beer brand, a courtroom image or a prediction of the ruling.",
+    "amazonLinks": [
+      {"title":"Alaska's Bush Pilots","image":"https://m.media-amazon.com/images/P/1467131830.01.LZZZZZZZ.jpg","alt":"Cover of Alaska's Bush Pilots by Rob Stapleton and the Alaska Aviation Museum","quip":"A photographic history of the remote-aircraft tradition behind the very expensive object at the center of the forfeiture case.","salesPriority":5,"url":"https://www.amazon.com/dp/1467131830?tag=blappos-20"},
+      {"title":"Pilot's Handbook of Aeronautical Knowledge","image":"https://m.media-amazon.com/images/P/1510779876.01.LZZZZZZZ.jpg","alt":"Cover of the FAA Pilot's Handbook of Aeronautical Knowledge","quip":"The current FAA reference for the aviation side of a case whose constitutional question begins after the airplane lands.","salesPriority":5,"url":"https://www.amazon.com/dp/1510779876?tag=blappos-20"},
+      {"title":"The Constitution of the United States: Pocket Edition","image":"https://m.media-amazon.com/images/P/0880801441.01.LZZZZZZZ.jpg","alt":"Pocket edition of the United States Constitution and Declaration of Independence","quip":"A pocket-sized route to the Excessive Fines Clause without having to wager a vintage airplane on the reading.","salesPriority":4,"url":"https://www.amazon.com/dp/0880801441?tag=blappos-20"}
+    ],
+    "source": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/",
+    "sourceName": "Read the December 2 CBS News / Associated Press report and the Supreme Court transcript",
+    "sourcePublisher": "CBS News / Associated Press / U.S. Supreme Court",
+    "xSourcePublisher": "CBS News / AP",
+    "socialSummary": "The Supreme Court is considering whether Alaska may forfeit a pilot's roughly $95,000 plane after a passenger carried 72 beers to a dry village; the case remains undecided and the pilot disputes knowing about the alcohol.",
+    "socialPunchline": "Blappos: The baggage fee is one airplane."
+  },
+  {
+    "id": "dec2-largest-marching-band",
+    "isoDate": "2026-12-02",
+    "month": "December 2026",
+    "date": "Dec 2, 2026",
+    "place": "Caracas, Venezuela",
+    "image": "assets/cards/dec2-largest-marching-band.jpg",
+    "title": "Venezuela Puts 13,919 People in One Marching Band and Keeps the Beat",
+    "facts": "Guinness World Records reported on December 2 that 13,919 musicians completed a one-mile parade through Caracas on November 29, setting the record for the largest marching band. More than 310 groups participated, with musicians ranging from age nine to older than 69. A Guinness adjudicator observed the attempt and each participant wore a sensor-equipped bib so the total could be verified. The final count exceeded Japan's previous 12,269-person record by 1,650.",
+    "why": "The record was not simply a crowd estimate. The one-mile route, continuous performance, individual sensor bibs and on-site adjudication supplied the measurement system behind the number. The age range and participation of hundreds of bands also turn a headline-sized total into a logistical achievement involving rehearsal, pacing and coordination. December 2 is Guinness's publication date; the parade itself occurred November 29.",
+    "angle": "The participant total, verification method, route, age range and prior record end above. The Blappos interpretation: at 13,919 musicians, the drum major needs air traffic control. The boulevard, anonymous musicians and traffic paddles are disclosed original AI-generated editorial illustration—not a photograph of the event, a likeness of any participant, a Guinness mark or a literal account of its parade management.",
+    "amazonLinks": [
+      {"title":"Guinness World Records 2027","image":"https://m.media-amazon.com/images/P/1806500256.01.LZZZZZZZ.jpg","alt":"Cover of Guinness World Records 2027","quip":"The current annual reference for crowds whose final headcount requires an adjudicator and thousands of sensor bibs.","salesPriority":5,"url":"https://www.amazon.com/dp/1806500256?tag=blappos-20"},
+      {"title":"Vic Firth Ralph Hardimon Corpsmaster Marching Snare Drumsticks","image":"https://m.media-amazon.com/images/P/B072DWSFR9.01.LZZZZZZZ.jpg","alt":"Pair of Vic Firth Ralph Hardimon Corpsmaster marching snare drumsticks","quip":"Purpose-built marching sticks for the percussion line that still has 13,918 colleagues to coordinate with.","salesPriority":5,"url":"https://www.amazon.com/dp/B072DWSFR9?tag=blappos-20"},
+      {"title":"Korg TM60 Tuner and Metronome","image":"https://m.media-amazon.com/images/P/B078C5HCVP.01.LZZZZZZZ.jpg","alt":"Black Korg TM60 combination tuner and metronome","quip":"A pocket tempo and tuning referee for making one band behave like one band, even before the count reaches five digits.","salesPriority":5,"url":"https://www.amazon.com/dp/B078C5HCVP?tag=blappos-20"}
+    ],
+    "source": "https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band",
+    "sourceName": "Read the December 2 Guinness World Records verification report",
+    "sourcePublisher": "Guinness World Records",
+    "xSourcePublisher": "Guinness World Records",
+    "socialSummary": "Guinness World Records verified 13,919 musicians completing a one-mile Caracas parade, using an on-site adjudicator and sensor bibs to beat the previous largest-marching-band record by 1,650.",
+    "socialPunchline": "Blappos: The drum major needs air traffic control."
+  },
+  {
+    "id": "dec2-cat-return",
+    "isoDate": "2026-12-02",
+    "month": "December 2026",
+    "date": "Dec 2, 2026",
+    "place": "South Dakota → Omaha",
+    "image": "assets/cards/dec2-cat-return.jpg",
+    "title": "A Cat Ships Itself Nearly 600 Miles Inside a Return Box",
+    "facts": "UPI reported on December 2 that Blueberry, a South Dakota cat, hid inside a box being prepared for an Amazon return and was accidentally driven from the Meadow area to a shipping point in Belle Fourche, then transported to Omaha. Shipping workers found the cat, and the owner received a call roughly 24 hours after the box left home. A local rescue group, Khloe's Kat Project, helped coordinate the return trip; an Omaha veterinarian already driving toward Hettinger brought Blueberry home after a journey of nearly 600 miles.",
+    "why": "The episode is funny only because the animal was found alive and safely returned. It also exposes a practical packaging risk: a box left open during preparation can become an unnoticed hiding place for a pet before sealing and drop-off. The reporting does not say the retailer or carrier caused the cat to enter the box, and it does not turn a successful rescue into a safe travel method. KFYR published the first detailed account December 1; December 2 is UPI's selected report clock.",
+    "angle": "The route, discovery, rescue chain, approximate distance and publication clocks end above. The Blappos interpretation: the return reason was “cat included.” The blue-gray cat, plain parcel, conveyor, map and truck are disclosed original AI-generated editorial illustration—not Blueberry's likeness, the actual package or facility, an Amazon or UPS image, or a claim that the cat was processed as merchandise.",
+    "amazonLinks": [
+      {"title":"Cat Amazing Interactive Treat Maze and Puzzle Toy","image":"https://m.media-amazon.com/images/P/B009R3SFBC.01.LZZZZZZZ.jpg","alt":"Cardboard Cat Amazing treat maze and puzzle toy","quip":"A purpose-built cardboard destination for a cat that would otherwise conduct its own unauthorized box logistics.","salesPriority":5,"url":"https://www.amazon.com/dp/B009R3SFBC?tag=blappos-20"},
+      {"title":"Scotch Heavy Duty Shipping Packaging Tape, 6 Rolls","image":"https://m.media-amazon.com/images/P/B000J07BRQ.01.LZZZZZZZ.jpg","alt":"Six rolls of Scotch heavy duty shipping packaging tape","quip":"For sealing returns after the vital preflight inspection confirms that the box contains no whiskers.","salesPriority":5,"url":"https://www.amazon.com/dp/B000J07BRQ?tag=blappos-20"},
+      {"title":"My Cat Likes to Hide in Boxes","image":"https://m.media-amazon.com/images/P/0140502424.01.LZZZZZZZ.jpg","alt":"Cover of My Cat Likes to Hide in Boxes by Eve Sutton","quip":"The children's-book warning label that the shipping box really should have included from the beginning.","salesPriority":4,"url":"https://www.amazon.com/dp/0140502424?tag=blappos-20"}
+    ],
+    "source": "https://www.upi.com/Odd_News/2026/12/02/cat-stows-away-Amazon-package-600-miles/9251796233971/",
+    "sourceName": "Read UPI's December 2 report and KFYR's original local account",
+    "sourcePublisher": "UPI / KFYR",
+    "xSourcePublisher": "UPI / KFYR",
+    "socialSummary": "A South Dakota cat hid in an Amazon return box and traveled nearly 600 miles to Omaha before shipping workers found it; a rescue group and veterinarian helped return the cat home safely.",
+    "socialPunchline": "Blappos: Return reason—cat included."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec2StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec2StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 2 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
+// December 2 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
