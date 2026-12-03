@@ -6773,7 +6773,7 @@ const dec2StagingStories = [
     "date": "Dec 2, 2026",
     "place": "Caracas, Venezuela",
     "image": "assets/cards/dec2-largest-marching-band.png",
-    "title": "Venezuela Puts 13,919 People in One Marching Band and Keeps the Beat",
+    "title": "Venezuela Puts 13,919 People in One Marching Band and Keeps the Beat","magnetUrl":"https://blappos.printify.me/product/35457408","magnetPrice":"$9.99",
     "facts": "Guinness World Records reported on December 2 that 13,919 musicians completed a one-mile parade through Caracas on November 29, setting the record for the largest marching band. More than 310 groups participated, with musicians ranging from age nine to older than 69. A Guinness adjudicator observed the attempt and each participant wore a sensor-equipped bib so the total could be verified. The final count exceeded Japan's previous 12,269-person record by 1,650.",
     "why": "The record was not simply a crowd estimate. The one-mile route, continuous performance, individual sensor bibs and on-site adjudication supplied the measurement system behind the number. The age range and participation of hundreds of bands also turn a headline-sized total into a logistical achievement involving rehearsal, pacing and coordination. December 2 is Guinness's publication date; the parade itself occurred November 29.",
     "angle": "The participant total, verification method, route, age range and prior record end above. The Blappos interpretation: at 13,919 musicians, the drum major needs air traffic control. The boulevard, anonymous musicians and traffic paddles are disclosed original AI-generated editorial illustration—not a photograph of the event, a likeness of any participant, a Guinness mark or a literal account of its parade management.",
