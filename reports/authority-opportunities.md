@@ -2,6 +2,26 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-04 — December 3 identity, classification and certification matrix
+
+### Uri Cantonal Police media office
+- Target: The police communications and investigation staff responsible for the Hüfifirn identification appeal
+- Route: https://www.ur.ch/polizeimeldungen/140008?_display-mode=normal
+- Asset match: https://blappos.com/verification/#dec3-glacier-lost-found
+- Honest angle: A concise English-language identity-boundary digest that links the original appeal, inventories the date-bearing objects and keeps the 1925-to-mid-1950s range separate from the still-unknown name, precise year and cause of death. A correction or resource-share opportunity only if the agency considers the summary accurate and useful. No outreach has been sent.
+
+### American Meteor Society fireball-reporting team
+- Target: The observation staff who maintain the public fireball-report system used in the Oregon reporting
+- Route: https://fireball.amsmeteors.org/members/imo/contact_us/
+- Asset match: https://blappos.com/verification/#dec3-oregon-fireball
+- Honest angle: An observation-versus-classification reference that keeps the witness geography, radar and infrared signals visible while refusing to upgrade meteor and satellite-re-entry hypotheses into a settled identity. No outreach has been sent.
+
+### Guinness World Records editorial team
+- Target: Records staff responsible for the farthest-distance controlling-a-golf-ball-between-two-clubs category
+- Route: https://www.guinnessworldrecords.com/world-records/109947-farthest-distance-travelled-controlling-a-golf-ball-between-two-clubs
+- Asset match: https://blappos.com/verification/#dec3-golf-juggle
+- Honest angle: A category-and-clock digest that preserves the exact 8,000-meter distance, two-club apparatus, Gurugram location and February 2025 attempt date instead of flattening the later certification publicity into a generic five-mile juggling claim. No outreach has been sent.
+
 ## 2026-12-03 — December 2 property, count and route matrix
 
 ### CBS News / Associated Press Supreme Court team
