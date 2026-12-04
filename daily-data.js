@@ -6895,5 +6895,8 @@ const dec3StagingStories = [
 
 window.dailyStories = window.dailyStories.filter(story => !dec3StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec3StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
-// December 3 purchase gate: these stories remain invisible until Printify publishes each exact physical magnet and writes its storefront URL and price into the matching object.
+// December 3 purchase gate cleared: Printify published and linked each exact physical magnet before live-page and social release.
 // December 3 affiliate-card QA: every staged story has exactly three image-verified direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
+
+
+// December 3 social release gate: permanent story pages, exact Printify products, source links, artwork matches, affiliate cards and Buffer scheduling were verified after Pages deployment.
