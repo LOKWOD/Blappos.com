@@ -6960,7 +6960,7 @@ const dec4StagingStories = [
     "date": "Dec 4, 2026",
     "place": "eMalahleni, Mpumalanga, South Africa",
     "image": "assets/cards/dec4-bush-baby-cafe.png",
-    "title": "A Bush Baby Tried the Coffee Shop After Closing",
+    "title": "A Bush Baby Tried the Coffee Shop After Closing","magnetUrl":"https://blappos.printify.me/product/35573020","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "UPI reported on December 4 that security guards at Crescent Centre in eMalahleni's Model Park neighborhood encountered a bush baby repeatedly jumping at the locked front of BemBom Portuguese Café early Tuesday morning. Presidio Security told Witbank News that guards approached the small nocturnal primate, also called a galago, and it ran away. The company said the storefront was not damaged, and a search of the surrounding center did not relocate the animal.",
