@@ -6935,7 +6935,7 @@ const dec4StagingStories = [
     "date": "Dec 4, 2026",
     "place": "Scunthorpe, England",
     "image": "assets/cards/dec4-skydiver-tree.png",
-    "title": "A Skydiver Missed the Landing Zone and Booked a Tree-Level Seat",
+    "title": "A Skydiver Missed the Landing Zone and Booked a Tree-Level Seat","magnetUrl":"https://blappos.printify.me/product/35573011","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "UPI reported on December 4 that Humberside Fire & Rescue dispatched a Scunthorpe crew after a skydiver identified as Cathy missed her intended landing area and became stranded in a tree. Firefighters brought her down safely, and the service said she was not injured. Its social post also included photographs Cathy took from her perch while waiting for the rescue.",
