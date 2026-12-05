@@ -6910,7 +6910,7 @@ const dec4StagingStories = [
     "date": "Dec 4, 2026",
     "place": "Melbourne, Victoria, Australia",
     "image": "assets/cards/dec4-pocket-obscura.png",
-    "title": "Melbourne Put an Entire Film Camera Inside 0.975 Inches",
+    "title": "Melbourne Put an Entire Film Camera Inside 0.975 Inches","magnetUrl":"https://blappos.printify.me/product/35573002","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "UPI and Guinness World Records reported on December 4 that Melbourne visual-arts teacher and librarian Luke Fazekas built the Pocket Obscura, certified as the world's smallest film camera. Guinness measured it at 2.48 by 2.41 by 2.48 centimeters—0.975 by 0.948 by 0.977 inches. The 3D-printed device uses a pinhole instead of a conventional lens, allowing light to form an image on photographic paper held inside. Fazekas said the project took nearly a year of prototyping and exposure testing.",
