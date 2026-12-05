@@ -6900,3 +6900,87 @@ window.dailyStories.unshift(...dec3StagingStories.filter(story => story.magnetUr
 
 
 // December 3 social release gate: permanent story pages, exact Printify products, source links, artwork matches, affiliate cards and Buffer scheduling were verified after Pages deployment.
+
+
+const dec4StagingStories = [
+  {
+    "id": "dec4-pocket-obscura",
+    "isoDate": "2026-12-04",
+    "month": "December 2026",
+    "date": "Dec 4, 2026",
+    "place": "Melbourne, Victoria, Australia",
+    "image": "assets/cards/dec4-pocket-obscura.png",
+    "title": "Melbourne Put an Entire Film Camera Inside 0.975 Inches",
+    "magnetUrl": "",
+    "magnetPrice": "",
+    "facts": "UPI and Guinness World Records reported on December 4 that Melbourne visual-arts teacher and librarian Luke Fazekas built the Pocket Obscura, certified as the world's smallest film camera. Guinness measured it at 2.48 by 2.41 by 2.48 centimeters—0.975 by 0.948 by 0.977 inches. The 3D-printed device uses a pinhole instead of a conventional lens, allowing light to form an image on photographic paper held inside. Fazekas said the project took nearly a year of prototyping and exposure testing.",
+    "why": "The record is about a functioning film camera, not merely a miniature camera-shaped object. Its pinhole, light-tight body and photographic-paper image plane satisfy the practical core of analogue photography at a scale smaller than a paperclip. The measurements and certification come from Guinness; December 4 is the publication clock, while the design and testing unfolded over the preceding year. The sources do not say it accepts a standard film cartridge or works like a digital camera.",
+    "angle": "The dimensions, mechanism, certification and build account end above. The Blappos interpretation: Melbourne invented a camera whose travel case is the paperclip beside it. The tiny camera, workbench, paperclip and city backdrop are disclosed original AI-generated editorial illustration—not a product photograph, Fazekas's likeness, a Guinness mark or a scale-accurate engineering drawing.",
+    "amazonLinks": [
+      {"title":"Pinhole Cameras: A DIY Guide","image":"https://m.media-amazon.com/images/P/156898989X.01.LZZZZZZZ.jpg","alt":"Cover of Pinhole Cameras: A DIY Guide","quip":"A project-by-project guide to making real pinhole images, for builders willing to start slightly larger than 0.975 inches.","salesPriority":5,"url":"https://www.amazon.com/dp/156898989X?tag=blappos-20"},
+      {"title":"The Film Photography Handbook, 3rd Edition","image":"https://m.media-amazon.com/images/P/1681989417.01.LZZZZZZZ.jpg","alt":"Cover of The Film Photography Handbook, 3rd Edition","quip":"An analogue workflow reference covering cameras, exposure, processing and the photographic material inside the record-sized box.","salesPriority":5,"url":"https://www.amazon.com/dp/1681989417?tag=blappos-20"},
+      {"title":"The Camera by Ansel Adams","image":"https://m.media-amazon.com/images/P/0821221841.01.LZZZZZZZ.jpg","alt":"Cover of The Camera by Ansel Adams","quip":"The classic technical volume on camera control, now comically enormous beside the Pocket Obscura.","salesPriority":4,"url":"https://www.amazon.com/dp/0821221841?tag=blappos-20"}
+    ],
+    "source": "https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures",
+    "sourceName": "Read Guinness World Records' December 4 primary feature and UPI's dated report",
+    "sourcePublisher": "Guinness World Records / UPI",
+    "xSourcePublisher": "Guinness / UPI",
+    "socialSummary": "Guinness World Records certified Luke Fazekas's working Pocket Obscura as the smallest film camera: a 0.975-by-0.948-by-0.977-inch 3D-printed pinhole device that records images on photographic paper.",
+    "socialPunchline": "Blappos: The camera bag is now just a paperclip."
+  },
+  {
+    "id": "dec4-skydiver-tree",
+    "isoDate": "2026-12-04",
+    "month": "December 2026",
+    "date": "Dec 4, 2026",
+    "place": "Scunthorpe, England",
+    "image": "assets/cards/dec4-skydiver-tree.png",
+    "title": "A Skydiver Missed the Landing Zone and Booked a Tree-Level Seat",
+    "magnetUrl": "",
+    "magnetPrice": "",
+    "facts": "UPI reported on December 4 that Humberside Fire & Rescue dispatched a Scunthorpe crew after a skydiver identified as Cathy missed her intended landing area and became stranded in a tree. Firefighters brought her down safely, and the service said she was not injured. Its social post also included photographs Cathy took from her perch while waiting for the rescue.",
+    "why": "The unusually cheerful photographs do not erase the technical rescue: a suspended person, canopy and lines in a tree can require trained access and careful disentanglement. The available reporting establishes the agency, responder location, outcome and the skydiver's first name, but it does not supply the tree height, exact incident date, wind conditions or cause of the missed landing. Those details remain outside the safe claim boundary.",
+    "angle": "The reported landing miss, tree, rescue and no-injury outcome end above. The Blappos interpretation: the landing zone did not disappear; it moved vertically. The anonymous skydiver, firefighters, tree and parachute are disclosed original AI-generated editorial illustration—not Cathy, the actual tree, rescue photography, a fire-service vehicle or skydiving instruction.",
+    "amazonLinks": [
+      {"title":"Skydiver's Information Manual 2026","image":"https://m.media-amazon.com/images/P/B0GCG87BPZ.01.LZZZZZZZ.jpg","alt":"Cover of Skydiver's Information Manual 2026","quip":"The current USPA reference for training, equipment and procedures—useful context for why a tree rescue belongs to professionals.","salesPriority":5,"url":"https://www.amazon.com/dp/B0GCG87BPZ?tag=blappos-20"},
+      {"title":"Parachuting: The Skydiver's Handbook","image":"https://m.media-amazon.com/images/P/1568601417.01.LZZZZZZZ.jpg","alt":"Cover of Parachuting: The Skydiver's Handbook","quip":"A broad manual on canopy flight, landings and equipment for readers wondering how the intended field became an oak branch.","salesPriority":5,"url":"https://www.amazon.com/dp/1568601417?tag=blappos-20"},
+      {"title":"Above All Else by Dan Brodsky-Chenfeld","image":"https://m.media-amazon.com/images/P/1510734392.01.LZZZZZZZ.jpg","alt":"Cover of Above All Else","quip":"A champion skydiver's memoir about survival and returning to the sport, paired here with a far gentler no-injury outcome.","salesPriority":4,"url":"https://www.amazon.com/dp/1510734392?tag=blappos-20"}
+    ],
+    "source": "https://www.upi.com/Odd_News/2026/12/04/skydiver-rescued-tree-humberside-england/4091796407923/",
+    "sourceName": "Read UPI's December 4 report and Humberside Fire & Rescue's firsthand account",
+    "sourcePublisher": "UPI / Humberside Fire & Rescue",
+    "xSourcePublisher": "UPI / Humberside Fire",
+    "socialSummary": "Humberside Fire & Rescue said a Scunthorpe crew safely removed a skydiver named Cathy from a tree after she missed her landing area; she was uninjured and took photos while waiting.",
+    "socialPunchline": "Blappos: Landing zone located one level above ground."
+  },
+  {
+    "id": "dec4-bush-baby-cafe",
+    "isoDate": "2026-12-04",
+    "month": "December 2026",
+    "date": "Dec 4, 2026",
+    "place": "eMalahleni, Mpumalanga, South Africa",
+    "image": "assets/cards/dec4-bush-baby-cafe.png",
+    "title": "A Bush Baby Tried the Coffee Shop After Closing",
+    "magnetUrl": "",
+    "magnetPrice": "",
+    "facts": "UPI reported on December 4 that security guards at Crescent Centre in eMalahleni's Model Park neighborhood encountered a bush baby repeatedly jumping at the locked front of BemBom Portuguese Café early Tuesday morning. Presidio Security told Witbank News that guards approached the small nocturnal primate, also called a galago, and it ran away. The company said the storefront was not damaged, and a search of the surrounding center did not relocate the animal.",
+    "why": "The video documents a real wildlife encounter in a developed shopping area, but the security company's attempted-break-in language was an acknowledged joke. Nothing in the reporting proves the galago wanted coffee, understood the door or intended to enter the business. Keeping the observed hopping separate from the human caption matters, especially when amusing wildlife clips travel farther than their local context.",
+    "angle": "The species identification, location, observed behavior and no-damage outcome end above. The Blappos interpretation: the coffee shop was closed, but the customer remained extremely committed to hopping. The galago, café door, moonlit center and sign are disclosed original AI-generated editorial illustration—not the recorded animal, the actual storefront, a security image or evidence of criminal intent.",
+    "amazonLinks": [
+      {"title":"National Audubon Society Field Guide to African Wildlife","image":"https://m.media-amazon.com/images/P/0679432345.01.LZZZZZZZ.jpg","alt":"Cover of the National Audubon Society Field Guide to African Wildlife","quip":"A continent-wide visual reference for identifying the nocturnal visitor without promoting it to fictional café burglar.","salesPriority":5,"url":"https://www.amazon.com/dp/0679432345?tag=blappos-20"},
+      {"title":"The Kingdon Field Guide to African Mammals","image":"https://m.media-amazon.com/images/P/069111692X.01.LZZZZZZZ.jpg","alt":"Cover of The Kingdon Field Guide to African Mammals","quip":"A detailed mammal guide that includes Africa's bush babies among the species behind the enormous nighttime eyes.","salesPriority":5,"url":"https://www.amazon.com/dp/069111692X?tag=blappos-20"},
+      {"title":"First Field Guide to Wildlife of Southern Africa","image":"https://m.media-amazon.com/images/P/1775843971.01.LZZZZZZZ.jpg","alt":"Cover of First Field Guide to Wildlife of Southern Africa","quip":"A compact regional introduction for readers whose late-night wildlife identification currently stops at ‘tiny customer.’","salesPriority":4,"url":"https://www.amazon.com/dp/1775843971?tag=blappos-20"}
+    ],
+    "source": "https://www.upi.com/Odd_News/2026/12/04/safrica-bush-baby-cafe/2621796408913/",
+    "sourceName": "Read UPI's December 4 report and Witbank News' local account",
+    "sourcePublisher": "UPI / Witbank News / Presidio Security",
+    "xSourcePublisher": "UPI / Witbank News",
+    "socialSummary": "Security guards at Crescent Centre in eMalahleni found a bush baby repeatedly jumping at a closed café door; it ran off when approached, caused no damage and was not found in a search of the center.",
+    "socialPunchline": "Blappos: Coffee shop closed. Customer still hopping."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec4StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec4StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 4 staging gate: stories remain invisible until Printify publishes and links each exact physical magnet.
+// December 4 affiliate-card QA: every staged story has exactly three image-first direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.

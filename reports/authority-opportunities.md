@@ -2,6 +2,29 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+
+## 2026-12-05 — December 4 measurement, incident and species-identification matrix
+
+### Guinness World Records record team
+- Target: The editorial or record team responsible for Luke Fazekas's smallest-film-camera certification
+- Route: https://www.guinnessworldrecords.com/contact/record-enquiry
+- Asset match: https://blappos.com/verification/#dec4-pocket-obscura
+- Honest angle: A compact public evidence digest preserving the exact three-axis measurement, pinhole/photographic-paper mechanism and the boundary between a functional film camera and a standard film-cartridge camera. Offer only as an accurately sourced explainer or correction target.
+
+### Humberside Fire & Rescue Corporate Communication
+- Target: The media team responsible for the Scunthorpe crew's skydiver rescue account
+- Route: https://humbersidefire.gov.uk/contact-us/media-enquiries
+- Asset match: https://blappos.com/verification/#dec4-skydiver-tree
+- Honest angle: A safety-conscious source digest that preserves the agency's no-injury outcome while explicitly refusing to invent tree height, incident date, weather or self-rescue advice. A potential resource share only if the service considers the summary accurate.
+
+### Witbank News editorial desk
+- Target: The eMalahleni local-news team that reported the Crescent Centre bush-baby encounter
+- Route: https://www.citizen.co.za/witbank-news/about-witbank-news/ (editorial contact route; no message sent)
+- Asset match: https://blappos.com/verification/#dec4-bush-baby-cafe
+- Honest angle: An English-language species-and-claim-boundary digest distinguishing the recorded hopping and no-damage outcome from Presidio Security's clearly humorous “attempted break-in” framing.
+
+Status: qualified and logged; no email, form, comment, account, purchase or link request was sent.
+
 ## 2026-12-04 — December 3 identity, classification and certification matrix
 
 ### Uri Cantonal Police media office
