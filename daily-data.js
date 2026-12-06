@@ -7037,7 +7037,7 @@ const dec5StagingStories = [
     "date": "Dec 5, 2026",
     "place": "Istanbul, Türkiye",
     "image": "assets/cards/dec5-galata-seagull.png",
-    "title": "Istanbul Starts Evicting an 11.5-Meter Seagull That Stole a Coffee Shop’s O",
+    "title": "Istanbul Starts Evicting an 11.5-Meter Seagull That Stole a Coffee Shop’s O","magnetUrl":"https://blappos.printify.me/product/35634531","magnetPrice":"$9.99",
     "facts": "Daily Sabah reported on December 5 that an 11.5-meter inflatable seagull was installed across the facade of the Espressolab branch in Istanbul’s Galata district, near the medieval Galata Tower. The advertising bird held a red letter O from the shop sign in its beak like a simit. After criticism that the installation disrupted the landmark’s silhouette, the Istanbul Governor’s Office said it had completed a review and initiated procedures for the installation’s removal.",
     "why": "The official response treated a temporary ad as an urban-heritage question: size, placement and proximity to a protected visual landmark can turn a playful campaign into a government matter. The report supports an initiated removal process, not proof that the bird had already been taken down when published. It also identifies the 11.5-meter figure as an inflatable advertising installation, not wildlife or a permanent sculpture.",
     "angle": "The dimensions, location, design and removal procedure end above. The Blappos interpretation: Istanbul issued an eviction notice to a seagull for stealing one letter and blocking the skyline. The tower, generic cafe, giant bird and missing O are disclosed original AI-generated editorial illustration—not the actual storefront, a company logo, the governor’s order or documentary photography.",
