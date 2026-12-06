@@ -3,6 +3,25 @@
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
 
+## 2026-12-06 — December 5 civic-scale, heritage-review and independent-tradition matrix
+
+### Easthampton Mayor's Office
+- Target: The Mayor's Office responsible for the Ferry Street repair updates and public discussion of a plaque and sinkhole-themed beer
+- Route: https://www.easthamptonma.gov/298/Office-of-the-Mayor
+- Asset match: https://blappos.com/verification/#dec5-sinkhole-time
+- Honest angle: A public evidence digest that preserves the reported failed-pipe cause, 30-foot depth and repair status while separating proposed plaque and beer ideas from completed civic projects. Offer only as an accurate reference or correction target.
+
+### Istanbul Governor's Office
+- Target: The office whose review initiated procedures concerning the 11.5-meter Galata advertising installation
+- Route: https://www.istanbul.gov.tr/
+- Asset match: https://blappos.com/verification/#dec5-galata-seagull
+- Honest angle: An English-language proof-boundary summary that distinguishes an inflatable advertisement from wildlife and an initiated removal process from confirmed completed removal. Offer only as a fact-checkable reference or correction target.
+
+### Deliberately not logged
+- The corgi parade remains citation-worthy in the matrix, but no direct organizer-owned contact route was verified from the day's reporting. Blappos will not guess an address, scrape personal social profiles or imply a Palace connection.
+
+Status: No outreach sent. No account created, form submitted, comment posted, link bought, exchanged or requested.
+
 ## 2026-12-05 — December 4 measurement, incident and species-identification matrix
 
 ### Guinness World Records record team

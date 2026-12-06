@@ -6983,3 +6983,144 @@ window.dailyStories.unshift(...dec4StagingStories.filter(story => story.magnetUr
 // December 4 social release gate: permanent story pages, exact products, source links, artwork matches and affiliate cards are ready for post-deployment verification.
 
 // December 4 Pages generation gate cleared: permanent story pages now contain the exact Printify destinations; social release may proceed.
+
+
+const dec5StagingStories = [
+  {
+    "id": "dec5-sinkhole-time",
+    "isoDate": "2026-12-05",
+    "month": "December 2026",
+    "date": "Dec 5, 2026",
+    "place": "Easthampton, Massachusetts",
+    "image": "assets/cards/dec5-sinkhole-time.png",
+    "title": "A 30-Foot Sinkhole Got T-Shirts, Halloween Costumes and a Beer Pitch",
+    "facts": "NPR reported on December 5 that a 30-foot-deep sinkhole on Ferry Street in Easthampton formed after a century-old water pipe collapsed in October. The closure and detours became part of local culture: artist Luke Cavagnac sold out T-shirts showing the hole, residents dressed as it for Halloween and locals nicknamed the added travel delay “Sinkhole Time.” Mayor Salem Derby said the hole had been filled and blacktopped, though heavy rain delayed reopening; he has discussed a commemorative plaque and pitched a sinkhole beer to local breweries.",
+    "why": "The jokes do not erase the public-works problem: a failed pipe closed a street, added travel time and required repair near bridge abutments. The December 5 report establishes the 30-foot depth, failed-pipe cause and local responses, but it does not make the hole a formal tourist attraction or confirm that a beer or plaque will actually be produced. Those remain ideas, not completed civic projects.",
+    "angle": "The infrastructure failure, repair status and documented local jokes end above. The Blappos interpretation: Easthampton’s municipal crater opened a souvenir department before the street reopened. The mill, patched roadway, cones, T-shirt and hops are disclosed original AI-generated editorial illustration—not the actual Ferry Street site, a city seal, a brewery label or evidence that the proposed beer exists.",
+    "amazonLinks": [
+      {
+        "title": "The 99% Invisible City",
+        "image": "https://m.media-amazon.com/images/P/0358126606.01.LZZZZZZZ.jpg",
+        "alt": "Cover of The 99% Invisible City",
+        "quip": "A field guide to the hidden systems beneath ordinary streets, including the sort of infrastructure residents notice only after it becomes a 30-foot landmark.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/0358126606?tag=blappos-20"
+      },
+      {
+        "title": "The Control of Nature",
+        "image": "https://m.media-amazon.com/images/P/0374522596.01.LZZZZZZZ.jpg",
+        "alt": "Cover of The Control of Nature",
+        "quip": "John McPhee’s classic on humanity negotiating with geology and water, paired with a city that answered a collapsed pipe with T-shirts.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/0374522596?tag=blappos-20"
+      },
+      {
+        "title": "Engineering in Plain Sight",
+        "image": "https://m.media-amazon.com/images/P/171850232X.01.LZZZZZZZ.jpg",
+        "alt": "Cover of Engineering in Plain Sight",
+        "quip": "An illustrated tour of the public works surrounding everyday travel—ideal context for why road patches, pipes and bridge abutments matter.",
+        "salesPriority": 4,
+        "url": "https://www.amazon.com/dp/171850232X?tag=blappos-20"
+      }
+    ],
+    "source": "https://www.kazu.org/npr-news/2026-12-05/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
+    "sourceName": "Read NPR’s December 5 report and its cited local reporting",
+    "sourcePublisher": "NPR / The Boston Globe / City of Easthampton",
+    "xSourcePublisher": "NPR",
+    "socialSummary": "NPR reported that Easthampton’s 30-foot Ferry Street sinkhole formed after a century-old pipe failed; residents answered with sold-out shirts, Halloween costumes and “Sinkhole Time,” while the mayor floated a plaque and beer.",
+    "socialPunchline": "Blappos: The road closed, but the souvenir department opened."
+  },
+  {
+    "id": "dec5-galata-seagull",
+    "isoDate": "2026-12-05",
+    "month": "December 2026",
+    "date": "Dec 5, 2026",
+    "place": "Istanbul, Türkiye",
+    "image": "assets/cards/dec5-galata-seagull.png",
+    "title": "Istanbul Starts Evicting an 11.5-Meter Seagull That Stole a Coffee Shop’s O",
+    "facts": "Daily Sabah reported on December 5 that an 11.5-meter inflatable seagull was installed across the facade of the Espressolab branch in Istanbul’s Galata district, near the medieval Galata Tower. The advertising bird held a red letter O from the shop sign in its beak like a simit. After criticism that the installation disrupted the landmark’s silhouette, the Istanbul Governor’s Office said it had completed a review and initiated procedures for the installation’s removal.",
+    "why": "The official response treated a temporary ad as an urban-heritage question: size, placement and proximity to a protected visual landmark can turn a playful campaign into a government matter. The report supports an initiated removal process, not proof that the bird had already been taken down when published. It also identifies the 11.5-meter figure as an inflatable advertising installation, not wildlife or a permanent sculpture.",
+    "angle": "The dimensions, location, design and removal procedure end above. The Blappos interpretation: Istanbul issued an eviction notice to a seagull for stealing one letter and blocking the skyline. The tower, generic cafe, giant bird and missing O are disclosed original AI-generated editorial illustration—not the actual storefront, a company logo, the governor’s order or documentary photography.",
+    "amazonLinks": [
+      {
+        "title": "Istanbul: Memories and the City",
+        "image": "https://m.media-amazon.com/images/P/1400033888.01.LZZZZZZZ.jpg",
+        "alt": "Cover of Istanbul: Memories and the City",
+        "quip": "Orhan Pamuk’s portrait of the city beneath the inflatable bird, for readers who want the historic character at the center of the official objection.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/1400033888?tag=blappos-20"
+      },
+      {
+        "title": "The Genius of Birds",
+        "image": "https://m.media-amazon.com/images/P/0399563121.01.LZZZZZZZ.jpg",
+        "alt": "Cover of The Genius of Birds",
+        "quip": "A science-rich account of real avian intelligence, included for the enormous advertising bird that executed one flawless letter theft.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/0399563121?tag=blappos-20"
+      },
+      {
+        "title": "Lonely Planet Istanbul",
+        "image": "https://m.media-amazon.com/images/P/1787015858.01.LZZZZZZZ.jpg",
+        "alt": "Cover of Lonely Planet Istanbul",
+        "quip": "A practical city guide for seeing Galata Tower at a scale where the seagulls are normally much smaller than the buildings.",
+        "salesPriority": 4,
+        "url": "https://www.amazon.com/dp/1787015858?tag=blappos-20"
+      }
+    ],
+    "source": "https://www.dailysabah.com/arts/istanbul-moves-to-remove-giant-seagull-sculpture-near-galata-tower/news/amp",
+    "sourceName": "Read Daily Sabah’s December 5 report",
+    "sourcePublisher": "Daily Sabah / Istanbul Governor’s Office",
+    "xSourcePublisher": "Daily Sabah",
+    "socialSummary": "Daily Sabah reported that Istanbul officials initiated removal of an 11.5-meter inflatable seagull beside Galata Tower after complaints about its effect on the historic skyline; the ad bird held a red O from the cafe sign like a simit.",
+    "socialPunchline": "Blappos: One stolen vowel, one 11.5-meter eviction."
+  },
+  {
+    "id": "dec5-corgi-parade",
+    "isoDate": "2026-12-05",
+    "month": "December 2026",
+    "date": "Dec 5, 2026",
+    "place": "London, England",
+    "image": "assets/cards/dec5-corgi-parade.png",
+    "title": "London Put 150 Corgis in Christmas Jumpers on the Royal Route",
+    "facts": "The Associated Press reported on December 5 that around 150 corgis and their owners joined London’s ninth annual Christmas Jumper Corgi Parade. The festive route passed through Green Park and Hyde Park, the Albert Memorial and Buckingham Palace. Organizer Agatha Crerar-Gilbert said the gathering honors the late Queen Elizabeth II and her long association with the breed.",
+    "why": "The parade shows how a royal association can become an independent public tradition: participants used clothing, route and breed rather than an official palace ceremony. The AP report does not say Buckingham Palace or the royal family organized, sponsored or endorsed the event. “Around 150” is the reported estimate, not an audited registration count.",
+    "angle": "The participant estimate, route, organizer and memorial purpose end above. The Blappos interpretation: London rolled out a moving carpet made entirely of Christmas jumpers and very short legs. The corgis, palace gates, snowy park and sweaters are disclosed original AI-generated editorial illustration—not any photographed dog, owner, royal person or official event artwork.",
+    "amazonLinks": [
+      {
+        "title": "The Queen’s Corgi: On Purpose",
+        "image": "https://m.media-amazon.com/images/P/0994488106.01.LZZZZZZZ.jpg",
+        "alt": "Cover of The Queen’s Corgi: On Purpose",
+        "quip": "A fictional royal-corgi view of palace life, paired with a real parade honoring Elizabeth II’s long connection to the breed.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/0994488106?tag=blappos-20"
+      },
+      {
+        "title": "Doggie Language",
+        "image": "https://m.media-amazon.com/images/P/1787837017.01.LZZZZZZZ.jpg",
+        "alt": "Cover of Doggie Language",
+        "quip": "A compact illustrated guide to canine body language for decoding a crowd of 150 sweater-clad parade participants.",
+        "salesPriority": 5,
+        "url": "https://www.amazon.com/dp/1787837017?tag=blappos-20"
+      },
+      {
+        "title": "The Other End of the Leash",
+        "image": "https://m.media-amazon.com/images/P/034544678X.01.LZZZZZZZ.jpg",
+        "alt": "Cover of The Other End of the Leash",
+        "quip": "Patricia McConnell’s guide to human-dog communication, useful context for the owners attached to London’s moving carpet.",
+        "salesPriority": 4,
+        "url": "https://www.amazon.com/dp/034544678X?tag=blappos-20"
+      }
+    ],
+    "source": "https://apnews.com/article/61888f94beb2b04e1dbb4069a6cd31ce",
+    "sourceName": "Read the Associated Press’ December 5 report",
+    "sourcePublisher": "Associated Press",
+    "xSourcePublisher": "AP",
+    "socialSummary": "The Associated Press reported that around 150 corgis in Christmas jumpers followed a London route through major parks and past Buckingham Palace for the ninth annual parade honoring Queen Elizabeth II’s bond with the breed.",
+    "socialPunchline": "Blappos: The royal route now measures traffic in corgis."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec5StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec5StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 5 staging gate: stories remain invisible until Printify publishes and links each exact physical magnet.
+// December 5 affiliate-card QA: every staged story has exactly three image-first direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
