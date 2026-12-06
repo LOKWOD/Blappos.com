@@ -7081,7 +7081,7 @@ const dec5StagingStories = [
     "date": "Dec 5, 2026",
     "place": "London, England",
     "image": "assets/cards/dec5-corgi-parade.png",
-    "title": "London Put 150 Corgis in Christmas Jumpers on the Royal Route",
+    "title": "London Put 150 Corgis in Christmas Jumpers on the Royal Route","magnetUrl":"https://blappos.printify.me/product/35634541","magnetPrice":"$9.99",
     "facts": "The Associated Press reported on December 5 that around 150 corgis and their owners joined London’s ninth annual Christmas Jumper Corgi Parade. The festive route passed through Green Park and Hyde Park, the Albert Memorial and Buckingham Palace. Organizer Agatha Crerar-Gilbert said the gathering honors the late Queen Elizabeth II and her long association with the breed.",
     "why": "The parade shows how a royal association can become an independent public tradition: participants used clothing, route and breed rather than an official palace ceremony. The AP report does not say Buckingham Palace or the royal family organized, sponsored or endorsed the event. “Around 150” is the reported estimate, not an audited registration count.",
     "angle": "The participant estimate, route, organizer and memorial purpose end above. The Blappos interpretation: London rolled out a moving carpet made entirely of Christmas jumpers and very short legs. The corgis, palace gates, snowy park and sweaters are disclosed original AI-generated editorial illustration—not any photographed dog, owner, royal person or official event artwork.",
