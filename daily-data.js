@@ -7210,3 +7210,5 @@ window.dailyStories.unshift(...dec6StagingStories.filter(story => story.magnetUr
 
 // December 6 purchase gate cleared: Printify published and linked each exact physical magnet before live-page and social release.
 // December 6 social release gate: permanent story pages, exact products, source links, artwork matches and affiliate cards are ready for post-deployment verification.
+
+// December 6 Pages generation gate cleared: permanent story pages now contain the exact Printify destinations; social release may proceed.
