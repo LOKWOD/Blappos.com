@@ -722,3 +722,24 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 - Route: https://www.boston.com/contact-us/
 - Asset match: https://blappos.com/verification/#nov22-cabin-cat
 - Honest angle: A compact incident-verification reference that credits the local report and attributed airline outcome, preserves the authentic controller punchline and separates the known taxiway hold from unknown details about the cat and kennel.
+
+
+## 2026-12-07 — December 6 attempt, infrastructure and quantum-evidence opportunities
+
+### Network Rail bridge-strike safety team
+- Target: Public-safety and communications staff responsible for low-bridge prevention guidance and the annual most-struck bridge data
+- Route: https://www.networkrail.co.uk/communities/contact-us/
+- Asset match: https://blappos.com/verification/#dec6-mince-pie-bridge
+- Honest angle: A period-labeled public reference that keeps the memorable mince-pie spill separate from the 2025–26 national denominator, refuses to invent injuries or train delays for the individual incident and links readers to Network Rail’s bridge-strike guidance.
+
+### Columbia Quantum Initiative
+- Target: Research-communications staff for the electronic bound-state-in-the-continuum study
+- Route: https://quantum.columbia.edu/contact
+- Asset match: https://blappos.com/verification/#dec6-electron-wave-trap
+- Honest angle: A plain-language observation-versus-application digest that credits the team, explains destructive interference without turning electron waves into literal particles and makes clear that controlled-defect sensors and quantum devices remain future directions.
+
+### Associated Press global oddities desk
+- Target: Editors responsible for the Alan Gregory piano-marathon report
+- Route: https://www.ap.org/contact-us/
+- Asset match: https://blappos.com/verification/#dec6-santa-piano-marathon
+- Honest angle: A status-first record-attempt explainer that preserves the rest rule, illness interruption and charitable purpose while refusing to call the performance a certified record before adjudication.

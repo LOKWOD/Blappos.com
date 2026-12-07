@@ -7129,3 +7129,81 @@ window.dailyStories.unshift(...dec5StagingStories.filter(story => story.magnetUr
 // December 5 social release gate: permanent story pages, exact products, source links, artwork matches and affiliate cards are ready for post-deployment verification.
 
 // December 5 Pages generation gate cleared: permanent story pages now contain the exact Printify destinations; social release may proceed.
+
+
+const dec6StagingStories = [
+  {
+    "id": "dec6-santa-piano-marathon",
+    "isoDate": "2026-12-06",
+    "month": "December 2026",
+    "date": "Dec 6, 2026",
+    "place": "Atherton, England",
+    "image": "assets/cards/dec6-santa-piano-marathon.png",
+    "title": "Santa Sat Down at a Shopping-Center Piano for a 144-Hour Encore",
+    "facts": "The Associated Press reported on December 6 that British musician Alan Gregory, 64, was attempting to play piano for 144 hours at the Atherton shopping center near Manchester while dressed as Santa. Gregory began Monday and planned more than 1,000 hymns; the existing Guinness World Records mark is 130 hours, set by Thurzó Zoltán in 2022. Competition rules allow five minutes of rest per hour. Gregory said he had slept about 12 hours across seven days, and illness and dehydration forced a longer break that pushed the planned finish to Monday.",
+    "why": "This was still an attempt when AP reported it, not a certified new record. The precise distinction matters: an endurance target, elapsed time and charitable purpose can be documented before Guinness reviews whether every rule was met. The reported illness, dehydration and minimal sleep also make this a story about a supervised extreme feat, not a health or practice recommendation. Gregory was raising money for a community organization and two other causes.",
+    "angle": "The attempt, rules, existing record, health interruption and fundraising purpose end above. The Blappos interpretation: Santa added a 144-hour encore because December apparently needed one more endurance sport. The pianist, piano, mall, clock and hymn sheets are disclosed original AI-generated editorial illustration—not Gregory's likeness, a Guinness mark, documentary photography or evidence that the record has been certified.",
+    "amazonLinks": [
+      {"title":"Alfred’s Basic Adult All-in-One Piano Course, Book 1","image":"https://m.media-amazon.com/images/P/0882848186.01.LZZZZZZZ.jpg","alt":"Cover of Alfred’s Basic Adult All-in-One Piano Course, Book 1","quip":"A lesson, theory and technique course for ordinary piano sessions—the kind with nights between them.","salesPriority":5,"url":"https://www.amazon.com/dp/0882848186?tag=blappos-20"},
+      {"title":"Christmas at the Piano","image":"https://m.media-amazon.com/images/P/1495026078.01.LZZZZZZZ.jpg","alt":"Cover of Christmas at the Piano","quip":"A Christmas piano collection for anyone inspired by the hymns but not the 144-hour timetable.","salesPriority":5,"url":"https://www.amazon.com/dp/1495026078?tag=blappos-20"},
+      {"title":"Guinness World Records 2027","image":"https://m.media-amazon.com/images/P/1806500256.01.LZZZZZZZ.jpg","alt":"Cover of Guinness World Records 2027","quip":"The annual record compendium, included with the reminder that an attempt becomes a record only after verification.","salesPriority":4,"url":"https://www.amazon.com/dp/1806500256?tag=blappos-20"}
+    ],
+    "source": "https://apnews.com/article/b3edc23fdee88fde3e4300b6b79b4b58",
+    "sourceName": "Read the Associated Press’ December 6 report",
+    "sourcePublisher": "Associated Press",
+    "xSourcePublisher": "AP",
+    "socialSummary": "The Associated Press reported that British musician Alan Gregory was attempting a 144-hour piano marathon in Atherton while dressed as Santa; illness and dehydration forced a longer break, and the feat had not yet been certified as a record.",
+    "socialPunchline": "Blappos: Santa added a 144-hour encore."
+  },
+  {
+    "id": "dec6-mince-pie-bridge",
+    "isoDate": "2026-12-06",
+    "month": "December 2026",
+    "date": "Dec 6, 2026",
+    "place": "Hinckley, England",
+    "image": "assets/cards/dec6-mince-pie-bridge.png",
+    "title": "Britain’s Most-Bashed Bridge Took Delivery of a Lorry Full of Mince Pies",
+    "facts": "BBC reporting published December 6 said a lorry struck the low railway bridge on the A5 Watling Street near Hinckley late Saturday and shed packets of mince pies across the road. Police reports began at 22:03 GMT; the road was closed at 01:35 Sunday for debris and vehicle recovery and reopened at 03:11. Network Rail said the bridge topped its 2025–26 most-hit list with 26 strikes. Across Britain, 1,706 bridge strikes caused 185,319 minutes of train delay and cost about £13.25 million in that period.",
+    "why": "The pastry cargo made the scene memorable, but the recurring infrastructure problem is the consequential part. A collision with a low railway bridge can close roads, damage structures and delay rail service whether the load is steel or Christmas dessert. The reporting supports the incident, closure timeline and Network Rail’s period-specific statistics; it does not state that anyone was injured or that this particular strike delayed a train. A previously approved road-lowering project remained under review.",
+    "angle": "The strike, spilled load, closure and national statistics end above. The Blappos interpretation: Britain’s most-bashed bridge accepted mince pies by the lorry and signed for them with brickwork. The bridge, lorry, boxes and pastries are disclosed original AI-generated editorial illustration—not the actual collision, a branded product, police evidence or proof of injury.",
+    "amazonLinks": [
+      {"title":"The Book on Pie","image":"https://m.media-amazon.com/images/P/0358229286.01.LZZZZZZZ.jpg","alt":"Cover of The Book on Pie by Erin Jeanne McDowell","quip":"A comprehensive pie handbook for deliveries that finish in an oven rather than under a railway bridge.","salesPriority":5,"url":"https://www.amazon.com/dp/0358229286?tag=blappos-20"},
+      {"title":"Rand McNally 2027 Motor Carriers’ Road Atlas","image":"https://m.media-amazon.com/images/P/0528029541.01.LZZZZZZZ.jpg","alt":"Cover of the Rand McNally 2027 Motor Carriers’ Road Atlas","quip":"A commercial-driver atlas with restricted-route and low-clearance information—the least festive product in this very festive spill.","salesPriority":5,"url":"https://www.amazon.com/dp/0528029541?tag=blappos-20"},
+      {"title":"The Christmas Baking Cookbook","image":"https://m.media-amazon.com/images/P/1400347122.01.LZZZZZZZ.jpg","alt":"Cover of The Christmas Baking Cookbook","quip":"More than 100 festive treats, with a strong preference for moving mince pies by baking sheet instead of articulated lorry.","salesPriority":4,"url":"https://www.amazon.com/dp/1400347122?tag=blappos-20"}
+    ],
+    "source": "https://www.aol.com/articles/lorry-sheds-mince-pie-load-101227000.html",
+    "sourceName": "Read BBC reporting published December 6 and the cited Network Rail figures",
+    "sourcePublisher": "BBC / Warwickshire Police / National Highways / Network Rail",
+    "xSourcePublisher": "BBC / Network Rail",
+    "socialSummary": "BBC reporting said a lorry struck the low A5 railway bridge near Hinckley and spilled mince-pie packets; the road reopened after recovery work, while Network Rail says the bridge led its 2025–26 list with 26 strikes.",
+    "socialPunchline": "Blappos: Mince pies, delivered sideways."
+  },
+  {
+    "id": "dec6-electron-wave-trap",
+    "isoDate": "2026-12-06",
+    "month": "December 2026",
+    "date": "Dec 6, 2026",
+    "place": "New York, New York",
+    "image": "assets/cards/dec6-electron-wave-trap.png",
+    "title": "Scientists Gave Electron Waves Every Exit and They Stayed Anyway",
+    "facts": "A ScienceDaily digest dated December 6 highlighted Columbia-led research published in Science that found electron waves trapped near tiny defects in the two-dimensional metal Pd5AlI2. The team describes the state as an electronic bound state in the continuum: multiple escape paths remain available, but destructive quantum interference cancels the outward waves and localizes the electronic state. Columbia called it the first clear evidence of an electronic BIC in a metal.",
+    "why": "Bound states in the continuum had previously been demonstrated for light and other wave systems; observing the electronic version in a metal gives researchers a new platform for studying coherent quantum interference. The paper and Columbia’s October 22 primary release precede the December 6 digest, so the dates refer to different parts of the reporting chain. Defects are currently random, and possible sensor or quantum-computing uses are future directions—not demonstrated devices.",
+    "angle": "The material, observation, mechanism and research limits end above. The Blappos interpretation: the electron wave found every available exit and filed a formal refusal to leave. The lattice, defect, luminous wave paths and trapped pattern are disclosed original AI-generated editorial illustration—not microscope data, a literal particle portrait, a Columbia mark or a working quantum product.",
+    "amazonLinks": [
+      {"title":"Quantum Mechanics: The Theoretical Minimum","image":"https://m.media-amazon.com/images/P/0465062903.01.LZZZZZZZ.jpg","alt":"Cover of Quantum Mechanics: The Theoretical Minimum","quip":"A mathematically serious route into the wave mechanics behind interference and localization.","salesPriority":5,"url":"https://www.amazon.com/dp/0465062903?tag=blappos-20"},
+      {"title":"Something Deeply Hidden","image":"https://m.media-amazon.com/images/P/1524743038.01.LZZZZZZZ.jpg","alt":"Cover of Something Deeply Hidden by Sean Carroll","quip":"A readable tour of quantum foundations for the reader now wondering what an electron wave is allowed to call an exit.","salesPriority":5,"url":"https://www.amazon.com/dp/1524743038?tag=blappos-20"},
+      {"title":"Helgoland","image":"https://m.media-amazon.com/images/P/0593328892.01.LZZZZZZZ.jpg","alt":"Cover of Helgoland by Carlo Rovelli","quip":"A concise history and interpretation of quantum mechanics, paired with a modern interference effect that refuses the obvious route out.","salesPriority":4,"url":"https://www.amazon.com/dp/0593328892?tag=blappos-20"}
+    ],
+    "source": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+    "sourceName": "Read ScienceDaily’s December 6 digest and Columbia’s primary research release",
+    "sourcePublisher": "ScienceDaily / Columbia University / Science",
+    "xSourcePublisher": "ScienceDaily / Columbia",
+    "socialSummary": "Columbia researchers reported the first clear electronic bound state in the continuum in a metal: electron waves near defects in Pd5AlI2 remained localized because destructive interference cancelled their available escape paths.",
+    "socialPunchline": "Blappos: Every exit. No escape."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec6StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec6StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 6 staging gate: stories remain invisible until Printify publishes and links each exact physical magnet.
+// December 6 affiliate-card QA: every staged story has exactly three image-first direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.
