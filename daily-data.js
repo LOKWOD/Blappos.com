@@ -7245,7 +7245,7 @@ const dec7StagingStories = [
     "date": "Dec 7, 2026",
     "place": "Boise, Idaho",
     "image": "assets/cards/dec7-vinyl-smash.png",
-    "title": "Eight People Broke 313 Records by Literally Breaking the Records",
+    "title": "Eight People Broke 313 Records by Literally Breaking the Records","magnetUrl":"https://blappos.printify.me/product/35767537","magnetPrice":"$9.99",
     "facts": "UPI and record-holder David Rush published accounts on December 7 of a Guinness World Records team title achieved at a Fisher's Technology event in Boise. Rush, Nick Romano, Mitch Steadman, Sara Scotton, Carrie Depop, Joe Sibert, Jesse Koopman and Ryan Nolan wore gloves and safety goggles and broke 313 vinyl records by hand in 30 seconds. Guinness lists the attempt date as February 21, 2026; Rush says frame-by-frame review excluded discs that did not split cleanly into at least two large pieces.",
     "why": "The result is a useful lesson in record-category precision: this was a named eight-person, 30-second team category, not a general claim about record collecting or music. The primary Guinness page verifies 313 and the February attempt date; the December 7 articles are the publicity clock, not the performance clock. Rush separately set the individual mark at 56 during the same event, but that is a different record title.",
     "angle": "The participants, count, time, equipment, review rule and two clocks end above. The Blappos interpretation: eight people broke the records because merely setting one sounded insufficiently literal. The team, stopwatch, shattered discs and concert-poster scene are disclosed original AI-generated editorial illustration—not any participant's likeness, event footage, album art or a Guinness logo.",
