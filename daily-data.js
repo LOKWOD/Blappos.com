@@ -7212,3 +7212,81 @@ window.dailyStories.unshift(...dec6StagingStories.filter(story => story.magnetUr
 // December 6 social release gate: permanent story pages, exact products, source links, artwork matches and affiliate cards are ready for post-deployment verification.
 
 // December 6 Pages generation gate cleared: permanent story pages now contain the exact Printify destinations; social release may proceed.
+
+
+const dec7StagingStories = [
+  {
+    "id": "dec7-pinky-airport",
+    "isoDate": "2026-12-07",
+    "month": "December 2026",
+    "date": "Dec 7, 2026",
+    "place": "Bismarck, North Dakota",
+    "image": "assets/cards/dec7-pinky-airport.png",
+    "title": "A Lost Stuffed Otter Got an Airport Job and a Private Flight Home",
+    "facts": "UPI reported on December 7 that Bismarck Airport staff turned a lost pink stuffed otter named Pinky Galaxy into a tiny temporary employee while looking for its owner. Maintenance mechanic Kolton Reis photographed the toy co-piloting, visiting the control tower, marshalling aircraft, inspecting a medical helicopter and working around airport vehicles. Staff identified the owner as a five-year-old girl named Sophie, and KFYR reported that Lilly Paxton of Bismarck Aero Center flew Pinky to Beulah Municipal Airport for the reunion.",
+    "why": "The public-service part is more durable than the cute photos: airport staff used an imaginative, traceable campaign to return a child's lost possession instead of leaving it in an anonymous bin. The job titles and forklift certification were playful staging, not claims that a toy performed regulated work. The December 7 coverage describes the completed reunion, while earlier reports documented the search and airport photo series.",
+    "angle": "The lost-and-found sequence, named participants and flight home end above. The Blappos interpretation: Pinky completed onboarding, ground operations and one final business trip before clocking out. The toy otter, cockpit, vest, tower and baggage cart are disclosed original AI-generated editorial illustration—not Pinky, Sophie, an actual aircraft cockpit, airport certification or documentary photography.",
+    "amazonLinks": [
+      {"title":"Lost and Found","image":"https://m.media-amazon.com/images/P/0007150369.01.LZZZZZZZ.jpg","alt":"Cover of Lost and Found by Oliver Jeffers","quip":"Oliver Jeffers' picture book about returning a lost companion home, paired with an airport crew that treated the real search as a mission.","salesPriority":5,"url":"https://www.amazon.com/dp/0007150369?tag=blappos-20"},
+      {"title":"The Airport Book","image":"https://m.media-amazon.com/images/P/1626720916.01.LZZZZZZZ.jpg","alt":"Cover of The Airport Book by Lisa Brown","quip":"A richly illustrated trip through airport operations for readers who want to understand Pinky's temporary workplace.","salesPriority":5,"url":"https://www.amazon.com/dp/1626720916?tag=blappos-20"},
+      {"title":"Corduroy","image":"https://m.media-amazon.com/images/P/0140501738.01.LZZZZZZZ.jpg","alt":"Cover of Corduroy by Don Freeman","quip":"A classic lost-toy story about being noticed and brought home, without requiring forklift certification.","salesPriority":4,"url":"https://www.amazon.com/dp/0140501738?tag=blappos-20"}
+    ],
+    "source": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/",
+    "sourceName": "Read UPI's December 7 report and KFYR's local follow-up",
+    "sourcePublisher": "UPI / KFYR / Bismarck Airport",
+    "xSourcePublisher": "UPI / KFYR",
+    "socialSummary": "UPI and KFYR reported that Bismarck Airport staff photographed a lost stuffed otter doing playful airport 'jobs' while finding her five-year-old owner; a Bismarck Aero Center pilot then flew Pinky to Beulah for the reunion.",
+    "socialPunchline": "Blappos: Pinky completed onboarding and one final business trip."
+  },
+  {
+    "id": "dec7-vinyl-smash",
+    "isoDate": "2026-12-07",
+    "month": "December 2026",
+    "date": "Dec 7, 2026",
+    "place": "Boise, Idaho",
+    "image": "assets/cards/dec7-vinyl-smash.png",
+    "title": "Eight People Broke 313 Records by Literally Breaking the Records",
+    "facts": "UPI and record-holder David Rush published accounts on December 7 of a Guinness World Records team title achieved at a Fisher's Technology event in Boise. Rush, Nick Romano, Mitch Steadman, Sara Scotton, Carrie Depop, Joe Sibert, Jesse Koopman and Ryan Nolan wore gloves and safety goggles and broke 313 vinyl records by hand in 30 seconds. Guinness lists the attempt date as February 21, 2026; Rush says frame-by-frame review excluded discs that did not split cleanly into at least two large pieces.",
+    "why": "The result is a useful lesson in record-category precision: this was a named eight-person, 30-second team category, not a general claim about record collecting or music. The primary Guinness page verifies 313 and the February attempt date; the December 7 articles are the publicity clock, not the performance clock. Rush separately set the individual mark at 56 during the same event, but that is a different record title.",
+    "angle": "The participants, count, time, equipment, review rule and two clocks end above. The Blappos interpretation: eight people broke the records because merely setting one sounded insufficiently literal. The team, stopwatch, shattered discs and concert-poster scene are disclosed original AI-generated editorial illustration—not any participant's likeness, event footage, album art or a Guinness logo.",
+    "amazonLinks": [
+      {"title":"High Fidelity","image":"https://m.media-amazon.com/images/P/1573225517.01.LZZZZZZZ.jpg","alt":"Cover of High Fidelity by Nick Hornby","quip":"A record-store novel for anyone who needs emotional recovery after reading the phrase '313 vinyl records smashed.'","salesPriority":5,"url":"https://www.amazon.com/dp/1573225517?tag=blappos-20"},
+      {"title":"Do Not Sell at Any Price","image":"https://m.media-amazon.com/images/P/145166706X.01.LZZZZZZZ.jpg","alt":"Cover of Do Not Sell at Any Price by Amanda Petrusich","quip":"A history of obsessive 78-rpm collectors and preservation—the cultural mirror image of a timed smashing category.","salesPriority":5,"url":"https://www.amazon.com/dp/145166706X?tag=blappos-20"},
+      {"title":"Vinyl Me, Please: 100 Albums You Need in Your Collection","image":"https://m.media-amazon.com/images/P/1419725971.01.LZZZZZZZ.jpg","alt":"Cover of Vinyl Me, Please: 100 Albums You Need in Your Collection","quip":"A celebratory guide to records worth keeping intact after the stopwatch has been put away.","salesPriority":4,"url":"https://www.amazon.com/dp/1419725971?tag=blappos-20"}
+    ],
+    "source": "https://www.upi.com/Odd_News/2026/12/07/guinness-world-records-david-rush-smashed-vinyl-records-team/6381796665052/",
+    "sourceName": "Read UPI's December 7 report, David Rush's account and the Guinness record page",
+    "sourcePublisher": "UPI / Guinness World Records / David Rush",
+    "xSourcePublisher": "UPI / Guinness",
+    "socialSummary": "UPI reported that David Rush and seven teammates broke 313 vinyl records by hand in 30 seconds in Boise. Guinness verifies the team title and says the attempt occurred February 21; December 7 is the report date.",
+    "socialPunchline": "Blappos: They broke the records by breaking the records."
+  },
+  {
+    "id": "dec7-four-raptors",
+    "isoDate": "2026-12-07",
+    "month": "December 2026",
+    "date": "Dec 7, 2026",
+    "place": "Gobi Desert, Mongolia",
+    "image": "assets/cards/dec7-four-raptors.png",
+    "title": "A Fossil Algorithm Split One Velociraptor Drawer Into Four Species-Level Groups",
+    "facts": "Stony Brook University and the American Museum of Natural History reported on December 7 that a PNAS study applied a new statistical method to fossils long assigned to Velociraptor mongoliensis. The method focuses on early-developing skull traits—such as cranial-nerve and blood-vessel positions and bone contacts—that change little during growth. The analysis retained V. mongoliensis, recognized two more Velociraptor species, V. galtuul and V. djadokhtari, and placed a fourth species in a new genus as Pterolestes fenex.",
+    "why": "Fossil species are difficult to separate because age, sex and ordinary individual variation can change anatomy, while specimens are often incomplete. The study proposes an algorithmic way to compare traits that are less likely to shift during growth, potentially making species boundaries more reproducible. It does not say that every Velociraptor reference now describes four members of the same genus, and it does not validate the oversized movie animal popularly called a raptor.",
+    "angle": "The method, fossil sample and resulting three Velociraptor species plus one new genus end above. The Blappos interpretation: the fossils filed a taxonomic appeal and won four separate nameplates. The feathered animals, colorized skull, Gobi camp and branching lines are disclosed original AI-generated editorial illustration—not specimen scans, exact reconstructions, field photography or PNAS artwork.",
+    "amazonLinks": [
+      {"title":"The Rise and Fall of the Dinosaurs","image":"https://m.media-amazon.com/images/P/0062490435.01.LZZZZZZZ.jpg","alt":"Cover of The Rise and Fall of the Dinosaurs by Steve Brusatte","quip":"A modern scientific history of dinosaur diversity and discovery for context beyond one famous genus.","salesPriority":5,"url":"https://www.amazon.com/dp/0062490435?tag=blappos-20"},
+      {"title":"National Geographic Kids Ultimate Dinopedia, Second Edition","image":"https://m.media-amazon.com/images/P/1426329059.01.LZZZZZZZ.jpg","alt":"Cover of National Geographic Kids Ultimate Dinopedia, Second Edition","quip":"A visual dinosaur reference built to absorb new species faster than a century-old museum label.","salesPriority":5,"url":"https://www.amazon.com/dp/1426329059?tag=blappos-20"},
+      {"title":"Dinosaurs Rediscovered","image":"https://m.media-amazon.com/images/P/0500295530.01.LZZZZZZZ.jpg","alt":"Cover of Dinosaurs Rediscovered by Michael J. Benton","quip":"A guide to the scientific methods that keep revising what fossils can tell us about dinosaur lives and relationships.","salesPriority":4,"url":"https://www.amazon.com/dp/0500295530?tag=blappos-20"}
+    ],
+    "source": "https://news.stonybrook.edu/newsroom/press-release/medical/multiple-species-of-the-fearsome-velociraptor-existed/",
+    "sourceName": "Read Stony Brook's December 7 release, the AMNH digest and the PNAS paper",
+    "sourcePublisher": "Stony Brook University / American Museum of Natural History / PNAS",
+    "xSourcePublisher": "Stony Brook / AMNH",
+    "socialSummary": "A PNAS study announced by Stony Brook and AMNH used stable skull traits and a statistical algorithm to divide fossils once assigned to V. mongoliensis into three Velociraptor species and a fourth species in the new genus Pterolestes.",
+    "socialPunchline": "Blappos: The fossils filed a taxonomic appeal."
+  }
+];
+
+window.dailyStories = window.dailyStories.filter(story => !dec7StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec7StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 7 staging gate: stories remain invisible until Printify publishes and links each exact physical magnet.
+// December 7 affiliate-card QA: every staged story has exactly three image-first direct Amazon /dp/ASIN links with tag=blappos-20 exactly once.

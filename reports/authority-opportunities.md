@@ -743,3 +743,23 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 - Route: https://www.ap.org/contact-us/
 - Asset match: https://blappos.com/verification/#dec6-santa-piano-marathon
 - Honest angle: A status-first record-attempt explainer that preserves the rest rule, illness interruption and charitable purpose while refusing to call the performance a certified record before adjudication.
+
+## 2026-12-08 — December 7 lost-property, record-category and fossil-taxonomy opportunities
+
+### Bismarck Airport administration
+- Target: Airport public-information staff and the maintenance team behind the Pinky Galaxy lost-and-found campaign
+- Route: https://www.bismarckairport.com/contact-us/
+- Asset match: https://blappos.com/verification/#dec7-pinky-airport
+- Honest angle: A public-service case study that credits the named airport and flight participants, separates the staged work photos from the real recovery and return flight, and shows how creative lost-property communication can reconnect a child with a meaningful possession.
+
+### Guinness World Records editorial team
+- Target: Records staff responsible for the team vinyl-smashing title
+- Route: https://www.guinnessworldrecords.com/contact
+- Asset match: https://blappos.com/verification/#dec7-vinyl-smash
+- Honest angle: A category-and-clock explainer that preserves the eight-person team denominator, 313-disc result, 30-second limit and February 21 attempt date while separating it from the December 7 publicity date and Rush's distinct individual record.
+
+### American Museum of Natural History press center
+- Target: Paleontology communications staff for the Velociraptor species-boundary study
+- Route: https://www.amnh.org/about/press-center
+- Asset match: https://blappos.com/verification/#dec7-four-raptors
+- Honest angle: A plain-language taxonomy reference that credits the PNAS method, explains why early-developing skull traits matter and states the exact result as three Velociraptor species plus Pterolestes fenex rather than four species remaining in one genus.
