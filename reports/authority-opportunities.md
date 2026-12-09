@@ -763,3 +763,23 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 - Route: https://www.amnh.org/about/press-center
 - Asset match: https://blappos.com/verification/#dec7-four-raptors
 - Honest angle: A plain-language taxonomy reference that credits the PNAS method, explains why early-developing skull traits matter and states the exact result as three Velociraptor species plus Pterolestes fenex rather than four species remaining in one genus.
+
+## 2026-12-09 — December 8 collection, space-exercise and biosecurity opportunities
+
+### Guinness World Records editorial team
+- Target: Vicki Newman and the collections editorial team behind Stefano Clerici's sugar-packet feature
+- Route: https://www.guinnessworldrecords.com/contact
+- Asset match: https://blappos.com/verification/#dec8-sugar-packets
+- Honest angle: A measurement-date and category reference that credits Clerici, preserves 24,776 as the September 13 certified total and separates his 100,000-packet ambition from the existing record. A correction or share opportunity only if the team considers the summary accurate.
+
+### NASA Space Station communications
+- Target: International Space Station media staff responsible for Expedition 74 mission context
+- Route: https://www.nasa.gov/news-release/nasa-sets-coverage-for-next-space-station-crew-activities/
+- Asset match: https://blappos.com/verification/#dec8-space-marathon
+- Honest angle: A public exercise-context digest that credits Anil Menon's 26.2-mile treadmill run, harness and bungees, keeps the December 5 event separate from the December 8 interview and avoids claiming a new record or an Earth-equivalent course.
+
+### Australian Department of Agriculture, Fisheries and Forestry
+- Target: Biosecurity traveler-education and communications staff
+- Route: https://www.agriculture.gov.au/about/contact
+- Asset match: https://blappos.com/verification/#dec8-cow-urine-bag
+- Honest angle: A four-step traveler checklist grounded in current DAFF guidance: inspect your own bag, separate declaration items, complete the passenger card accurately and declare when unsure. The asset keeps the reported incident separate from official standing rules and avoids speculation about culture, identity or intended use.
