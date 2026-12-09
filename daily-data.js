@@ -6962,7 +6962,7 @@ const dec8StagingStories = [
 "date": "Dec 8, 2026",
 "place": "Australia",
 "image": "assets/cards/dec8-cow-urine-bag.png",
-"title": "A Sister Packed the Suitcase; Biosecurity Found the Cow Urine",
+"title": "A Sister Packed the Suitcase; Biosecurity Found the Cow Urine","magnetUrl":"https://blappos.printify.me/product/35833098","magnetPrice":"$9.99",
 "facts": "A December 8 New Zealand news digest highlighted an Australian border report about a traveler arriving from New Zealand who declared nuts and seeds for cooking. Inspectors also found peppercorns, basil seeds, honey, a wood-and-soil mixture and a bottle identified in the reporting as cow urine. The traveler reportedly said a sister had packed the luggage, surrendered the goods voluntarily and received a written warning.",
 "why": "Australia's Department of Agriculture, Fisheries and Forestry says travelers must pack or inspect their own bags, know the contents and declare relevant food, plant and animal products. Declaring an item does not automatically mean punishment: the department says travelers who declare and present all goods are not penalized merely because an item is prohibited. The incident report does not identify the traveler's background, the bottle's intended use or a laboratory test of its contents.",
 "angle": "The reported inspection, warning and official traveler-responsibility rule end above. The Blappos interpretation: the sister-packed defense lasted exactly until the suitcase reached the X-ray. The airport, suitcase, goods, x-ray screen, bottle and kangaroo sign are disclosed original AI-generated editorial illustration—not the traveler, an agency image, an official logo, a religious practice or documentary photography.",
