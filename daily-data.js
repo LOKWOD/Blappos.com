@@ -6916,7 +6916,7 @@ const dec8StagingStories = [
 "date": "Dec 8, 2026",
 "place": "Guanzate, Italy",
 "image": "assets/cards/dec8-sugar-packets.png",
-"title": "One Man Catalogued 24,776 Sugar Packets From 113 Countries",
+"title": "One Man Catalogued 24,776 Sugar Packets From 113 Countries","magnetUrl":"https://blappos.printify.me/product/35833076","magnetPrice":"$9.99",
 "facts": "Guinness World Records reported on December 8 that Stefano Clerici, 26, owns 24,776 different sugar packets, the largest collection of its kind as measured on September 13. Clerici began collecting at 15 after a family hike in the Dolomites. His packets come from 113 countries and are organized in plastic folders and binders; friends, relatives and other collectors help him find and trade them.",
 "why": "The collection preserves tiny pieces of graphic, travel and hospitality history that Clerici believes may become less common as cafes standardize their packets. The exact count belongs to the September measurement, while December 8 is the feature-publication date. His long-term goals—one packet from every country and perhaps 100,000 packets—are ambitions, not part of the certified total.",
 "angle": "The count, certification, collection method and two dates end above. The Blappos interpretation: Guanzate's sugar guy has turned every coffee break into an international acquisition meeting. The cafe archive, packets, drawers, map and cup are disclosed original AI-generated editorial illustration—not Stefano, his real collection, copied packaging, a cafe brand or documentary photography.",
