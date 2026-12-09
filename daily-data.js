@@ -6981,3 +6981,5 @@ const dec8StagingStories = [
 ];
 window.dailyStories = window.dailyStories.filter(story => !dec8StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec8StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 8 purchase gate cleared: Printify published and linked each exact physical magnet before live-page and social release.
+// December 8 social release gate: exact products, source links, complete artwork and affiliate cards are ready for page generation and post-deployment verification.
