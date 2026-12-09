@@ -6939,7 +6939,7 @@ const dec8StagingStories = [
 "date": "Dec 8, 2026",
 "place": "Low Earth orbit",
 "image": "assets/cards/dec8-space-marathon.png",
-"title": "An Astronaut Ran the Memphis Marathon While Orbiting Earth",
+"title": "An Astronaut Ran the Memphis Marathon While Orbiting Earth","magnetUrl":"https://blappos.printify.me/product/35833089","magnetPrice":"$9.99",
 "facts": "The Washington Post reported on December 8 that NASA astronaut Anil Menon completed the 26.2-mile St. Jude Memphis Marathon on an International Space Station treadmill on December 5. A harness and bungee cords held him to the belt in microgravity. Menon said he finished in 3 hours 47 minutes—his personal best—while the station completed two full Earth orbits.",
 "why": "Exercise is critical during long spaceflight because microgravity weakens muscles and bones, but treadmill running in orbit requires a restraint system and adaptation to an unfamiliar gait. Menon taped water packs and nutrition bars near the machine, floated to rest afterward and used wipes instead of a shower. The race happened December 5; the detailed interview was published December 8.",
 "angle": "The distance, time, equipment, exercise context and two clocks end above. The Blappos interpretation: Menon found the only marathon course where missing every turn still completes two laps of Earth. The runner, station interior, treadmill, Earth, harness, water pouch and floating blueberries are disclosed original AI-generated editorial illustration—not Menon, the ISS, a NASA image, a St. Jude mark or documentary photography.",
