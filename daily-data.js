@@ -7038,7 +7038,7 @@ const dec9StagingStories = [
 "date": "Dec 9, 2026",
 "place": "Warsaw, Poland",
 "image": "assets/cards/dec9-chimp-painting.png",
-"title": "Poland's National Museum Put a Chimpanzee on the Artist List",
+"title": "Poland's National Museum Put a Chimpanzee on the Artist List","magnetUrl":"https://blappos.printify.me/product/35893552","magnetPrice":"$9.99",
 "facts": "The Associated Press reported on December 9 that Butterfly in Flight, a colorful abstract painting by Lucy, a 23-year-old chimpanzee at Warsaw Zoo, is included in the National Museum in Warsaw's Bestiary exhibition. Caregiver Katarzyna Wejchert said Lucy became interested after watching her draw near the enclosure, first using pencils and then brushes and paint. Other reporting dates the painting to 2016; the exhibition runs from November 20, 2026 through March 14, 2027.",
 "why": "The museum describes Bestiary as an examination of how people represent animals and shape human-animal relationships, so Lucy's work is more than an isolated novelty inside the exhibition's argument. The evidence supports Lucy's authorship as attributed by her caregiver and the work's inclusion in the show. It does not establish that the museum commissioned the painting, owns it, or has settled the broader philosophical question of what makes an artist.",
 "angle": "The attribution, caregiver account, exhibition context and dates end above. The Blappos interpretation: the museum hired outside the species and the human critics immediately began pretending they had always understood the brushwork. Lucy and the gallery visitors are fictionalized in disclosed original AI-generated editorial illustration—not documentary portraits, the exhibited canvas or a museum installation photograph.",
