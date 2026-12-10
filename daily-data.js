@@ -6984,3 +6984,76 @@ window.dailyStories.unshift(...dec8StagingStories.filter(story => story.magnetUr
 // December 8 purchase gate cleared: Printify published and linked each exact physical magnet before live-page and social release.
 // December 8 social release gate: exact products, source links, complete artwork and affiliate cards are ready for page generation and post-deployment verification.
 // December 8 Pages generation gate cleared: permanent story pages contain the exact Printify destinations; social release may proceed.
+const dec9StagingStories = [
+{
+"id": "dec9-squirrel-lights",
+"isoDate": "2026-12-09",
+"month": "December 2026",
+"date": "Dec 9, 2026",
+"place": "Airdrie, Alberta",
+"image": "assets/cards/dec9-squirrel-lights.png",
+"title": "Fifteen Christmas Trees Went Dark; the Suspects Have Cheek Pouches",
+"facts": "UPI reported on December 9 that organizers of the volunteer-run Airdrie Festival of Lights found bulbs missing from about 15 decorated trees before the December 1 opening. Some strands had been picked clean and wires were damaged. City bucket-truck crews found chewed wiring high in the branches, leading organizers to suspect squirrels; crows or magpies remained possible, and the organizers said they had no direct video or eyewitness proof. Replacing roughly one-third of the damaged lights cost more than C$1,000.",
+"why": "The story is a tidy lesson in distinguishing a strong inference from a proven culprit. The location of the damage and chewed wires weakened the initial child-mischief theory, but they did not identify an animal beyond doubt. Organizers left repaired lights on continuously so the bulbs would be less likely to resemble food and plan to remove the strands after the season. The official festival runs December 1–31 as a free, donation-supported community display.",
+"angle": "The missing bulbs, damaged wires, replacement cost and uncertainty end above. The Blappos interpretation: Airdrie's holiday display accidentally opened an all-you-can-carry jewel buffet for the local squirrel union. The squirrel, bucket worker, snowy park and glowing bulb are disclosed original AI-generated editorial illustration—not evidence of the culprit, a festival photograph or a city logo.",
+"amazonLinks": [
+{"title":"LightKeeper Pro Incandescent Christmas Light Repair Tool","image":"https://m.media-amazon.com/images/P/B000R8KBOK.01.LZZZZZZZ.jpg","alt":"LightKeeper Pro Christmas light repair tool","quip":"For restoring an incandescent display after the neighborhood wildlife has completed its electrical inspection.","salesPriority":5,"url":"https://www.amazon.com/dp/B000R8KBOK?tag=blappos-20"},
+{"title":"Brome Squirrel Buster Plus Bird Feeder","image":"https://m.media-amazon.com/images/P/B000HHQ8N4.01.LZZZZZZZ.jpg","alt":"Brome Squirrel Buster Plus bird feeder","quip":"A purpose-built negotiation device for anyone whose squirrels have mistaken the holiday inventory for snacks.","salesPriority":5,"url":"https://www.amazon.com/dp/B000HHQ8N4?tag=blappos-20"},
+{"title":"Outwitting Squirrels","image":"https://m.media-amazon.com/images/P/1612126545.01.LZZZZZZZ.jpg","alt":"Cover of Outwitting Squirrels by Bill Adler Jr.","quip":"Field strategy for the next phase of Airdrie's extremely unofficial bulb-versus-rodent campaign.","salesPriority":4,"url":"https://www.amazon.com/dp/1612126545?tag=blappos-20"}
+],
+"source": "https://www.upi.com/Odd_News/2026/12/09/canada-Airdrie-alberta-squirrels-christmas-lights/6211796839210/",
+"sourceName": "Read UPI's December 9 report and the Airdrie Festival of Lights information",
+"sourcePublisher": "UPI / Airdrie Festival of Lights",
+"xSourcePublisher": "UPI",
+"socialSummary": "UPI reported that bulbs vanished from about 15 trees at Alberta's Airdrie Festival of Lights and crews found chewed wires high in the branches. Organizers suspect squirrels but say there is no direct proof; replacement lights cost more than C$1,000.",
+"socialPunchline": "Blappos: The display accidentally opened a jewel buffet for the local squirrel union."
+},
+{
+"id": "dec9-skateboard-juggling",
+"isoDate": "2026-12-09",
+"month": "December 2026",
+"date": "Dec 9, 2026",
+"place": "Venice Beach, California",
+"image": "assets/cards/dec9-skateboard-juggling.png",
+"title": "She Juggled Swords on a Skateboard. The Balls Were the Hard Part.",
+"facts": "Guinness World Records reported on December 9 that Lena Adams set two skateboard-juggling records at Venice Beach on April 23. She completed 300 consecutive catches while juggling three swords on a moving skateboard. Hours later, she successfully juggled six blue balls on the board, completing the required 12 catches—twice the number of objects—to claim a second record.",
+"why": "The two titles sound similar but test different control problems. Adams said the sword attempt took about 10 minutes, while the six-ball record required roughly an hour and a half because the lighter balls reacted more to wind and demanded a tighter pattern. She trained with two-pound clubs to build strength and had begun juggling only two years earlier. December 9 is the feature date; April 23 is the attempt date.",
+"angle": "The categories, catch counts, equipment and two clocks end above. The Blappos interpretation: three swords behaved professionally; six innocent blue balls filed a workplace grievance. The skateboarder is a fictional figure in disclosed original AI-generated editorial illustration—not Adams, attempt footage, a Guinness logo or safety instruction. Do not imitate the sword feat.",
+"amazonLinks": [
+{"title":"Juggling for the Complete Klutz","image":"https://m.media-amazon.com/images/P/1591744482.01.LZZZZZZZ.jpg","alt":"Juggling for the Complete Klutz book and practice materials","quip":"A ground-level introduction for readers wisely beginning several risk categories below moving swords.","salesPriority":5,"url":"https://www.amazon.com/dp/1591744482?tag=blappos-20"},
+{"title":"The Skateboard Art of Jim Phillips","image":"https://m.media-amazon.com/images/P/0764328077.01.LZZZZZZZ.jpg","alt":"Cover of The Skateboard Art of Jim Phillips","quip":"A visual history of skateboard graphics for the board that has already survived enough airborne objects.","salesPriority":5,"url":"https://www.amazon.com/dp/0764328077?tag=blappos-20"},
+{"title":"Guinness World Records 2027","image":"https://m.media-amazon.com/images/P/1806500256.01.LZZZZZZZ.jpg","alt":"Cover of Guinness World Records 2027","quip":"The annual catalog for checking which improbable combinations of balance, speed and objects now have rules.","salesPriority":4,"url":"https://www.amazon.com/dp/1806500256?tag=blappos-20"}
+],
+"source": "https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder",
+"sourceName": "Read Guinness World Records' December 9 feature",
+"sourcePublisher": "Guinness World Records",
+"xSourcePublisher": "Guinness",
+"socialSummary": "Guinness World Records reported that Lena Adams made 300 consecutive catches juggling three swords on a skateboard, then set a second title by completing 12 catches with six balls. The records were set April 23 and featured December 9.",
+"socialPunchline": "Blappos: Three swords behaved professionally; six blue balls filed a workplace grievance."
+},
+{
+"id": "dec9-chimp-painting",
+"isoDate": "2026-12-09",
+"month": "December 2026",
+"date": "Dec 9, 2026",
+"place": "Warsaw, Poland",
+"image": "assets/cards/dec9-chimp-painting.png",
+"title": "Poland's National Museum Put a Chimpanzee on the Artist List",
+"facts": "The Associated Press reported on December 9 that Butterfly in Flight, a colorful abstract painting by Lucy, a 23-year-old chimpanzee at Warsaw Zoo, is included in the National Museum in Warsaw's Bestiary exhibition. Caregiver Katarzyna Wejchert said Lucy became interested after watching her draw near the enclosure, first using pencils and then brushes and paint. Other reporting dates the painting to 2016; the exhibition runs from November 20, 2026 through March 14, 2027.",
+"why": "The museum describes Bestiary as an examination of how people represent animals and shape human-animal relationships, so Lucy's work is more than an isolated novelty inside the exhibition's argument. The evidence supports Lucy's authorship as attributed by her caregiver and the work's inclusion in the show. It does not establish that the museum commissioned the painting, owns it, or has settled the broader philosophical question of what makes an artist.",
+"angle": "The attribution, caregiver account, exhibition context and dates end above. The Blappos interpretation: the museum hired outside the species and the human critics immediately began pretending they had always understood the brushwork. Lucy and the gallery visitors are fictionalized in disclosed original AI-generated editorial illustration—not documentary portraits, the exhibited canvas or a museum installation photograph.",
+"amazonLinks": [
+{"title":"The Art Instinct","image":"https://m.media-amazon.com/images/P/1608190552.01.LZZZZZZZ.jpg","alt":"Cover of The Art Instinct by Denis Dutton","quip":"An evolutionary argument about art and beauty for the gallery conversation that just crossed a species line.","salesPriority":5,"url":"https://www.amazon.com/dp/1608190552?tag=blappos-20"},
+{"title":"Are We Smart Enough to Know How Smart Animals Are?","image":"https://m.media-amazon.com/images/P/0393353664.01.LZZZZZZZ.jpg","alt":"Cover of Are We Smart Enough to Know How Smart Animals Are by Frans de Waal","quip":"A primatologist's challenge to human assumptions—useful before grading a chimpanzee's studio practice.","salesPriority":5,"url":"https://www.amazon.com/dp/0393353664?tag=blappos-20"},
+{"title":"The Story of Art","image":"https://m.media-amazon.com/images/P/0714832472.01.LZZZZZZZ.jpg","alt":"Cover of The Story of Art by E. H. Gombrich","quip":"A classic museum companion now facing one unusually persuasive request for a revised species index.","salesPriority":4,"url":"https://www.amazon.com/dp/0714832472?tag=blappos-20"}
+],
+"source": "https://apnews.com/article/bf73192fbe1456806a4d3b06bde5889c",
+"sourceName": "Read the Associated Press' December 9 report and the National Museum in Warsaw exhibition page",
+"sourcePublisher": "Associated Press / National Museum in Warsaw",
+"xSourcePublisher": "AP",
+"socialSummary": "The Associated Press reported that Butterfly in Flight, a painting attributed to Warsaw Zoo chimpanzee Lucy, appears in the National Museum in Warsaw's Bestiary exhibition. Her caregiver says Lucy began painting after watching her draw.",
+"socialPunchline": "Blappos: The museum hired outside the species."
+}
+];
+window.dailyStories = window.dailyStories.filter(story => !dec9StagingStories.some(item => item.id === story.id));
+window.dailyStories.unshift(...dec9StagingStories.filter(story => story.magnetUrl && story.magnetPrice));

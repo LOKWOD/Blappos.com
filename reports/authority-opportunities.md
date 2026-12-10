@@ -2,6 +2,28 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-10 — December 9 inference, category and provenance matrix
+
+### Airdrie Festival of Lights
+- Target: Volunteer organizers responsible for the light display and its public account of the damaged strands
+- Route: https://airdrielights.com/
+- Asset match: https://blappos.com/verification/#dec9-squirrel-lights
+- Honest angle: A concise inference-versus-proof case study that preserves the missing-bulb count, chewed high wiring, replacement cost and alternative bird possibility without promoting the squirrel theory to an eyewitness fact. Offer only as a fact-checkable public reference or correction target.
+
+### Guinness World Records editorial team
+- Target: Records and editorial staff responsible for Lena Adams's skateboard-juggling feature
+- Route: https://www.guinnessworldrecords.com/contact/record-enquiry
+- Asset match: https://blappos.com/verification/#dec9-skateboard-juggling
+- Honest angle: A category-and-clock digest that keeps the 300 sword catches separate from the 12 six-ball catches and distinguishes the April 23 attempts from the December 9 feature. Offer only if the team considers the summary accurate and useful.
+
+### National Museum in Warsaw press office
+- Target: Press and exhibition staff responsible for Bestiary
+- Route: https://mnw.pl/en/press-materials
+- Asset match: https://blappos.com/verification/#dec9-chimp-painting
+- Honest angle: An English-language provenance reference connecting the museum's stated exhibition frame to the Associated Press caregiver attribution while explicitly declining to infer commission, ownership or a settled definition of art. Offer only as a correction-ready resource.
+
+Status: qualified and logged; no email, form, comment, account, purchase or link request was sent.
+
 
 ## 2026-12-06 — December 5 civic-scale, heritage-review and independent-tradition matrix
 
