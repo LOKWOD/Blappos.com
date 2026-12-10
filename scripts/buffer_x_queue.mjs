@@ -447,7 +447,12 @@ async function main() {
     });
     const payload = result.createPost;
     if (payload.__typename !== 'PostActionSuccess') {
-      throw new Error(`Buffer rejected ${story.id}: ${payload.message || payload.__typename}`);
+      const rejection = payload.message || payload.__typename;
+      if (/same content is already scheduled or was sent/i.test(rejection)) {
+        console.log(`Skipped duplicate ${story.id} on ${selected.channel.service}: ${rejection}`);
+        continue;
+      }
+      throw new Error(`Buffer rejected ${story.id}: ${rejection}`);
     }
     console.log(`Queued ${story.id} on ${selected.channel.service} as Buffer post ${payload.post.id} for ${payload.post.dueAt} using ${effectiveMode}`);
     }

@@ -7057,3 +7057,5 @@ const dec9StagingStories = [
 ];
 window.dailyStories = window.dailyStories.filter(story => !dec9StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec9StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+// December 9 purchase gate cleared: all three exact Printify products show the matching artwork, $9.99 price and enabled Add to cart control.
+// December 9 release gate: permanent pages and social distribution may proceed from this verified purchasable edition.
