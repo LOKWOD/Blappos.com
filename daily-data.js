@@ -7015,7 +7015,7 @@ const dec9StagingStories = [
 "date": "Dec 9, 2026",
 "place": "Venice Beach, California",
 "image": "assets/cards/dec9-skateboard-juggling.png",
-"title": "She Juggled Swords on a Skateboard. The Balls Were the Hard Part.",
+"title": "She Juggled Swords on a Skateboard. The Balls Were the Hard Part.","magnetUrl":"https://blappos.printify.me/product/35893547","magnetPrice":"$9.99",
 "facts": "Guinness World Records reported on December 9 that Lena Adams set two skateboard-juggling records at Venice Beach on April 23. She completed 300 consecutive catches while juggling three swords on a moving skateboard. Hours later, she successfully juggled six blue balls on the board, completing the required 12 catches—twice the number of objects—to claim a second record.",
 "why": "The two titles sound similar but test different control problems. Adams said the sword attempt took about 10 minutes, while the six-ball record required roughly an hour and a half because the lighter balls reacted more to wind and demanded a tighter pattern. She trained with two-pound clubs to build strength and had begun juggling only two years earlier. December 9 is the feature date; April 23 is the attempt date.",
 "angle": "The categories, catch counts, equipment and two clocks end above. The Blappos interpretation: three swords behaved professionally; six innocent blue balls filed a workplace grievance. The skateboarder is a fictional figure in disclosed original AI-generated editorial illustration—not Adams, attempt footage, a Guinness logo or safety instruction. Do not imitate the sword feat.",
