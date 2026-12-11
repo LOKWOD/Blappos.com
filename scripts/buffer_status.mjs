@@ -26,10 +26,13 @@ async function graphql(query, variables = {}) {
 }
 
 function loadEdition() {
-  const source = fs.readFileSync('daily-data.js', 'utf8');
+  const sources = ['daily-data.js', 'daily-data-dec10.js']
+    .filter(file => fs.existsSync(file))
+    .map(file => fs.readFileSync(file, 'utf8'))
+    .join('\n');
   const context = { window: {} };
   vm.createContext(context);
-  vm.runInContext(source, context, { filename: 'daily-data.js' });
+  vm.runInContext(sources, context, { filename: 'daily-data-bundle.js' });
   const stories = [...(context.window.dailyStories || [])]
     .filter(story => story.id && story.isoDate)
     .sort((a, b) => b.isoDate.localeCompare(a.isoDate));
