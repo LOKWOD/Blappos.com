@@ -71,3 +71,5 @@ const dec10StagingStories = [
 ];
 window.dailyStories = window.dailyStories.filter(story => !dec10StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec10StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
+
+// December 10 purchase gate cleared: all three exact Printify products show matching artwork, $9.99 price and enabled Add to cart control.
