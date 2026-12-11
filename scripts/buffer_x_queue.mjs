@@ -119,6 +119,9 @@ function postText(story, service) {
 
 function hasRequiredContext(post, story, service) {
   const text = String(post.text || '');
+  const factualContextPresent = service === 'twitter'
+    ? text === xText(story, SITE_URL + '/stories/' + story.id + '/')
+    : text.includes(factualSummary(story));
   const sourcePresent = service === 'instagram'
     ? text.includes(story.source) || (text.includes(`Source credit: ${sourcePublisher(story)}`) && text.includes('exact reporting link is on the Blappos story'))
     : text.includes(story.source);
@@ -128,7 +131,7 @@ function hasRequiredContext(post, story, service) {
   return text.includes(`/stories/${story.id}/`) &&
     sourcePresent &&
     artDisclosurePresent &&
-    text.includes(factualSummary(story)) &&
+    factualContextPresent &&
     !/Blappos:\s*Blappos:/i.test(text) &&
     text.includes(`Blappos: ${satiricalPunchline(story)}`);
 }
