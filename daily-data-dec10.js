@@ -29,7 +29,7 @@ const dec10StagingStories = [
 "date": "Dec 10, 2026",
 "place": "Brookline, Massachusetts",
 "image": "assets/cards/dec10-owl-alibi.jpg",
-"title": "Brookline Caught an Owl. The Head-Swooping Case Stayed Open.",
+"title": "Brookline Caught an Owl. The Head-Swooping Case Stayed Open.","magnetUrl":"https://blappos.printify.me/product/35948159","magnetPrice":"$9.99",
 "facts": "CBS Boston reported on December 10 that Brookline animal-control officers had captured a barred owl near Griggs Park after weeks of attacks on pedestrians, but new reports arrived after the capture. Reporter Milena Fernsler, who was attacked on Halloween, told the station she had identified 41 other people with similar accounts. Animal Control Officer Brian Bridges said officials believed a second owl remained and were trying to locate it.",
 "why": "The sequence is a clean example of why timing and uncertainty matter in wildlife reporting. Territorial behavior made the first owl a plausible suspect, but a capture followed by additional reports weakened the inference that one bird explained every incident. The reporting does not identify which owl caused which attack, establish a motive, or turn a wild animal into a criminal defendant; professionals, not residents, should handle or relocate wildlife.",
 "angle": "The reported attacks, capture, later calls and unresolved identification end above. The Blappos interpretation: the suspect had wings, a neighborhood full of witnesses and an alibi that arrived by swoop. The owls, officer, map and feather trails are disclosed original AI-generated editorial illustration—not a real bird, victim, agency employee, attack reconstruction or evidentiary diagram.",
