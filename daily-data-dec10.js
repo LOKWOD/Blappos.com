@@ -73,3 +73,5 @@ window.dailyStories = window.dailyStories.filter(story => !dec10StagingStories.s
 window.dailyStories.unshift(...dec10StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
 // December 10 purchase gate cleared: all three exact Printify products show matching artwork, $9.99 price and enabled Add to cart control.
+
+// December 10 Pages gate cleared: all three permanent story pages contain their exact matching Printify destinations; queue social posts.
