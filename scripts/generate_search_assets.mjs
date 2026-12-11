@@ -17,6 +17,16 @@ function loadStories(file, variable) {
   return context.window[variable] || [];
 }
 
+function loadStoryFiles(files, variable) {
+  const context = { window: {} };
+  vm.createContext(context);
+  for (const file of files) {
+    const source = fs.readFileSync(path.join(root, file), 'utf8');
+    vm.runInContext(source, context, { filename: file });
+  }
+  return context.window[variable] || [];
+}
+
 function escapeHtml(value = '') {
   return String(value)
     .replaceAll('&', '&amp;')
@@ -269,7 +279,7 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStories('daily-data.js', 'dailyStories')]
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js'], 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
@@ -469,7 +479,7 @@ const featured = chronological[0];
 homepage = homepage.replace(/(<a class="hero-card" href=")[^"]*(" data-story=")[^"]*/, `$1stories/${featured.id}/$2${featured.id}`)
   .replace(/(<img src="assets\/cards\/)[^"]*(" alt="Featured Blappos illustration of )[^"]*/, `$1${absoluteImage(featured).split('/').at(-1)}$2${escapeHtml(featured.title)}`);
 // Version each data script by its content so returning readers see new editions.
-for (const asset of ['daily-data.js', 'archive-data.js', 'script.js']) {
+for (const asset of ['daily-data.js', 'daily-data-dec10.js', 'archive-data.js', 'script.js']) {
   const revision = createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 12);
   homepage = homepage.replace(new RegExp(`src="${asset.replaceAll('.', '\\.')}(?:\\?[^"]*)?"`, 'g'), `src="${asset}?v=${revision}"`);
 }

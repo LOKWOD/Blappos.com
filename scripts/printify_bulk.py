@@ -19,7 +19,7 @@ ALIASES = {
     # Sep. 11 reused the already-rendered tall-horse art for its Printify product.
     "sep11-tallest-horse": "sep10-tallest-horse",
 }
-DATA_FILES = (Path("daily-data.js"), Path("archive-data.js"))
+DATA_FILES = (Path("daily-data.js"), Path("daily-data-dec10.js"), Path("archive-data.js"))
 RASTER_SUFFIXES = {".webp", ".jpg", ".jpeg", ".png"}
 ID_PATTERN = re.compile(r'(?:^|[,{]\s*)(?:"id"|\'id\'|id)\s*:\s*(["\'])(.*?)\1', re.MULTILINE)
 

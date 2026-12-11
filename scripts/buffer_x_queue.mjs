@@ -38,10 +38,12 @@ async function graphql(query, variables = {}) {
 }
 
 function loadStories() {
-  const source = fs.readFileSync('daily-data.js', 'utf8');
   const context = { window: {} };
   vm.createContext(context);
-  vm.runInContext(source, context, { filename: 'daily-data.js' });
+  for (const file of ['daily-data.js', 'daily-data-dec10.js']) {
+    const source = fs.readFileSync(file, 'utf8');
+    vm.runInContext(source, context, { filename: file });
+  }
   return [...(context.window.dailyStories || [])]
     .filter(story => story.id && story.isoDate && story.image && story.title && story.magnetUrl && story.magnetPrice)
     .sort((a, b) => b.isoDate.localeCompare(a.isoDate));

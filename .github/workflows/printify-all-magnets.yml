@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - daily-data.js
+      - daily-data-dec10.js
       - archive-data.js
       - assets/cards/**
       - scripts/printify_bulk.py

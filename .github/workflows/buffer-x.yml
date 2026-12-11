@@ -21,6 +21,7 @@ on:
     branches: [main]
     paths:
       - daily-data.js
+      - daily-data-dec10.js
       - assets/cards/**
       - stories/**
       - scripts/buffer_x_queue.mjs
