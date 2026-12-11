@@ -52,7 +52,7 @@ const dec10StagingStories = [
 "date": "Dec 10, 2026",
 "place": "Leiper's Fork, Tennessee",
 "image": "assets/cards/dec10-bologna-marshal.jpg",
-"title": "A Fried Bologna Sandwich Became a Christmas Parade Grand Marshal",
+"title": "A Fried Bologna Sandwich Became a Christmas Parade Grand Marshal","magnetUrl":"https://blappos.printify.me/product/35948163","magnetPrice":"$9.99",
 "facts": "The Associated Press reported on December 10 that Leiper's Fork selected the town's fried bologna sandwich as grand marshal of its annual Christmas parade. Parade director Carla Harris said organizers would keep the sandwich's Saturday appearance a surprise. The unincorporated town's tractor-parade tradition now draws about 10,000 to 12,000 people, and a local restaurant manager said fried-bologna sales had tripled after a celebrity praised the dish.",
 "why": "A grand marshal is normally a person chosen to lead and represent a parade; giving the ceremonial role to a local food turns a familiar menu item into shared civic identity and destination marketing. The attendance and sales figures come from people involved in the parade and restaurant, not audited studies, and the December 10 report preceded the actual parade reveal.",
 "angle": "The appointment, organizer statements, attendance estimate, sales claim and pre-parade clock end above. The Blappos interpretation: Leiper's Fork finally found a grand marshal who can lead the parade and become lunch without changing clothes. The sandwich, tractor, crowd and rural route are disclosed original AI-generated editorial illustration—not the real parade, restaurant dish, celebrity, official float or documentary photograph.",
