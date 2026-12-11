@@ -2,6 +2,28 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-11 — December 10 measurement, wildlife inference and civic-symbol matrix
+
+### Museum of Science, Boston — media relations
+- Target: Museum staff responsible for the Boston Innovators Play Land public program and installation context
+- Route: https://www.mos.org/press
+- Asset match: https://blappos.com/verification/#dec10-toy-circuit
+- Honest angle: A compact measurement-and-program digest preserving the certified 2,627.68-foot length, 15,204-part count, installation dimensions and distinction between an organizer forecast and measured educational impact. Offer only as a correction-ready public reference.
+
+### Brookline Animal Control
+- Target: The municipal team responsible for the capture, continuing reports and wildlife-safety updates
+- Route: https://www.brooklinema.gov/154/Animal-Control
+- Asset match: https://blappos.com/verification/#dec10-owl-alibi
+- Honest angle: A chronology showing how the evidence changed after the first owl's capture and why no individual bird should be assigned every attack. Offer only if the department considers the summary accurate and useful for explaining evidence limits.
+
+### Leiper's Fork Christmas Parade organizers
+- Target: The local organizers responsible for the fried-bologna grand-marshal appointment
+- Route: https://visitfranklin.com/events/leipers-fork-christmas-parade/
+- Asset match: https://blappos.com/verification/#dec10-bologna-marshal
+- Honest angle: A source-linked civic-tradition note that distinguishes the appointment from the still-unrevealed parade presentation and labels attendance and sales figures as participant estimates. Offer only as a fact-checkable public reference.
+
+Status: qualified and logged; no email, form, comment, account, purchase or link request was sent.
+
 ## 2026-12-10 — December 9 inference, category and provenance matrix
 
 ### Airdrie Festival of Lights
