@@ -6,7 +6,7 @@ const dec10StagingStories = [
 "date": "Dec 10, 2026",
 "place": "Boston, Massachusetts",
 "image": "assets/cards/dec10-toy-circuit.jpg",
-"title": "Boston Built a 2,627-Foot Toy Circuit Around a Glowing Globe",
+"title": "Boston Built a 2,627-Foot Toy Circuit Around a Glowing Globe","magnetUrl":"https://blappos.printify.me/product/35948156","magnetPrice":"$9.99",
 "facts": "Guinness World Records reported on December 10 that GE Vernova and SNAP CIRCUITS created the longest parallel toy circuit at Boston's Museum of Science. The 2,627.68-foot (800.916-meter) installation used 15,204 snap-together parts on a 28-by-16-foot structure, included a light-up globe, and was unveiled December 8 as part of the Boston Innovators Play Land program.",
 "why": "The certified measurement turns a children's electronics system into a public engineering demonstration: the circuit was nearly half a mile long and roughly 57 times the minimum length required for the category. Guinness says the broader initiative has donated more than 80,000 STEAM toys worldwide and expects the Boston installation to reach more than 1,000 public-school students. Those program figures describe the organizers' initiative and forecast, not independent impact measurements.",
 "angle": "The certified length, part count, dimensions, dates and program claims end above. The Blappos interpretation: Boston gave electricity every possible shortcut and it still took the scenic route. The museum hall, visitors, globe and circuit are disclosed original AI-generated editorial illustration—not the actual installation, a product diagram, event photograph, corporate mark or Guinness logo.",
