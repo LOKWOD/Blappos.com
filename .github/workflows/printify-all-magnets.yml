@@ -6,6 +6,7 @@ on:
     paths:
       - daily-data.js
       - daily-data-dec10.js
+      - daily-data-dec11.js
       - archive-data.js
       - assets/cards/**
       - scripts/printify_bulk.py

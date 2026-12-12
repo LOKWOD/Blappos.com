@@ -22,6 +22,7 @@ on:
     paths:
       - daily-data.js
       - daily-data-dec10.js
+      - daily-data-dec11.js
       - assets/cards/**
       - stories/**
       - scripts/buffer_x_queue.mjs

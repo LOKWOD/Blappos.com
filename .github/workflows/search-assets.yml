@@ -7,6 +7,7 @@ on:
     paths:
       - daily-data.js
       - daily-data-dec10.js
+      - daily-data-dec11.js
       - archive-data.js
       - scripts/generate_search_assets.mjs
       - .github/workflows/search-assets.yml

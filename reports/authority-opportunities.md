@@ -2,6 +2,29 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-12 — December 11 proof-clock and primary-source digest
+
+### Illinois Natural History Survey / Prairie Research Institute
+- Target: Collections and research staff associated with the preserved gartersnake and public species account
+- Route: https://inhs.illinois.edu/
+- Asset match: https://blappos.com/verification/#dec11-snake-jar
+- Honest angle: A concise specimen-to-species evidence ladder that links the ZooKeys paper, separates morphology from mitochondrial support, preserves the 1965/2022/December 4/December 11 clocks and states the conservation claim ceiling.
+- Status: Qualified opportunity only; no outreach sent.
+
+### Guinness World Records — press office
+- Target: Editors responsible for human-achievement records and measurement methodology
+- Route: https://www.guinnessworldrecords.com/contact/press-enquiry
+- Asset match: https://blappos.com/verification/#dec11-arm-hair
+- Honest angle: A reusable example of how to separate official measurement date from feature date and keep the 25-centimeter result inside its single-hair, male-category boundary.
+- Status: Qualified opportunity only; no outreach sent.
+
+### Chris Kenning / USA TODAY
+- Target: The reporter whose December 11 account supplied the plan, test and permission-status details
+- Route: https://linktr.ee/chris_kenning
+- Asset match: https://blappos.com/verification/#dec11-ocean-wheel
+- Honest angle: A compact plan-versus-outcome digest preserving the failed late-October test, tentative December 19 departure, unanswered authorization question and exact source credit.
+- Status: Qualified opportunity only; no outreach sent.
+
 ## 2026-12-11 — December 10 measurement, wildlife inference and civic-symbol matrix
 
 ### Museum of Science, Boston — media relations
