@@ -37,6 +37,20 @@ def request(method, path, token, payload=None):
         raise RuntimeError(f"Printify {method} {path} failed ({error.code}): {detail}") from error
 
 
+def upload_image(token, payload):
+    """Retry Printify's transient image-processing failure without retrying other API errors."""
+    for attempt in range(5):
+        try:
+            return request("POST", "/uploads/images.json", token, payload)
+        except RuntimeError as error:
+            is_transient = '"code":10300' in str(error) or '"code": 10300' in str(error)
+            if not is_transient or attempt == 4:
+                raise
+            delay = 15 * (attempt + 1)
+            print(f"Printify image upload returned 10300; retrying in {delay}s ({attempt + 2}/5)", flush=True)
+            time.sleep(delay)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--shop-id", required=True)
@@ -62,7 +76,7 @@ def main():
         image_bytes = converted.getvalue()
         upload_suffix = ".png"
 
-    upload = request("POST", "/uploads/images.json", token, {
+    upload = upload_image(token, {
         "file_name": f"{args.story_id}{upload_suffix}",
         "contents": base64.b64encode(image_bytes).decode(),
     })
