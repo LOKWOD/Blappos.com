@@ -52,7 +52,7 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "Brandon, Manitoba",
     "image": "assets/cards/dec12-christmas-weed.jpg",
-    "title": "A Decorated Roadside Weed Became So Popular the City Moved It to a Bus Stop",
+    "title": "A Decorated Roadside Weed Became So Popular the City Moved It to a Bus Stop","magnetUrl":"https://blappos.printify.me/product/36056240","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "The Brandon Sun reported on December 12 that residents had transformed a weed growing through a Richmond Avenue median into a community Christmas attraction. Brad Edwards hung the first gold ornament on December 1; neighbors added lights and decorations, and the plant drew enough passing attention that Brandon officials moved it two blocks to a transit stop beside the sidewalk.",
