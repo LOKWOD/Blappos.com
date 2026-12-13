@@ -59,7 +59,10 @@ function isoDate(story) {
 }
 
 function verificationLink(story) {
-  const anchors = {\n    'dec12-pudding': 'dec12-pudding',\n    'dec12-christmas-weed': 'dec12-christmas-weed',\n    'dec12-balloon-house': 'dec12-balloon-house',
+  const anchors = {
+    'dec12-pudding': 'dec12-pudding',
+    'dec12-christmas-weed': 'dec12-christmas-weed',
+    'dec12-balloon-house': 'dec12-balloon-house',
     'nov28-indoor-species': 'nov28-indoor-species',
     'nov28-parade-do-over': 'nov28-parade-do-over',
     'nov28-cash-pinata': 'nov28-cash-pinata',

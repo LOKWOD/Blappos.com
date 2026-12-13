@@ -6,9 +6,9 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "North Oxfordshire, England",
     "image": "assets/cards/dec12-pudding.jpg",
-    "title": "A Family Finally Ate the Christmas Pudding That Had Waited Since 1974","magnetUrl":"https://blappos.printify.me/product/36056236","magnetPrice":"$9.99",
-    "magnetUrl": "",
-    "magnetPrice": "",
+    "title": "A Family Finally Ate the Christmas Pudding That Had Waited Since 1974",
+    "magnetUrl": "https://blappos.printify.me/product/36056236",
+    "magnetPrice": "$9.99",
     "facts": "The Washington Post reported on December 12 that 14 descendants of Daphne Townsend, spanning four generations, gathered on November 29 to eat the Christmas pudding she made in 1974. The pudding had moved from cupboard to cupboard as a family heirloom, was inherited by Graham Wallington after his father died in 2023, and was rehydrated with small additions of Guinness and brandy for about two months before being steamed and served.",
     "why": "The story is funny because a dessert became a 52-year custodial responsibility, but it also shows why one anecdote is not food-safety guidance. Rutgers food microbiologist Don Schaffner told the Post that high sugar, dried fruit and baking can create low water activity, alcohol inhibits many bacteria, and steaming kills many active organisms. He also said those factors do not eliminate every risk. The family reported no illness; that outcome does not make arbitrarily old food safe to copy.",
     "angle": "The maker, 1974 origin, inheritance, November 29 meal, preparation and expert limits end above. The Blappos interpretation: the pudding outlived several kitchens, two generations of storage policy and every reasonable best-before date. The family, dining room, pudding, wrapping and calendar are disclosed original AI-generated editorial illustration—not the Wallington family, Townsend's actual pudding, a food-safety endorsement or a documentary photograph.",
@@ -52,9 +52,9 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "Brandon, Manitoba",
     "image": "assets/cards/dec12-christmas-weed.jpg",
-    "title": "A Decorated Roadside Weed Became So Popular the City Moved It to a Bus Stop","magnetUrl":"https://blappos.printify.me/product/36056240","magnetPrice":"$9.99",
-    "magnetUrl": "",
-    "magnetPrice": "",
+    "title": "A Decorated Roadside Weed Became So Popular the City Moved It to a Bus Stop",
+    "magnetUrl": "https://blappos.printify.me/product/36056240",
+    "magnetPrice": "$9.99",
     "facts": "The Brandon Sun reported on December 12 that residents had transformed a weed growing through a Richmond Avenue median into a community Christmas attraction. Brad Edwards hung the first gold ornament on December 1; neighbors added lights and decorations, and the plant drew enough passing attention that Brandon officials moved it two blocks to a transit stop beside the sidewalk.",
     "why": "The official police release makes the traffic consequence as important as the joke: admiration and decorating had begun in the roadway, so the city preserved the landmark while relocating it to a safer public place. The phenomenon also inspired a $22 bumper-sticker fundraiser tied to the weed's original 22nd Street location, with proceeds intended for the annual Westman and Area Traditional Christmas Dinner. The report describes that plan, not audited fundraising results.",
     "angle": "The original ornament, community additions, traffic concern, relocation and fundraiser plan end above. The Blappos interpretation: Brandon became the first city to put a weed into protective transit custody for excessive Christmas spirit. The plant, bus shelter, residents and green-clad helpers are disclosed original AI-generated editorial illustration—not the actual weed, named residents, police staff, official signage or a copyrighted holiday character.",
@@ -98,9 +98,9 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "Riverside County, California",
     "image": "assets/cards/dec12-balloon-house.jpg",
-    "title": "A Real House Flew 82 Miles Under 609 Balloons and Missed Its Record by 16 Hours","magnetUrl":"https://blappos.printify.me/product/36056245","magnetPrice":"$9.99",
-    "magnetUrl": "",
-    "magnetPrice": "",
+    "title": "A Real House Flew 82 Miles Under 609 Balloons and Missed Its Record by 16 Hours",
+    "magnetUrl": "https://blappos.printify.me/product/36056245",
+    "magnetPrice": "$9.99",
     "facts": "The Los Angeles Times reported on December 12 that a small aerodynamic house lifted off near Lake Skinner on December 11 beneath 609 helium balloons. Cluster-balloon pilot Jonathan Trappe, pilot Benni Eimers, creator Michelle Khare and filmmaker Garrett Kennell were aboard. Flight tracking placed the launch around 8 a.m.; the house reached about 12,224 feet, traveled roughly 82 miles and landed safely near Thermal shortly after 4 p.m.",
     "why": "The flight was real, but the result needs a boundary. Organizers described two world-record goals, including keeping a cluster carrying more than 8,000 pounds aloft for 24 hours across four states. The house landed after about eight hours, 16 hours short of that endurance target. The Times said the crew had not explained the early landing or established whether a separate weight record had been certified, so the completed flight should not be promoted as a confirmed record.",
     "angle": "The balloon count, crew, route, altitude, landing and unfinished record claim end above. The Blappos interpretation: Southern California finally found a housing market where the listing literally floated away. The house, balloon cluster, desert and silhouettes are disclosed original AI-generated editorial illustration—not the actual aircraft, crew, flight path, certification or any film studio's imagery.",
@@ -141,4 +141,4 @@ const dec12StagingStories = [
 window.dailyStories = window.dailyStories.filter(story => !dec12StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec12StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
-// December 12 purchase gate pending: no story is public until all three exact Printify products return a URL and price.
+// December 12 purchase gate satisfied: every public story has an exact live Printify URL and price.

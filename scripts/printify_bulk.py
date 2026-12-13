@@ -130,6 +130,22 @@ def add_link(story, url):
         if field(block, "magnetUrl"):
             return
 
+        def replace_blank_field(source, key, value):
+            match = re.search(
+                rf'(?:"{key}"|\'{key}\'|{key})\s*:\s*(["\'])(.*?)\1',
+                source,
+                re.DOTALL,
+            )
+            if not match or match.group(2).strip():
+                return source, False
+            return source[:match.start(2)] + value + source[match.end(2):], True
+
+        updated, url_replaced = replace_blank_field(block, "magnetUrl", url)
+        updated, price_replaced = replace_blank_field(updated, "magnetPrice", "$9.99")
+        if url_replaced and price_replaced:
+            path.write_text(text[:start] + updated + text[end:])
+            return
+
         title_match = re.search(
             r'(?:"title"|\'title\'|title)\s*:\s*(["\'])(.*?)\1\s*,',
             block,
@@ -148,7 +164,6 @@ def add_link(story, url):
         path.write_text(text[:insert_at] + insert + text[insert_at:])
         return
     raise RuntimeError(f"Could not find story {story['id']} in {path}")
-
 
 def save_progress(story_id, state, paths):
     Path("printify-products.json").write_text(json.dumps(state, indent=2) + "\n")
