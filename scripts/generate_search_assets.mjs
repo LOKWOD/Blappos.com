@@ -59,7 +59,7 @@ function isoDate(story) {
 }
 
 function verificationLink(story) {
-  const anchors = {
+  const anchors = {\n    'dec12-pudding': 'dec12-pudding',\n    'dec12-christmas-weed': 'dec12-christmas-weed',\n    'dec12-balloon-house': 'dec12-balloon-house',
     'nov28-indoor-species': 'nov28-indoor-species',
     'nov28-parade-do-over': 'nov28-parade-do-over',
     'nov28-cash-pinata': 'nov28-cash-pinata',
@@ -279,7 +279,7 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js'], 'dailyStories')]
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js'], 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);

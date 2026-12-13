@@ -850,3 +850,12 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 - Route: https://www.agriculture.gov.au/about/contact
 - Asset match: https://blappos.com/verification/#dec8-cow-urine-bag
 - Honest angle: A four-step traveler checklist grounded in current DAFF guidance: inspect your own bag, separate declaration items, complete the passenger card accurately and declare when unsure. The asset keeps the reported incident separate from official standing rules and avoids speculation about culture, identity or intended use.
+
+
+## 2026-12-13 — December 12 preservation, community and flight evidence desk
+
+| Opportunity | Contact route | Exact asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Rutgers University food microbiology / Don Schaffner | https://foodsafety.rutgers.edu/ | https://blappos.com/verification/#dec12-pudding | A compact claim-ceiling example showing how low water activity, alcohol and reheating can reduce risk without turning one 52-year-old pudding into universal safety guidance. | Qualified opportunity only; no outreach sent. |
+| Brandon Police Service / City of Brandon communications | https://www.brandon.ca/police-contact | https://blappos.com/verification/#dec12-christmas-weed | A source-linked local timeline preserving the police release, traffic-safety reason, community humor and fundraiser boundary without manufacturing a broader claim. | Qualified opportunity only; no outreach sent. |
+| Los Angeles Times reporter Emily Woodruff | https://www.latimes.com/about/ | https://blappos.com/verification/#dec12-balloon-house | A completion-versus-certification evidence table that preserves the 82-mile flight while explicitly withholding the unverified world-record conclusion. | Qualified opportunity only; no outreach sent. |
