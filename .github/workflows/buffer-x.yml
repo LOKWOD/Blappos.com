@@ -28,6 +28,10 @@ on:
       - stories/**
       - scripts/buffer_x_queue.mjs
       - scripts/buffer_status.mjs
+      - .github/workflows/buffer-x.yml
+  workflow_run:
+    workflows: ['Build Blappos search pages and sitemap']
+    types: [completed]
 
 concurrency:
   group: buffer-x-queue
@@ -35,6 +39,7 @@ concurrency:
 
 jobs:
   queue:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
