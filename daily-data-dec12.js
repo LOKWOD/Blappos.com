@@ -6,7 +6,7 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "North Oxfordshire, England",
     "image": "assets/cards/dec12-pudding.jpg",
-    "title": "A Family Finally Ate the Christmas Pudding That Had Waited Since 1974",
+    "title": "A Family Finally Ate the Christmas Pudding That Had Waited Since 1974","magnetUrl":"https://blappos.printify.me/product/36056236","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "The Washington Post reported on December 12 that 14 descendants of Daphne Townsend, spanning four generations, gathered on November 29 to eat the Christmas pudding she made in 1974. The pudding had moved from cupboard to cupboard as a family heirloom, was inherited by Graham Wallington after his father died in 2023, and was rehydrated with small additions of Guinness and brandy for about two months before being steamed and served.",
