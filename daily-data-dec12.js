@@ -98,7 +98,7 @@ const dec12StagingStories = [
     "date": "Dec 12, 2026",
     "place": "Riverside County, California",
     "image": "assets/cards/dec12-balloon-house.jpg",
-    "title": "A Real House Flew 82 Miles Under 609 Balloons and Missed Its Record by 16 Hours",
+    "title": "A Real House Flew 82 Miles Under 609 Balloons and Missed Its Record by 16 Hours","magnetUrl":"https://blappos.printify.me/product/36056245","magnetPrice":"$9.99",
     "magnetUrl": "",
     "magnetPrice": "",
     "facts": "The Los Angeles Times reported on December 12 that a small aerodynamic house lifted off near Lake Skinner on December 11 beneath 609 helium balloons. Cluster-balloon pilot Jonathan Trappe, pilot Benni Eimers, creator Michelle Khare and filmmaker Garrett Kennell were aboard. Flight tracking placed the launch around 8 a.m.; the house reached about 12,224 feet, traveled roughly 82 miles and landed safely near Thermal shortly after 4 p.m.",
