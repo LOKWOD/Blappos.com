@@ -9,6 +9,7 @@ on:
       - daily-data-dec10.js
       - daily-data-dec11.js
       - daily-data-dec12.js
+      - daily-data-dec13.js
       - archive-data.js
       - scripts/generate_search_assets.mjs
       - .github/workflows/search-assets.yml

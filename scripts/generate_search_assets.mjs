@@ -60,6 +60,9 @@ function isoDate(story) {
 
 function verificationLink(story) {
   const anchors = {
+    'dec13-hot-lips': 'dec13-hot-lips',
+    'dec13-tiger': 'dec13-tiger',
+    'dec13-ai-dating': 'dec13-ai-dating',
     'dec12-pudding': 'dec12-pudding',
     'dec12-christmas-weed': 'dec12-christmas-weed',
     'dec12-balloon-house': 'dec12-balloon-house',
@@ -282,11 +285,15 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js'], 'dailyStories')]
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js'], 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
 const topicLinks = {
+  'dec13-hot-lips': ['nov14-dark-magic-mushroom', 'nov12-mushroom-boat', 'oct25-tiny-people-mushroom'],
+  'dec13-tiger': ['sep16-tiger-hoax', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
+  'dec13-ai-dating': ['nov17-ai-python-search', 'nov10-ai-lion-escape', 'oct24-ai-breakfast-soda'],
+  'sep16-tiger-hoax': ['dec13-tiger', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
   'nov28-indoor-species': ['oct27-spider-sleep', 'nov19-sea-pig-symbiont', 'nov13-inflated-alligator'],
   'nov28-parade-do-over': ['nov19-liberty-43-seconds', 'sep28-hula-team', 'oct16-scrapple-sculpture'],
   'nov28-cash-pinata': ['oct26-evidence-detour', 'nov24-drone-shampoo', 'nov10-ai-lion-escape'],
@@ -325,7 +332,7 @@ const topicLinks = {
   'nov17-owl-frog-bones': ['nov26-westlothiana-xray', 'nov21-westminster-sarcophagus', 'nov13-abydos-retainers'],
   'nov17-ai-python-search': ['nov22-bigfoot-files', 'nov10-ai-lion-escape', 'oct24-ai-breakfast-soda'],
   'nov17-counter-chickens': ['oct13-cat-burglar-dog-bowl', 'nov11-horses-bus', 'oct25-madrid-sheep-detour'],
-  'nov10-ai-lion-escape': ['nov17-ai-python-search', 'oct24-ai-breakfast-soda', 'sep19-ai-actress-glitch'],
+  'nov10-ai-lion-escape': ['dec13-ai-dating', 'nov17-ai-python-search', 'oct24-ai-breakfast-soda'],
   'nov16-red-crab-commute': ['nov21-sea-lion-patio', 'oct23-lionfish-tasting', 'nov15-metal-potatoes'],
   'nov16-falmouth-safe-heat': ['nov11-sixpence', 'oct8-sewer-ring', 'nov1-monster-placement'],
   'nov16-stiff-socks': ['oct27-knuckle-handstand', 'oct11-stroller-velocity', 'nov15-mylar-moon'],
@@ -333,7 +340,7 @@ const topicLinks = {
   'nov15-mylar-moon': ['nov18-voyager-light-day', 'oct21-space-object', 'nov14-ed138'],
   'nov15-metal-potatoes': ['nov23-challenger-deep', 'nov19-sea-pig-symbiont', 'nov17-owl-frog-bones'],
   'nov14-aquidneck-iguanas': ['nov13-inflated-alligator', 'oct22-chameleon-tree-rescue'],
-  'nov14-dark-magic-mushroom': ['nov12-mushroom-boat', 'nov5-tomb-drug-test'],
+  'nov14-dark-magic-mushroom': ['dec13-hot-lips', 'nov12-mushroom-boat', 'nov5-tomb-drug-test'],
   'nov14-ed138': ['oct21-space-object', 'nov6-swift-farewell'],
   'nov13-inflated-alligator': ['oct21-crocs-warm-climates', 'oct8-water-mammal'],
   'nov13-abydos-retainers': ['nov17-owl-frog-bones', 'nov5-tomb-drug-test', 'nov3-bronze-age-urolith'],
@@ -482,7 +489,7 @@ const featured = chronological[0];
 homepage = homepage.replace(/(<a class="hero-card" href=")[^"]*(" data-story=")[^"]*/, `$1stories/${featured.id}/$2${featured.id}`)
   .replace(/(<img src="assets\/cards\/)[^"]*(" alt="Featured Blappos illustration of )[^"]*/, `$1${absoluteImage(featured).split('/').at(-1)}$2${escapeHtml(featured.title)}`);
 // Version each data script by its content so returning readers see new editions.
-for (const asset of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'archive-data.js', 'script.js']) {
+for (const asset of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'archive-data.js', 'script.js']) {
   const revision = createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 12);
   homepage = homepage.replace(new RegExp(`src="${asset.replaceAll('.', '\\.')}(?:\\?[^"]*)?"`, 'g'), `src="${asset}?v=${revision}"`);
 }
@@ -491,7 +498,7 @@ fs.writeFileSync(indexPath, homepage);
 const urls = [
   { loc: `${origin}/`, lastmod: stories.map(isoDate).sort().at(-1) || '2026-01-01' },
   { loc: `${origin}/standards/`, lastmod: '2026-09-17' },
-  { loc: `${origin}/verification/`, lastmod: '2026-11-29' },
+  { loc: `${origin}/verification/`, lastmod: '2026-12-14' },
   { loc: `${origin}/merch/`, lastmod: '2026-09-24' },
   ...stories.map(story => ({ loc: `${origin}/stories/${story.id}/`, lastmod: isoDate(story) }))
 ];

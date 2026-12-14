@@ -8,6 +8,7 @@ on:
       - daily-data-dec10.js
       - daily-data-dec11.js
       - daily-data-dec12.js
+      - daily-data-dec13.js
       - archive-data.js
       - assets/cards/**
       - scripts/printify_bulk.py
