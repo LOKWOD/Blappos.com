@@ -141,4 +141,4 @@ const dec13StagingStories = [
 window.dailyStories = window.dailyStories.filter(story => !dec13StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec13StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
-// December 13 purchase gate: no story appears publicly until Printify adds an exact live product URL and price.
+// December 13 purchase gate satisfied: every public story has an exact live Printify URL and price.
