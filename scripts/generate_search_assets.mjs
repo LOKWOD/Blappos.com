@@ -60,6 +60,9 @@ function isoDate(story) {
 
 function verificationLink(story) {
   const anchors = {
+    'dec14-mealworm-eskin': 'dec14-mealworm-eskin',
+    'dec14-bat-rave': 'dec14-bat-rave',
+    'dec14-car-touch': 'dec14-car-touch',
     'dec13-hot-lips': 'dec13-hot-lips',
     'dec13-tiger': 'dec13-tiger',
     'dec13-ai-dating': 'dec13-ai-dating',
@@ -285,11 +288,17 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js'], 'dailyStories')]
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js'], 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
 const topicLinks = {
+  'dec14-mealworm-eskin': ['nov30-living-neurons', 'oct28-robot-dog-walkers', 'oct20-plant-help-desk'],
+  'dec14-bat-rave': ['sep30-bat-origins', 'sep14-bat-train', 'oct27-spider-sleep'],
+  'dec14-car-touch': ['sep10-narrowest-car', 'oct21-696-car-train', 'sep10-bagel-driver'],
+  'nov30-living-neurons': ['dec14-mealworm-eskin'],
+  'sep30-bat-origins': ['dec14-bat-rave'],
+  'sep10-narrowest-car': ['dec14-car-touch'],
   'dec13-hot-lips': ['nov14-dark-magic-mushroom', 'nov12-mushroom-boat', 'oct25-tiny-people-mushroom'],
   'dec13-tiger': ['sep16-tiger-hoax', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
   'dec13-ai-dating': ['nov17-ai-python-search', 'nov10-ai-lion-escape', 'oct24-ai-breakfast-soda'],
@@ -369,7 +378,7 @@ const topicLinks = {
   'oct21-space-object': ['sep28-starship-orbit', 'oct13-perseverance-distance-record', 'oct8-sewer-ring'],
   'sep28-starship-orbit': ['oct21-space-object'],
   'oct13-perseverance-distance-record': ['oct21-space-object'],
-  'oct21-696-car-train': ['oct19-cube-robot', 'sep18-air-traffic-glitch'],
+  'oct21-696-car-train': ['dec14-car-touch', 'oct19-cube-robot', 'sep18-air-traffic-glitch'],
   'sep18-air-traffic-glitch': ['oct21-696-car-train'],
   'oct21-crocs-warm-climates': ['sep11-prince-william-croc', 'oct8-water-mammal'],
   'sep11-prince-william-croc': ['oct21-crocs-warm-climates'],
@@ -489,7 +498,7 @@ const featured = chronological[0];
 homepage = homepage.replace(/(<a class="hero-card" href=")[^"]*(" data-story=")[^"]*/, `$1stories/${featured.id}/$2${featured.id}`)
   .replace(/(<img src="assets\/cards\/)[^"]*(" alt="Featured Blappos illustration of )[^"]*/, `$1${absoluteImage(featured).split('/').at(-1)}$2${escapeHtml(featured.title)}`);
 // Version each data script by its content so returning readers see new editions.
-for (const asset of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'archive-data.js', 'script.js']) {
+for (const asset of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'archive-data.js', 'script.js']) {
   const revision = createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 12);
   homepage = homepage.replace(new RegExp(`src="${asset.replaceAll('.', '\\.')}(?:\\?[^"]*)?"`, 'g'), `src="${asset}?v=${revision}"`);
 }
@@ -498,7 +507,7 @@ fs.writeFileSync(indexPath, homepage);
 const urls = [
   { loc: `${origin}/`, lastmod: stories.map(isoDate).sort().at(-1) || '2026-01-01' },
   { loc: `${origin}/standards/`, lastmod: '2026-09-17' },
-  { loc: `${origin}/verification/`, lastmod: '2026-12-14' },
+  { loc: `${origin}/verification/`, lastmod: '2026-12-15' },
   { loc: `${origin}/merch/`, lastmod: '2026-09-24' },
   ...stories.map(story => ({ loc: `${origin}/stories/${story.id}/`, lastmod: isoDate(story) }))
 ];

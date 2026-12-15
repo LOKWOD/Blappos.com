@@ -25,6 +25,7 @@ on:
       - daily-data-dec11.js
       - daily-data-dec12.js
       - daily-data-dec13.js
+      - daily-data-dec14.js
       - assets/cards/**
       - stories/**
       - scripts/buffer_x_queue.mjs

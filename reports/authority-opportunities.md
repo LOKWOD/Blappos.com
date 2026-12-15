@@ -867,3 +867,12 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 | Parks Canada — Kejimkujik National Park and National Historic Site | https://parks.canada.ca/pn-np/ns/kejimkujik/visit/contact | https://blappos.com/verification/#dec13-hot-lips | A compact public-sighting timeline that preserves the DNA-pending boundary and directs readers to report useful range observations without presenting an unconfirmed identification as settled. | Qualified opportunity only; no outreach sent. |
 | Tamil Nadu Forest Department | https://www.forests.tn.gov.in/ | https://blappos.com/verification/#dec13-tiger | A source-linked capture-alive proof clock separating the confirmed recapture methods from the still-open escape and facility-security investigation. | Qualified opportunity only; no outreach sent. |
 | Data & Society Research Institute | https://datasociety.net/contact-us/ | https://blappos.com/verification/#dec13-ai-dating | A concise case study that separates self-reported engagement metrics from consent, disclosure, platform rules and independently verified outcomes in automated interpersonal communication. | Qualified opportunity only; no outreach sent. |
+
+
+## 2026-12-15 — December 14 materials, cave-ecology and contest evidence desk
+
+| Opportunity | Contact route | Exact asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Murdoch University News and Media | https://www.murdoch.edu.au/news/contact | https://blappos.com/verification/#dec14-bat-rave | A four-night methods-and-claim-ceiling table that credits Murdoch, the Capes Foundation and the Australian Mammalogy paper while preserving the unresolved purpose of the swarming behavior. | Qualified opportunity only; no outreach sent. |
+| Harry Butler Institute, Murdoch University | https://www.murdoch.edu.au/research/hbi | https://blappos.com/verification/#dec14-bat-rave | A conservation-facing public digest connecting acoustic, thermal and infrared observation to the management question without encouraging cave disturbance or presenting a mating hypothesis as settled fact. | Qualified opportunity only; no outreach sent. |
+| Scientific Reports editorial contact | https://www.nature.com/srep/contact | https://blappos.com/verification/#dec14-mealworm-eskin | A compact measurement table that preserves strain, cycle and latency results while clearly excluding long-term skin safety, manufacturing scale and consumer-readiness claims. | Qualified opportunity only; no outreach sent. |
