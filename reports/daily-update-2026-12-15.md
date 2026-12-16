@@ -89,6 +89,8 @@ The sent and queued set was checked before scheduling; the workflow reported tha
 - Release commit: f7756f25be154c3ebd4234a61a2313c71b10f806
 - Search/sitemap commit: bdd6a313574743aa88db7b0817ede11452375559
 - Verified edition commit: c61c666ef060d064c541a360d3f68ce4186487bd
+- Current-edition Printify creation completed successfully: products 36251860, 36251871, and 36251890 were published, linked, and verified before release.
+- The later bulk backfill run 49808627575 failed on the unrelated legacy story dec11-snake-jar: Printify image upload code 10300 after five attempts. It did not affect the three December 15 products or the released edition.
 - Search workflow 49808627401: success.
 - Social workflow 49808627407: success, with the Facebook channel-specific disconnection above.
 - GitHub Pages workflow 49808623307: success.
