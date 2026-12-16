@@ -530,3 +530,5 @@ console.log(`Generated ${stories.length} story pages and ${urls.length} sitemap 
 // 2026-11-01: regenerate permanent pages after the October 31 Printify purchase gate passed.
 
 // December 15, 2026: release the verified December 14 edition after all three physical-product gates completed.
+
+// December 15 purchase gate released after exact Printify URLs and prices were verified.
