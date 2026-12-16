@@ -141,4 +141,4 @@ const dec15StagingStories = [
 window.dailyStories = window.dailyStories.filter(story => !dec15StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec15StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
-// December 15 purchase gate: staging stays hidden until Printify supplies every exact product URL and price.
+// December 15 purchase gate released: all three exact Printify product URLs and $9.99 prices verified.
