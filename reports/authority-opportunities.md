@@ -876,3 +876,12 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 | Murdoch University News and Media | https://www.murdoch.edu.au/news/contact | https://blappos.com/verification/#dec14-bat-rave | A four-night methods-and-claim-ceiling table that credits Murdoch, the Capes Foundation and the Australian Mammalogy paper while preserving the unresolved purpose of the swarming behavior. | Qualified opportunity only; no outreach sent. |
 | Harry Butler Institute, Murdoch University | https://www.murdoch.edu.au/research/hbi | https://blappos.com/verification/#dec14-bat-rave | A conservation-facing public digest connecting acoustic, thermal and infrared observation to the management question without encouraging cave disturbance or presenting a mating hypothesis as settled fact. | Qualified opportunity only; no outreach sent. |
 | Scientific Reports editorial contact | https://www.nature.com/srep/contact | https://blappos.com/verification/#dec14-mealworm-eskin | A compact measurement table that preserves strain, cycle and latency results while clearly excluding long-term skin safety, manufacturing scale and consumer-readiness claims. | Qualified opportunity only; no outreach sent. |
+
+
+## 2026-12-16 — December 15 taxonomy, record-verification and animal-welfare evidence desk
+
+| Opportunity | Contact route | Exact asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| CU Boulder Today / Strategic Relations and Communications | https://www.colorado.edu/today/contact-us | https://blappos.com/verification/#dec15-new-shrew | A public-facing claim-ceiling table that credits the formal species paper, preserves the nine-specimen/two-site limits and links the taxonomic result to a conservation question without turning it into a population claim. | Qualified opportunity only; no outreach sent. |
+| American Society of Mammalogists | https://www.mammalsociety.org/contact-us | https://blappos.com/verification/#dec15-new-shrew | A compact taxonomy digest connecting morphology, genetics, range evidence and open research data for a newly published Journal of Mammalogy species description. | Qualified opportunity only; no outreach sent. |
+| RSPCA Australia Media Centre | https://www.rspca.org.au/latest-news/media-centre/ | https://blappos.com/verification/#dec15-reindeer-guinness | A factual welfare explainer that separates what the video shows from unproven health effects and foregrounds the RSPCA’s preventive advice without sensationalizing the animal. | Qualified opportunity only; no outreach sent. |

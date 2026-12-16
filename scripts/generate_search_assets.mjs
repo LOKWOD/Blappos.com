@@ -60,6 +60,9 @@ function isoDate(story) {
 
 function verificationLink(story) {
   const anchors = {
+    'dec15-new-shrew': 'dec15-new-shrew',
+    'dec15-pushup-98': 'dec15-pushup-98',
+    'dec15-reindeer-guinness': 'dec15-reindeer-guinness',
     'dec14-mealworm-eskin': 'dec14-mealworm-eskin',
     'dec14-bat-rave': 'dec14-bat-rave',
     'dec14-car-touch': 'dec14-car-touch',
@@ -288,19 +291,22 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js'], 'dailyStories')]
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'daily-data-dec15.js'], 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
 const topicLinks = {
+  'dec15-new-shrew': ['dec11-snake-jar', 'dec11-arm-hair', 'dec14-bat-rave'],
+  'dec15-pushup-98': ['dec11-arm-hair', 'dec14-car-touch', 'dec12-balloon-house'],
+  'dec15-reindeer-guinness': ['dec14-bat-rave', 'dec13-tiger', 'dec12-christmas-weed'],
   'dec14-mealworm-eskin': ['nov30-living-neurons', 'oct28-robot-dog-walkers', 'oct20-plant-help-desk'],
-  'dec14-bat-rave': ['sep30-bat-origins', 'sep14-bat-train', 'oct27-spider-sleep'],
-  'dec14-car-touch': ['sep10-narrowest-car', 'oct21-696-car-train', 'sep10-bagel-driver'],
+  'dec14-bat-rave': ['dec15-new-shrew', 'dec15-reindeer-guinness', 'sep30-bat-origins', 'sep14-bat-train', 'oct27-spider-sleep'],
+  'dec14-car-touch': ['dec15-pushup-98', 'sep10-narrowest-car', 'oct21-696-car-train', 'sep10-bagel-driver'],
   'nov30-living-neurons': ['dec14-mealworm-eskin'],
   'sep30-bat-origins': ['dec14-bat-rave'],
   'sep10-narrowest-car': ['dec14-car-touch'],
   'dec13-hot-lips': ['nov14-dark-magic-mushroom', 'nov12-mushroom-boat', 'oct25-tiny-people-mushroom'],
-  'dec13-tiger': ['sep16-tiger-hoax', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
+  'dec13-tiger': ['dec15-reindeer-guinness', 'sep16-tiger-hoax', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
   'dec13-ai-dating': ['nov17-ai-python-search', 'nov10-ai-lion-escape', 'oct24-ai-breakfast-soda'],
   'sep16-tiger-hoax': ['dec13-tiger', 'sep24-fat-bear-week', 'nov13-inflated-alligator'],
   'nov28-indoor-species': ['oct27-spider-sleep', 'nov19-sea-pig-symbiont', 'nov13-inflated-alligator'],
@@ -507,7 +513,7 @@ fs.writeFileSync(indexPath, homepage);
 const urls = [
   { loc: `${origin}/`, lastmod: stories.map(isoDate).sort().at(-1) || '2026-01-01' },
   { loc: `${origin}/standards/`, lastmod: '2026-09-17' },
-  { loc: `${origin}/verification/`, lastmod: '2026-12-15' },
+  { loc: `${origin}/verification/`, lastmod: '2026-12-16' },
   { loc: `${origin}/merch/`, lastmod: '2026-09-24' },
   ...stories.map(story => ({ loc: `${origin}/stories/${story.id}/`, lastmod: isoDate(story) }))
 ];

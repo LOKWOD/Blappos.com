@@ -40,7 +40,7 @@ async function graphql(query, variables = {}) {
 function loadStories() {
   const context = { window: {} };
   vm.createContext(context);
-  for (const file of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js']) {
+  for (const file of ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'daily-data-dec15.js']) {
     const source = fs.readFileSync(file, 'utf8');
     vm.runInContext(source, context, { filename: file });
   }

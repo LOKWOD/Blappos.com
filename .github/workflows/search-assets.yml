@@ -11,6 +11,7 @@ on:
       - daily-data-dec12.js
       - daily-data-dec13.js
       - daily-data-dec14.js
+      - daily-data-dec15.js
       - archive-data.js
       - scripts/generate_search_assets.mjs
       - .github/workflows/search-assets.yml

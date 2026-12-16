@@ -26,7 +26,7 @@ async function graphql(query, variables = {}) {
 }
 
 function loadEdition() {
-  const sources = ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js']
+  const sources = ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'daily-data-dec15.js']
     .filter(file => fs.existsSync(file))
     .map(file => fs.readFileSync(file, 'utf8'))
     .join('\n');
