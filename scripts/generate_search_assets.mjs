@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://blappos.com';
 // Keep generated story pages synchronized after Printify adds purchase URLs.
+// Dated editions are discovered from the repository, so new days require no manual list edits.
 
 function loadStories(file, variable) {
   const source = fs.readFileSync(path.join(root, file), 'utf8');
