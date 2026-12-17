@@ -15,7 +15,7 @@ const dec16StagingStories = [
     "amazonLinks": [
       {
         "title": "JA-RU Squishy Glitter Duck Fidget Toys, 24-Pack",
-        "image": "https://m.media-amazon.com/images/P/B0CYP266WJ.01.LZZZZZZZ.jpg",
+        "image": "https://wholesale.grandpajoes.com/cdn/shop/files/50340.jpg?v=1755019834&width=1445",
         "alt": "Twenty-four colorful JA-RU glitter duck fidget toys",
         "quip": "A ready-made starter flock for anyone inspired by the record but not yet willing to surrender the attic.",
         "salesPriority": 6,
@@ -23,7 +23,7 @@ const dec16StagingStories = [
       },
       {
         "title": "NIUBEE Acrylic Risers Display Stand, Two Sets",
-        "image": "https://m.media-amazon.com/images/P/B07KN5G9CQ.01.LZZZZZZZ.jpg",
+        "image": "https://niubeestore.com/cdn/shop/files/2-set-3x4x5-acrylic-risers-display-for-funko-pop-figuresclear-cake-stands-for-candy-dessert-table-decorations-6483499.jpg?v=1772002799",
         "alt": "Clear NIUBEE acrylic tiered display risers",
         "quip": "Tiered clear shelves that let the back row of a small collection remain visible without building a duck basement.",
         "salesPriority": 5,
@@ -61,7 +61,7 @@ const dec16StagingStories = [
     "amazonLinks": [
       {
         "title": "BESTEK 300W Car Power Inverter",
-        "image": "https://m.media-amazon.com/images/P/B004MDXS0U.01.LZZZZZZZ.jpg",
+        "image": "https://i5.walmartimages.com/asr/5cbc4bf9-b057-4875-b8a5-58697b4de8c0.a7d9a5986b7acb1d18220773736060f2.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
         "alt": "BESTEK 300-watt 12-volt car power inverter",
         "quip": "A vehicle-rated inverter for modest accessories—after calculating load, securing wiring and confirming the installation is lawful.",
         "salesPriority": 6,
@@ -69,7 +69,7 @@ const dec16StagingStories = [
       },
       {
         "title": "Kable Kontrol UV-Resistant 8-Inch Cable Ties, 100-Pack",
-        "image": "https://m.media-amazon.com/images/P/B078YD2JWF.01.LZZZZZZZ.jpg",
+        "image": "https://m.media-amazon.com/images/I/610WUW6UOtL.jpg",
         "alt": "Pack of black UV-resistant Kable Kontrol cable ties",
         "quip": "Weather-resistant cable management for stationary seasonal displays, where loose wiring should never become the headline.",
         "salesPriority": 5,
@@ -77,7 +77,7 @@ const dec16StagingStories = [
       },
       {
         "title": "YEGUO Battery-Operated 100-LED String Lights, Two-Pack",
-        "image": "https://m.media-amazon.com/images/P/B0F17XYL2Z.01.LZZZZZZZ.jpg",
+        "image": "https://i5.walmartimages.com/seo/2-Pack-Fairy-String-Lights-Battery-Operated-Christmas-Lights-33FT-100-LED-Waterproof-Copper-Wire-Twinkle-Lights-Remote-Christmas-Tree-Wedding-Party-I_59d959b9-8a5b-4256-ac42-4a4e244efafb.8518bec4ddd2022a73077682c0e4dd34.jpeg",
         "alt": "Two packs of battery-operated outdoor LED string lights with remotes",
         "quip": "Remote-controlled outdoor lights for a stationary display; vehicle use requires separate safety and legal checks.",
         "salesPriority": 4,
@@ -107,7 +107,7 @@ const dec16StagingStories = [
     "amazonLinks": [
       {
         "title": "CERAKOTE Ceramic Headlight Restoration Kit",
-        "image": "https://m.media-amazon.com/images/P/B084RQKLV8.01.LZZZZZZZ.jpg",
+        "image": "https://i5.walmartimages.com/asr/c80dea9f-2d84-44d5-ab36-b0028700643d.0fc88c2c90f8f93dfa6ceb1c133103c3.jpeg",
         "alt": "CERAKOTE three-step ceramic headlight restoration kit",
         "quip": "A practical visibility fix for cloudy lenses, because an unlit front end is a terrible opening act.",
         "salesPriority": 6,
@@ -115,7 +115,7 @@ const dec16StagingStories = [
       },
       {
         "title": "LIANXIN Car Roadside Emergency Kit with Jumper Cables",
-        "image": "https://m.media-amazon.com/images/P/B0CQBX3JZ6.01.LZZZZZZZ.jpg",
+        "image": "https://m.media-amazon.com/images/I/91XD8iKU%2BdL.jpg",
         "alt": "LIANXIN roadside emergency kit in a compact carrying case",
         "quip": "Roadside essentials for a pickup that should contain tools, visibility gear and absolutely no surprise wildlife compartments.",
         "salesPriority": 5,
