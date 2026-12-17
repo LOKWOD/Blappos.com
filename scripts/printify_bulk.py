@@ -191,12 +191,19 @@ def main():
     parser.add_argument("--template-id", required=True)
     parser.add_argument("--limit", type=int, default=0, help="0 creates every missing magnet")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--newest-daily-only", action="store_true", help="create only missing products from the newest dated daily edition")
     args = parser.parse_args()
 
     state_path = Path("printify-products.json")
     state = json.loads(state_path.read_text()) if state_path.exists() else {"products": {}}
     products = state.setdefault("products", {})
     all_stories = stories()
+    if args.newest_daily_only:
+        newest_daily = next((path for path in DATA_FILES if re.fullmatch(r"daily-data-dec\d+\.js", path.name)), None)
+        if newest_daily is None:
+            raise RuntimeError("No dated daily edition was found")
+        all_stories = [story for story in all_stories if story["file"] == newest_daily]
+        print(f"Current-edition product gate: {newest_daily}")
 
     if not args.dry_run:
         for story in all_stories:
