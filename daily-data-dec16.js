@@ -141,4 +141,4 @@ const dec16StagingStories = [
 window.dailyStories = window.dailyStories.filter(story => !dec16StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec16StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
-// December 16 purchase gate: each story stays hidden until Printify supplies its exact product URL and price.
+// December 16 purchase gate: current-edition Printify discovery retry; each story stays hidden until its exact product URL and price exist.
