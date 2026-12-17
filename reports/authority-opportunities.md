@@ -885,3 +885,12 @@ Status: qualified and logged; no email, form, comment, account, purchase or link
 | CU Boulder Today / Strategic Relations and Communications | https://www.colorado.edu/today/contact-us | https://blappos.com/verification/#dec15-new-shrew | A public-facing claim-ceiling table that credits the formal species paper, preserves the nine-specimen/two-site limits and links the taxonomic result to a conservation question without turning it into a population claim. | Qualified opportunity only; no outreach sent. |
 | American Society of Mammalogists | https://www.mammalsociety.org/contact-us | https://blappos.com/verification/#dec15-new-shrew | A compact taxonomy digest connecting morphology, genetics, range evidence and open research data for a newly published Journal of Mammalogy species description. | Qualified opportunity only; no outreach sent. |
 | RSPCA Australia Media Centre | https://www.rspca.org.au/latest-news/media-centre/ | https://blappos.com/verification/#dec15-reindeer-guinness | A factual welfare explainer that separates what the video shows from unproven health effects and foregrounds the RSPCA’s preventive advice without sensationalizing the animal. | Qualified opportunity only; no outreach sent. |
+
+
+## 2026-12-17 — December 16 count-verification, vehicle-lighting and allegation-language desk
+
+| Opportunity | Contact route | Exact asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Guinness World Records Press Centre | https://www.guinnessworldrecords.com/contact/press-enquiry | https://blappos.com/verification/#dec16-duck-basement | A compact public example showing how a five-digit collection record depends on uniqueness, itemization and third-party oversight rather than a viral visual estimate. | Qualified opportunity only; no outreach sent. |
+| Lake County Sheriff’s Office Media Releases / PIO | https://www.lcso.org/media-releases/ | https://blappos.com/verification/#dec16-christmas-jeep | A vehicle-lighting claim ladder that preserves the difference between the statute, deputy discretion, a dismissal request and a completed court disposition. | Qualified opportunity only; no outreach sent. |
+| Nassau County Sheriff’s Office Public Affairs | https://nassauso.com/news-and-investigations/public-information/ | https://blappos.com/verification/#dec16-bobcat-secret | A crime-reporting verification example that credits the agency account while explicitly separating field tests and charges from laboratory proof and conviction. | Qualified opportunity only; no outreach sent. |
