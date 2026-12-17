@@ -291,7 +291,15 @@ function amazonMarkup(story) {
 
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
-const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'daily-data-dec15.js'], 'dailyStories')]
+const dailyStoryFiles = fs.readdirSync(root)
+  .filter(file => /^daily-data(?:-dec\\d+)?\\.js$/.test(file))
+  .sort((a, b) => {
+    if (a === 'daily-data.js') return -1;
+    if (b === 'daily-data.js') return 1;
+    return Number(a.match(/dec(\\d+)/)?.[1] || 0) - Number(b.match(/dec(\\d+)/)?.[1] || 0);
+  });
+
+const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(dailyStoryFiles, 'dailyStories')]
   .filter((story, index, list) => story.id && story.magnetUrl && story.magnetPrice && list.findIndex(item => item.id === story.id) === index);
 const chronological = [...stories].sort((a, b) => isoDate(b).localeCompare(isoDate(a)));
 const byMonth = story => isoDate(story).slice(0, 7);
