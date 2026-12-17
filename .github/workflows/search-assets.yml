@@ -6,12 +6,7 @@ on:
     branches: [main]
     paths:
       - daily-data.js
-      - daily-data-dec10.js
-      - daily-data-dec11.js
-      - daily-data-dec12.js
-      - daily-data-dec13.js
-      - daily-data-dec14.js
-      - daily-data-dec15.js
+      - 'daily-data-dec*.js'
       - archive-data.js
       - scripts/generate_search_assets.mjs
       - .github/workflows/search-assets.yml
