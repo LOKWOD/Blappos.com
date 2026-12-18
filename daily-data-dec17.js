@@ -23,7 +23,7 @@ const dec17StagingStories = [
       },
       {
         "title": "Lineco Document Cleaning Pad",
-        "image": "https://www.shopanemoia.com/cdn/shop/files/910YYnNcQtL._AC_SL1500.jpg?v=1682823214",
+        "image": "https://images.ctfassets.net/f1fikihmjtrp/4BBh6IzxI0iQIeeErtTTWB/d6d041cd5703f84bd73a8f89eb8612cb/17320-1001-3ww-l.jpg?fit=pad&h=720&q=80&w=720",
         "alt": "Lineco non-abrasive document cleaning pad and packaging",
         "quip": "A grit-free pad for surface dirt on suitable paper—after testing and before anyone attacks a 1723 title with enthusiasm.",
         "salesPriority": 5,
