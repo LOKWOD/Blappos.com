@@ -513,7 +513,7 @@ const featured = chronological[0];
 homepage = homepage.replace(/(<a class="hero-card" href=")[^"]*(" data-story=")[^"]*/, `$1stories/${featured.id}/$2${featured.id}`)
   .replace(/(<img src="assets\/cards\/)[^"]*(" alt="Featured Blappos illustration of )[^"]*/, `$1${absoluteImage(featured).split('/').at(-1)}$2${escapeHtml(featured.title)}`);
 // Version each data script by its content so returning readers see new editions.
-for (const asset of [...dataFiles, 'archive-data.js', 'script.js']) {
+for (const asset of [...dailyStoryFiles, 'archive-data.js', 'script.js']) {
   const revision = createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 12);
   homepage = homepage.replace(new RegExp(`src="${asset.replaceAll('.', '\\.')}(?:\\?[^"]*)?"`, 'g'), `src="${asset}?v=${revision}"`);
 }
