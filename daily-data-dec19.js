@@ -50,4 +50,5 @@ const dec19StagingStories = [
 window.dailyStories = window.dailyStories.filter(story => !dec19StagingStories.some(item => item.id === story.id));
 window.dailyStories.unshift(...dec19StagingStories.filter(story => story.magnetUrl && story.magnetPrice));
 
+// Publish trigger confirmed after all three Printify products were linked on December 20, 2026.
 // December 19 purchase gate: each story remains hidden until Printify supplies its exact product URL and price.
