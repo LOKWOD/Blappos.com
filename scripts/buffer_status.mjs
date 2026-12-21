@@ -26,8 +26,13 @@ async function graphql(query, variables = {}) {
 }
 
 function loadEdition() {
-  const sources = ['daily-data.js', 'daily-data-dec10.js', 'daily-data-dec11.js', 'daily-data-dec12.js', 'daily-data-dec13.js', 'daily-data-dec14.js', 'daily-data-dec15.js']
-    .filter(file => fs.existsSync(file))
+  const sources = fs.readdirSync('.')
+    .filter(file => /^daily-data(?:-dec\d+)?\.js$/.test(file))
+    .sort((a, b) => {
+      if (a === 'daily-data.js') return -1;
+      if (b === 'daily-data.js') return 1;
+      return Number(a.match(/dec(\d+)/)?.[1] || 0) - Number(b.match(/dec(\d+)/)?.[1] || 0);
+    })
     .map(file => fs.readFileSync(file, 'utf8'))
     .join('\n');
   const context = { window: {} };
