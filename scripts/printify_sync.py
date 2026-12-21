@@ -38,14 +38,14 @@ def request(method, path, token, payload=None):
         raise RuntimeError(f"Printify {method} {path} failed ({error.code}): {detail}") from error
 
 
-def upload_image(token, payload):
+def upload_image(token, payload, attempts=3):
     """Retry Printify's transient image-processing failure without retrying other API errors."""
-    for attempt in range(5):
+    for attempt in range(attempts):
         try:
             return request("POST", "/uploads/images.json", token, payload)
         except RuntimeError as error:
             is_transient = '"code":10300' in str(error) or '"code": 10300' in str(error)
-            if not is_transient or attempt == 4:
+            if not is_transient or attempt == attempts - 1:
                 raise
             delay = 15 * (attempt + 1)
             print(f"Printify image upload returned 10300; retrying in {delay}s ({attempt + 2}/5)", flush=True)
@@ -90,7 +90,16 @@ def main():
             "file_name": f"{args.story_id}{upload_suffix}",
             "contents": base64.b64encode(image_bytes).decode(),
         }
-    upload = upload_image(token, upload_payload)
+    try:
+        upload = upload_image(token, upload_payload)
+    except RuntimeError as error:
+        if '"code":10300' not in str(error) and '"code": 10300' not in str(error):
+            raise
+        print("Printify URL ingestion failed; retrying the same reviewed artwork as base64 contents.", flush=True)
+        upload = upload_image(token, {
+            "file_name": f"{args.story_id}{upload_suffix}",
+            "contents": base64.b64encode(image_bytes).decode(),
+        })
 
     print_areas = copy.deepcopy(template["print_areas"])
     for area in print_areas:
