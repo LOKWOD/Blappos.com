@@ -10,6 +10,7 @@ import json
 import os
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -76,10 +77,20 @@ def main():
         image_bytes = converted.getvalue()
         upload_suffix = ".png"
 
-    upload = upload_image(token, {
-        "file_name": f"{args.story_id}{upload_suffix}",
-        "contents": base64.b64encode(image_bytes).decode(),
-    })
+    if image_path.suffix.lower() in {".png", ".jpg", ".jpeg"}:
+        # Printify documents URL ingestion as its future-proof upload path. Pin
+        # the public asset to this workflow's commit so the product receives the
+        # exact reviewed artwork even if main moves during product rendering.
+        commit_sha = os.environ.get("GITHUB_SHA", "main")
+        raw_path = urllib.parse.quote(image_path.as_posix(), safe="/")
+        artwork_url = f"https://raw.githubusercontent.com/LOKWOD/Blappos.com/{commit_sha}/{raw_path}"
+        upload_payload = {"file_name": f"{args.story_id}{upload_suffix}", "url": artwork_url}
+    else:
+        upload_payload = {
+            "file_name": f"{args.story_id}{upload_suffix}",
+            "contents": base64.b64encode(image_bytes).decode(),
+        }
+    upload = upload_image(token, upload_payload)
 
     print_areas = copy.deepcopy(template["print_areas"])
     for area in print_areas:
