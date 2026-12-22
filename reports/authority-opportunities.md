@@ -2,6 +2,30 @@
 
 This log records narrow, legitimate opportunities for the exact public-reference assets Blappos publishes. No outreach has been sent, no links have been bought or traded, and inclusion is not requested in exchange for coverage.
 
+## 2026-12-22 — December 21 estimate, record and incident-review matrix
+
+### Coldwater of Lee’s Summit
+- Target: Staff responsible for the food pantry and weekend food packs supported by the Magic Potty collection
+- Route: https://www.coldwater.me/contact
+- Asset match: https://blappos.com/verification/#dec21-magic-potty
+- Honest angle: A source-linked community-resource note that distinguishes Coldwater’s published 16-ounce creamy-peanut-butter need from the organizer’s estimated lifetime donation total, with a standing invitation to correct the public record.
+- Status: Qualified opportunity only; no outreach sent.
+
+### Guinness World Records — editorial / record enquiries
+- Target: Editors responsible for distance records and published measurement methodology
+- Route: https://www.guinnessworldrecords.com/contact
+- Asset match: https://blappos.com/verification/#dec21-throw-354
+- Honest angle: A concise discrepancy-resolution example preserving the certified 16.07-meter result, the firsthand 353-miss/354th-throw sequence and UPI’s internal 345/354 conflict.
+- Status: Qualified opportunity only; no outreach sent.
+
+### Chimpanzee Sanctuary Northwest
+- Target: Communications and animal-care staff responsible for George’s public incident update
+- Route: https://chimpsnw.org/contact-us/
+- Asset match: https://blappos.com/verification/#dec21-george-chimp
+- Honest angle: A correction-ready incident chronology that preserves the dual-fence breach, highway crossing, non-sedated return and open security-review boundary without turning a chimpanzee into a pet narrative.
+- Status: Qualified opportunity only; no outreach sent.
+
+
 ## 2026-12-12 — December 11 proof-clock and primary-source digest
 
 ### Illinois Natural History Survey / Prairie Research Institute
