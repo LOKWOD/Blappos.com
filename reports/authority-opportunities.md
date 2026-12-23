@@ -952,3 +952,14 @@ No outreach was sent. These are qualified, tightly relevant opportunities create
 | Ville de Montréal archaeology service / Archéo-Québec | `https://www.archeoquebec.com/en/node/1460` · `archeologie.montreal@montreal.ca` | Montreal row separating a creator’s treasure hypothesis, the city’s excavation record and non-invasive testing | Offer the matrix as a plain-language example of why public archaeology protects context and human remains while still allowing a hypothesis to be evaluated without unauthorized digging. |
 | Takasago Electric / Space Brewing Project | `https://space-brewing.jp/` · `https://takasago-elec.co.jp/company/global/` | Space-beer row distinguishing the five-flask mixing protocol from future product and commercialization claims | Share the citation-backed explanation of why manual mixing substitutes for convection in microgravity, with explicit limits around “first,” taste and retail availability. |
 | Inc. editorial / Victoria Salves | `https://www.inc.com/author/victoria-salves` | Creator-economy row separating a visible viral campaign from self-reported inquiries and audited business results | Offer the matrix as a media-literacy companion showing readers why views, inquiries, booked campaigns and profit are different metrics without dismissing the creative stunt. |
+
+## 2026-12-23 — December 22 measurement, wildlife-rescue and excavation-context opportunities
+
+No outreach was sent. These are qualified opportunities created by the evidence matrix at `https://blappos.com/verification/#dec22-measurement-rescue-context`.
+
+| Exact target | Contact route | Exact asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Guinness World Records editorial team | https://www.guinnessworldrecords.com/contact | Donut record-measurement row | A concise public example of preserving the accepted 82.7 dBA result, evidence date and category boundary while refusing unsupported causal claims about deafness or every meow. | Qualified opportunity only; no outreach sent. |
+| Georgia Wildlife Network | https://www.georgiawildlifenetwork.com/ · Help@GeorgiaWildlifeNetwork.com | Owl rescue-chain row | A rescue-literacy reference that credits the firefighter–DNR–volunteer–rehabilitator chain, preserves the dog’s confirmed safety and leaves prognosis open. | Qualified opportunity only; no outreach sent. |
+| Newcastle University Press Office | https://www.ncl.ac.uk/press/ | Roman excavation-context row | A public-archaeology explainer connecting find context, chain typology and a clear boundary around the object’s still-unknown precise function. | Qualified opportunity only; no outreach sent. |
+
