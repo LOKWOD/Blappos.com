@@ -963,3 +963,11 @@ No outreach was sent. These are qualified opportunities created by the evidence 
 | Georgia Wildlife Network | https://www.georgiawildlifenetwork.com/ · Help@GeorgiaWildlifeNetwork.com | Owl rescue-chain row | A rescue-literacy reference that credits the firefighter–DNR–volunteer–rehabilitator chain, preserves the dog’s confirmed safety and leaves prognosis open. | Qualified opportunity only; no outreach sent. |
 | Newcastle University Press Office | https://www.ncl.ac.uk/press/ | Roman excavation-context row | A public-archaeology explainer connecting find context, chain typology and a clear boundary around the object’s still-unknown precise function. | Qualified opportunity only; no outreach sent. |
 
+## 2026-12-24 — Reading revised records
+
+| Exact target | Official contact route | Exact asset match | Honest pitch angle |
+|---|---|---|---|
+| Olivier Bonnerot, University of Hamburg Centre for the Study of Manuscript Cultures | https://www.csmc.uni-hamburg.de/about/people/bonnerot.html | https://blappos.com/verification/#dec23-reading-traces | A plain-language teaching example contrasting infrared handwriting comparison with elemental maps, while leaving the editor’s identity and purpose unresolved. |
+| Dickson County Emergency Management Agency | https://www.dicksoncountytn.gov/contacts.html | https://blappos.com/verification/#dec23-reading-traces | A public example of separating a rescue’s verified outcome from conflicting incident-day reports, without mapping the site or encouraging entry. |
+
+Qualified opportunities only; no outreach sent.
