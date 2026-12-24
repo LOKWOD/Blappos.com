@@ -49,8 +49,8 @@ const dec23Staging = [
     "isoDate": "2026-12-23",
     "date": "Dec 23, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": "",
+    "magnetUrl": "https://blappos.printify.me/product/36741268",
+    "magnetPrice": "$9.99",
     "extraSources": [
       {
         "label": "npj Heritage Science study",
