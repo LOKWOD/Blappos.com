@@ -1,6 +1,6 @@
 # Blappos daily update — December 23, 2026 coverage
 
-Three articles and their fully rendered raster artwork are staged, not released. The edition has a separate hold: all three Printify prices and matching purchasable links and the Amazon exact-item buyability checks must be verified before release. Then verify the live pages and sales controls before sending any posts.
+Three articles and their fully rendered raster artwork are staged, not released. The Printify gate passed. A separate release hold remains on all three stories because current buyability on Amazon was not verified. No story card or modal was publicly released.
 
 ## Search Console decision
 
@@ -16,8 +16,12 @@ The inventory and recent editions were checked for duplicate underlying events. 
 
 ## Authority action
 
-Added the [field guide to reading revised records](https://blappos.com/verification/#dec23-reading-traces), connecting laboratory comparison to date and denominator checks. Logged two qualified opportunities, Hamburg manuscript scientist Olivier Bonnerot and Dickson County EMA. No outreach.
+Published the [field guide to reading revised records](https://blappos.com/verification/#dec23-reading-traces), connecting laboratory comparison to date and denominator checks. Logged two qualified opportunities, Hamburg manuscript scientist Olivier Bonnerot and Dickson County EMA. No outreach.
 
 ## Workflow status
 
-Pending. No current-edition social posts are authorized while the release hold remains.
+- Printify [run 51594350787](https://github.com/LOKWOD/Blappos.com/actions/runs/51594350787) succeeded. Each product’s public page showed the matching title, 3-inch square size, $9.99 and enabled Add to cart: [Papyrus](https://blappos.printify.me/product/36741268), [Calf](https://blappos.printify.me/product/36741271), [Oaxaca](https://blappos.printify.me/product/36741276). The workflow associated each reviewed source PNG with its corresponding product. No test order was placed.
+- [Search generation](https://github.com/LOKWOD/Blappos.com/actions/runs/51594350759) and [Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/51594516932) succeeded. The new four-row field guide and its sixpence link were verified live. The homepage still shows December 19 as the newest complete edition.
+- Homepage rotation observed: [Vortex Diamondback HD 10x42](https://www.amazon.com/dp/B07V3LDFCR?tag=blappos-20), [Nordic Ware Gingerbread House Bundt Pan](https://www.amazon.com/dp/B003ZJCFNS?tag=blappos-20), [Bentgo three-compartment containers](https://www.amazon.com/dp/B08DK85RV9?tag=blappos-20).
+- Amazon direct listing returned HTTP 503, “We do not support your session or client.” No current availability or image card approval was inferred from third-party product data.
+- [Buffer run 51594434749](https://github.com/LOKWOD/Blappos.com/actions/runs/51594434749): Instagram @blappos.news and X @Blappos_News queued nothing; no new live links. Facebook error: “Channel unavailable: facebook Blappos is disconnected in Buffer.” No captions or bio changes were delivered. Factual summaries and distinct punchlines remain in staged data; final platform rendering, bio/Story route and any live post delivery are not verified.
