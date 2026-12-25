@@ -20,4 +20,7 @@ Added [When “not detected” does not mean “none”](https://blappos.com/ver
 
 ## Workflow outcomes
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/51792495940) succeeded. The source PNGs are mapped to three exact 3-inch magnets: [The Iron Holdout](https://blappos.printify.me/product/36790079), [Bubble Diver](https://blappos.printify.me/product/36790084), and [Santa on 66](https://blappos.printify.me/product/36790087). Each live listing displayed the matching story title, $9.99 and an enabled Add to cart button. No purchase was placed.
+- [Search generation](https://github.com/LOKWOD/Blappos.com/actions/runs/51792496030) and [Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/51792620923) succeeded. The public verification guide and its sixpence link were confirmed live. No December 24 story cards or story purchase controls were released. December 19 remains the newest complete homepage edition.
+- Live homepage rotation at verification: [Xenvo Pro Smartphone Macro Lens Kit](https://www.amazon.com/dp/B01A6D2JVI?tag=blappos-20), [GoPro HERO12 Black](https://www.amazon.com/dp/B0CDDY8F9L?tag=blappos-20), [Wilton Master Decorating Tip Set, 55-Piece](https://www.amazon.com/dp/B00C4NYSSQ?tag=blappos-20).
+- [Buffer check](https://github.com/LOKWOD/Blappos.com/actions/runs/51792550788): Instagram @blappos.news and X @Blappos_News queued nothing. Facebook error: “Channel unavailable: facebook Blappos is disconnected in Buffer.” The source-attributed factual captions and separate satire are staged only; no live captions, crops, reply threads, Instagram link changes, posts or new social URLs.
