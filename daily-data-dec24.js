@@ -43,8 +43,8 @@ const dec24StagedStories = [
     "isoDate": "2026-12-24",
     "month": "December 2026",
     "date": "Dec 24, 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/36790079",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec24-fowey-spider",
