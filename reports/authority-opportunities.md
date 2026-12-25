@@ -971,3 +971,12 @@ No outreach was sent. These are qualified opportunities created by the evidence 
 | Dickson County Emergency Management Agency | https://www.dicksoncountytn.gov/contacts.html | https://blappos.com/verification/#dec23-reading-traces | A public example of separating a rescue’s verified outcome from conflicting incident-day reports, without mapping the site or encouraging entry. |
 
 Qualified opportunities only; no outreach sent.
+
+## 2026-12-25 — Detection limits and one-off observations
+
+| Target | Official route | Asset | Pitch angle |
+|---|---|---|---|
+| European Southern Observatory science communications | https://www.eso.org/public/outreach/pressmedia/ | https://blappos.com/verification/#dec24-detection-limits | A plain-English bridge from the DESI 1917 press release to the paper’s numerical upper limit, explicitly distinguishing that limit from zero. |
+| Cornwall Wildlife Trust marine evidence and communications | https://www.cornwallwildlifetrust.org.uk/contactus | https://blappos.com/verification/#dec24-detection-limits | An example for public reporting of an unusual field sighting that retains place, method and sample of one without inferring routine behavior. |
+
+No outreach was sent.
