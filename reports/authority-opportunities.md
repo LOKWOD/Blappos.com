@@ -980,3 +980,12 @@ Qualified opportunities only; no outreach sent.
 | Cornwall Wildlife Trust marine evidence and communications | https://www.cornwallwildlifetrust.org.uk/contactus | https://blappos.com/verification/#dec24-detection-limits | An example for public reporting of an unusual field sighting that retains place, method and sample of one without inferring routine behavior. |
 
 No outreach was sent.
+
+## 2026-12-26 — Event date vs. coverage date
+
+| Target | Official contact route | Asset | Pitch angle |
+|---|---|---|---|
+| Cave of the Mounds visitor and event team | https://www.caveofthemounds.com/contact/ | https://blappos.com/verification/#dec25-three-dates | A worked example that points readers to the organizer’s program, distinguishes the actual show from later coverage, and avoids stale ticket or next-year claims. |
+| Sunshine Coast Snake Catchers 24/7 | https://sunshinecoastsnakecatchers24-7.com.au/contact/ | https://blappos.com/verification/#dec25-three-dates | An example of crediting the original field footage and separating publication date from incident date without presenting a relocation as a DIY exercise. |
+
+No outreach was sent.
