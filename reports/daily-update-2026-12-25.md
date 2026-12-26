@@ -20,4 +20,8 @@ Added [a three-date verification checklist](https://blappos.com/verification/#de
 
 ## Workflow outcomes
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/51953093798) succeeded and linked all three physical magnets. Verified the exact story title, loaded product imagery, $9.99 price, and enabled Add to cart at each public URL: [Vintage Lime](https://blappos.printify.me/product/36844544), [Carols Underground](https://blappos.printify.me/product/36844545), [Rafter Inspector](https://blappos.printify.me/product/36844555). No orders placed.
+- [Search and sitemap build](https://github.com/LOKWOD/Blappos.com/actions/runs/51953093769) and [GitHub Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/51953200603) succeeded. Verified the three-date guide live. No December 25 story cards were exposed, so new-story modals and social posts were not available for live verification.
+- The homepage rotation continued to show GardePro E6 Wi-Fi Trail Camera, Lineco Book Repair Kit, and Carson MicroBrite Plus 60x–120x LED Pocket Microscope when checked.
+- The Amazon release hold remains: Amazon returned HTTP 503 (“We do not support your session or client”) on the exact product page checked. None of the nine proposed cards is marked offer-verified. No stories were released.
+- Instagram @blappos.news and X @Blappos_News: no posts sent or queued for the held batch. Facebook: “Channel unavailable: facebook Blappos is disconnected in Buffer.” No posts sent or queued. There are no live social URLs for this edition.
