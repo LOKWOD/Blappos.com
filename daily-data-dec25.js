@@ -43,8 +43,8 @@ const dec25StagedStories = [
     "isoDate": "2026-12-25",
     "date": "Dec 25, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/36844544",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec25-carols-in-cave",
