@@ -133,8 +133,8 @@ const dec25StagedStories = [
     "isoDate": "2026-12-25",
     "date": "Dec 25, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/36844555",
+    "magnetPrice": "$9.99"
   }
 ];
 window.dailyStories = window.dailyStories || [];
