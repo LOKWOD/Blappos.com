@@ -22,4 +22,7 @@ Nine non-book candidate cards, three per story; the URLs contain the existing tr
 
 ## Workflow outcomes
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52115105402) succeeded. Each exact public listing had matching story title, loaded mockup, a $9.99 price and an enabled Add to cart button: [Seal of Approval](https://blappos.printify.me/product/36916885), [Pram Prix](https://blappos.printify.me/product/36916891), and [Pumice Time Capsule](https://blappos.printify.me/product/36916900). No purchase was made.
+- [Search and sitemap build](https://github.com/LOKWOD/Blappos.com/actions/runs/52115105397) and [GitHub Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/52115246343) succeeded. The new source guide is live. The homepage loads the edition script but does not display the held stories. Existing modal code still directs the artwork and buy CTA to the same story-specific Printify URL; new story modals were not live-tested because the release gate is closed.
+- The automatic homepage rotation showed [JA-RU Squishy Glitter Duck Fidget Toys](https://www.amazon.com/dp/B0CYP266WJ?tag=blappos-20), [BESTEK 300W Car Power Inverter](https://www.amazon.com/dp/B004MDXS0U?tag=blappos-20), and [CERAKOTE Ceramic Headlight Restoration Kit](https://www.amazon.com/dp/B084RQKLV8?tag=blappos-20).
+- [Buffer workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52115105400) logged nothing queued on Instagram or X. Facebook returned “Channel unavailable: facebook Blappos is disconnected in Buffer.” No posts were sent or scheduled for this edition, so there are no live URLs or final captions to verify.
