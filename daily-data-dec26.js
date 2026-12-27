@@ -88,8 +88,8 @@ const dec26StagedStories = [
     "isoDate": "2026-12-26",
     "date": "Dec 26, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/36916891",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec26-haruna-pumice-tombs",
