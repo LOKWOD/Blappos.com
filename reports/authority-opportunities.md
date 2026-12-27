@@ -989,3 +989,11 @@ No outreach was sent.
 | Sunshine Coast Snake Catchers 24/7 | https://sunshinecoastsnakecatchers24-7.com.au/contact/ | https://blappos.com/verification/#dec25-three-dates | An example of crediting the original field footage and separating publication date from incident date without presenting a relocation as a DIY exercise. |
 
 No outreach was sent.
+
+## 2026-12-27 — Reading archaeological layers
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| Gunma Prefecture Cultural Heritage Division, Cultural Property Utilization Section | https://www.pref.gunma.jp/site/houdou/786929.html# (official page contact form and telephone at the bottom, under 文化遺産課) | https://blappos.com/verification/#reading-excavation-layers | A short English-language explanation of how the ash and pumice deposits bracket mound construction, with clear separation between the excavation, announcement and press coverage. |
+
+Qualified opportunity only; no outreach was sent.
