@@ -997,3 +997,11 @@ No outreach was sent.
 | Gunma Prefecture Cultural Heritage Division, Cultural Property Utilization Section | https://www.pref.gunma.jp/site/houdou/786929.html# (official page contact form and telephone at the bottom, under 文化遺産課) | https://blappos.com/verification/#reading-excavation-layers | A short English-language explanation of how the ash and pumice deposits bracket mound construction, with clear separation between the excavation, announcement and press coverage. |
 
 Qualified opportunity only; no outreach was sent.
+
+## 2026-12-28 — Check whether a system is back in service
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| NASA Johnson Space Center newsroom, International Space Station communications | https://www.nasa.gov/johnson/johnson-space-center-media-contacts/ | https://blappos.com/verification/#repair-is-it-back-in-service | A plain-language reading aid that directs readers to NASA’s two EVA logs and preserves the distinction between installing the spare and restoring coolant circulation. |
+
+Qualified opportunity only; no outreach sent.
