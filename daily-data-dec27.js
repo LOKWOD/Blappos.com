@@ -92,8 +92,8 @@ const dec27StagedStories = [
     "isoDate": "2026-12-27",
     "date": "Dec 27, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/36991900",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec27-abbott-dinosaur-tracks",
