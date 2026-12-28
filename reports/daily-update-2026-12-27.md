@@ -22,4 +22,7 @@ Nine candidate non-book cards, each with a direct /dp/ASIN URL containing tag=bl
 
 ## Workflow outcomes
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52302016488) succeeded. The three public storefronts showed their matching titles and loaded product mockups, a $9.99 price and enabled Add to cart: [Orbital Tool Call](https://blappos.printify.me/product/36991890), [Ad Rescue](https://blappos.printify.me/product/36991900), and [Deep Tracks](https://blappos.printify.me/product/36991912). No purchase was made.
+- [Search build](https://github.com/LOKWOD/Blappos.com/actions/runs/52302016410) and [Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/52302172299) succeeded. Verified the authority guide with both NASA references live. The homepage loaded the new edition script with zero visible December 27 story cards. Held story modals and live buy CTAs were not available for testing. The existing homepage rotation remained intact.
+- Featured on the live homepage: [Nordic Ware Gingerbread House Bundt Pan](https://www.amazon.com/dp/B003ZJCFNS?tag=blappos-20), [Bentgo Prep 3-Compartment Meal Prep Containers](https://www.amazon.com/dp/B08DK85RV9?tag=blappos-20), and [Lineco Document Cleaning Pad](https://www.amazon.com/dp/B002E4Z302?tag=blappos-20).
+- [Buffer](https://github.com/LOKWOD/Blappos.com/actions/runs/52302016589): no December 27 posts were sent or queued on Instagram or X. Facebook returned “Channel unavailable: facebook Blappos is disconnected in Buffer.” There are no live or scheduled post URLs or final platform captions for this held edition.
