@@ -22,4 +22,7 @@ Nine image-first non-book candidates with exact tagged URLs. The direct Everlast
 
 ## Workflow results
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52533591011) succeeded and linked three physical magnets. Each exact public listing displayed its matching title and mockup, an enabled Add to cart button, and a $9.99 price: [Special De-livery](https://blappos.printify.me/product/37077748), [Trunk to Shore](https://blappos.printify.me/product/37077753), [Pop Heavyweight](https://blappos.printify.me/product/37077756). No purchase made.
+- [Search build](https://github.com/LOKWOD/Blappos.com/actions/runs/52533590997) and [Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/52533815939) succeeded. The directory guide was verified live. The homepage loaded the dated script but rendered no December 28 cards. Story modals and their links were not available to test live because the stories were held.
+- The live homepage's existing three-story rotation featured [GoPro HERO12 Black](https://www.amazon.com/dp/B0CDDY8F9L?tag=blappos-20), [Wilton 55-Piece Master Decorating Tip Set](https://www.amazon.com/dp/B00C4NYSSQ?tag=blappos-20), and [Rubbermaid Brilliance 3.2-Cup Containers, 5-Pack](https://www.amazon.com/dp/B079M8FPTW?tag=blappos-20).
+- [Buffer workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52533591136): nothing queued on Instagram or X. Facebook: “Channel unavailable: facebook Blappos is disconnected in Buffer.” No story post was sent or scheduled. No final platform captions or social URLs exist for this edition.
