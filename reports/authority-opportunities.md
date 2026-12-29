@@ -1005,3 +1005,11 @@ Qualified opportunity only; no outreach was sent.
 | NASA Johnson Space Center newsroom, International Space Station communications | https://www.nasa.gov/johnson/johnson-space-center-media-contacts/ | https://blappos.com/verification/#repair-is-it-back-in-service | A plain-language reading aid that directs readers to NASA’s two EVA logs and preserves the distinction between installing the spare and restoring coolant circulation. |
 
 Qualified opportunity only; no outreach sent.
+
+## 2026-12-29 — Historic address research
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| City of Toronto Archives — Research Hall reference team | https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-in-the-archives/city-directories/ (listed contact: archives@toronto.ca) | https://blappos.com/verification/#trace-a-historic-address | A short worked case that directs readers to the library and Archives collections and explains why a directory match does not identify the sender of an old envelope. |
+
+Qualified opportunity only; no outreach sent.
