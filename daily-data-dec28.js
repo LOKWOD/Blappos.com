@@ -46,8 +46,8 @@ const dec28StagedStories = [
     "isoDate": "2026-12-28",
     "date": "Dec 28, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37077748",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec28-kirinda-elephant",
