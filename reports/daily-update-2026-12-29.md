@@ -19,10 +19,13 @@ Both reports from LOKWOD/site-analytics generated December 23, 2026. The sixpenc
 
 ## Affiliate, authority and delivery
 
-- Amazon: nine candidates, all non-books, three per held story, exact direct links, one blappos-20 tag per link. Amazon exact-offer verification was unavailable; this is not an out-of-stock finding. No product-level Associates report was available; the supplied Nov 11–Dec 10 summary informs the mix, not any claim about tag health or likely sales.
+- Amazon: nine candidates, all non-books, three per held story, exact direct links, one blappos-20 tag per link. Amazon exact-offer verification was unavailable (the direct Vault X ASIN B071V91LGC page was not accessible for an offer/image check; the previously rejected client was not retried); this is not an out-of-stock finding. No product-level Associates report was available; the supplied Nov 11–Dec 10 summary informs the mix, not any claim about tag health or likely sales.
 - Authority: [product-stunt evidence checklist](https://blappos.com/verification/#product-stunt-evidence), linked from Editorial Standards and connected with the Verification Desk test-endpoint guide. One qualified Guinness Press Centre opportunity logged; no outreach sent.
 - New stories are withheld from the unchanged automatic homepage product rotation, public article routes, sitemap, and Buffer eligibility. No new story social content was submitted for this batch.
 
 ## Workflow and live verification
 
-Pending.
+- [Printify workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52757577098) succeeded and linked three physical magnets. Each exact listing showed its matching story title, a loaded product mockup, a $9.99 price and an enabled Add to cart button: [Drop Call](https://blappos.printify.me/product/37159226), [Rare in White](https://blappos.printify.me/product/37159232), and [Molar Exchange](https://blappos.printify.me/product/37159235). No purchase was made.
+- [Search build](https://github.com/LOKWOD/Blappos.com/actions/runs/52757577131) and [GitHub Pages](https://github.com/LOKWOD/Blappos.com/actions/runs/52757785533) succeeded. The [guide](https://blappos.com/verification/#product-stunt-evidence) was verified live. The homepage does not load the staged script or show any December 29 cards. As no story went live, their individual modal and image/CTA click-throughs were not exercised on the public site.
+- Live homepage rotation observed: [Lineco Book Repair Kit](https://www.amazon.com/dp/B071G3T93X?tag=blappos-20), [Carson MicroBrite Plus 60x–120x LED Pocket Microscope](https://www.amazon.com/dp/B00LAX52IQ?tag=blappos-20), and [Garmin Varia RTL515 Rearview Radar Tail Light](https://www.amazon.com/dp/B086TVFX1D?tag=blappos-20). These are existing products, not new approvals.
+- [Buffer workflow](https://github.com/LOKWOD/Blappos.com/actions/runs/52757667789): Instagram and X queued nothing. Facebook: “Channel unavailable: facebook Blappos is disconnected in Buffer.” No December 29 posts were scheduled or sent; there are no live post URLs or final platform captions to verify.
