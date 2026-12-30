@@ -46,8 +46,8 @@ const dec29StagedStories = [
     "isoDate": "2026-12-29",
     "date": "Dec 29, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37159226",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec29-wolong-white-panda",
