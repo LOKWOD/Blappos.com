@@ -1013,3 +1013,11 @@ Qualified opportunity only; no outreach sent.
 | City of Toronto Archives — Research Hall reference team | https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-in-the-archives/city-directories/ (listed contact: archives@toronto.ca) | https://blappos.com/verification/#trace-a-historic-address | A short worked case that directs readers to the library and Archives collections and explains why a directory match does not identify the sender of an old envelope. |
 
 Qualified opportunity only; no outreach sent.
+
+## 2026-12-30 — Product-stunt evidence
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| Guinness World Records Press Centre | https://www.guinnessworldrecords.com/contact/press-enquiry | https://blappos.com/verification/#product-stunt-evidence | A reporter-facing checklist that links to Guinness's original account and helps distinguish a verified record endpoint from a general durability claim. Suitable as a reference for record-reporting queries; no request for an endorsement. |
+
+Qualified opportunity only; no outreach sent.
