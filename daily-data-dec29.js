@@ -142,8 +142,8 @@ const dec29StagedStories = [
     "isoDate": "2026-12-29",
     "date": "Dec 29, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37159235",
+    "magnetPrice": "$9.99"
   }
 ];
 if (dec29ReleaseApproved && dec29StagedStories.every(story => story.magnetUrl && story.magnetPrice)) window.dailyStories.unshift(...dec29StagedStories);
