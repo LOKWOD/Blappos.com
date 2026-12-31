@@ -1021,3 +1021,11 @@ Qualified opportunity only; no outreach sent.
 | Guinness World Records Press Centre | https://www.guinnessworldrecords.com/contact/press-enquiry | https://blappos.com/verification/#product-stunt-evidence | A reporter-facing checklist that links to Guinness's original account and helps distinguish a verified record endpoint from a general durability claim. Suitable as a reference for record-reporting queries; no request for an endorsement. |
 
 Qualified opportunity only; no outreach sent.
+
+## 2026-12-31 — Museum collector credit
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| University Museum of Zoology, Cambridge — collections and research team | https://www.museum.zoo.cam.ac.uk/about-us/contact-us | https://blappos.com/verification/#museum-collector-credit | A short reader worksheet for distinguishing credit, collection and transfer; it links back to Cambridge’s corrections and the published study. Potential education resource, not an appeal for endorsement. |
+
+Qualified opportunity only; no outreach sent.
