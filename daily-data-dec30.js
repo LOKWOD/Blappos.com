@@ -44,8 +44,8 @@ const dec30StagedStories = [
     "isoDate": "2026-12-30",
     "date": "Dec 30, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37239810",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec30-rome-grottoes",
