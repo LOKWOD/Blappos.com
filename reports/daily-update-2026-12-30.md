@@ -23,4 +23,7 @@ Eleven non-book picks and one directly relevant travel guide; in the Rome slate 
 
 ## Workflow and live verification
 
-Pending.
+- [Printify](https://github.com/LOKWOD/Blappos.com/actions/runs/52977956639) succeeded. Verified each exact product page’s matching story title, loaded product image, enabled Add to cart, and $9.99 price: [Field Credit](https://blappos.printify.me/product/37239798), [Grocery Jackpot](https://blappos.printify.me/product/37239810), [Rome Downstairs](https://blappos.printify.me/product/37239820), [Fine Print](https://blappos.printify.me/product/37239826). No purchase made.
+- [Search build](https://github.com/LOKWOD/Blappos.com/actions/runs/52977956583) and [GitHub Pages deployment](https://github.com/LOKWOD/Blappos.com/actions/runs/52978134940) succeeded. Verified the catalogue-credit guide and both incoming links on the live site, and confirmed that the homepage neither loads the staged edition nor shows its cards. No December 30 story modal or art-to-CTA navigation is publicly available to test.
+- Existing homepage rotation observed: [BESTEK 300W Car Power Inverter](https://www.amazon.com/dp/B004MDXS0U?tag=blappos-20), [CERAKOTE Ceramic Headlight Restoration Kit](https://www.amazon.com/dp/B084RQKLV8?tag=blappos-20), and [Vortex Diamondback HD 10×42 Binoculars](https://www.amazon.com/dp/B07V3LDFCR?tag=blappos-20).
+- [Buffer](https://github.com/LOKWOD/Blappos.com/actions/runs/52978032247): Instagram and X queued nothing for this edition; Facebook returned “Channel unavailable: facebook Blappos is disconnected in Buffer.” No edition posts sent or scheduled. There are no final platform captions or live post URLs to verify.
