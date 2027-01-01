@@ -1029,3 +1029,11 @@ Qualified opportunity only; no outreach sent.
 | University Museum of Zoology, Cambridge — collections and research team | https://www.museum.zoo.cam.ac.uk/about-us/contact-us | https://blappos.com/verification/#museum-collector-credit | A short reader worksheet for distinguishing credit, collection and transfer; it links back to Cambridge’s corrections and the published study. Potential education resource, not an appeal for endorsement. |
 
 Qualified opportunity only; no outreach sent.
+
+## 2027-01-01 — Tide-gauge verification
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| NOAA National Ocean Service CO-OPS, media and education | https://www.co-ops.nos.noaa.gov/contact.html | https://blappos.com/verification/#read-a-coastal-tide-gauge | Reader-facing station/time/datum checklist that points to NOAA’s Boston record and helps reporters distinguish excess water at a gauge from a site-specific flood-depth claim. |
+
+Qualified opportunity only; no outreach sent.
