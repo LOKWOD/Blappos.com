@@ -67,8 +67,8 @@ const dec31StagedStories = [
     "isoDate": "2026-12-31",
     "date": "Dec 31, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37301956",
+    "magnetPrice": "$9.99"
   }
 ];
 if (dec31Approved && dec31StagedStories.every(story => story.magnetUrl && story.magnetPrice && story.amazonLinks.length === 3 && story.amazonLinks.every(card => card.image && /^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=blappos-20$/.test(card.url)))) window.dailyStories.unshift(...dec31StagedStories);
