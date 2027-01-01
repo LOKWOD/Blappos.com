@@ -21,8 +21,8 @@ const dec31StagedStories = [
     "isoDate": "2026-12-31",
     "date": "Dec 31, 2026",
     "month": "December 2026",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37301945",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "dec31-somerset-wildcats",
