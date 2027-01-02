@@ -293,11 +293,12 @@ function amazonMarkup(story) {
 // Keep permanent pages on the same hard purchase gate as the homepage: an
 // ungated staging object must never become an indexable story URL.
 const dailyStoryFiles = fs.readdirSync(root)
-  .filter(file => /^daily-data(?:-dec\d+)?\.js$/.test(file))
+  .filter(file => /^daily-data(?:-(?:dec\d{1,2}|\d{4}-\d{2}-\d{2}))?\.js$/.test(file))
   .sort((a, b) => {
     if (a === 'daily-data.js') return -1;
     if (b === 'daily-data.js') return 1;
-    return Number(a.match(/dec(\d+)/)?.[1] || 0) - Number(b.match(/dec(\d+)/)?.[1] || 0);
+    const dateKey = file => file.replace(/^daily-data-/, '').replace(/\.js$/, '').replace(/^dec(\d+)$/, (_, day) => '2026-12-' + day.padStart(2, '0'));
+    return dateKey(a).localeCompare(dateKey(b));
   });
 
 const stories = [...loadStories('archive-data.js', 'archiveStories'), ...loadStoryFiles(dailyStoryFiles, 'dailyStories')]

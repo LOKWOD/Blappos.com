@@ -19,15 +19,28 @@ ALIASES = {
     # Sep. 11 reused the already-rendered tall-horse art for its Printify product.
     "sep11-tallest-horse": "sep10-tallest-horse",
 }
-# Discover daily editions automatically so each new dated file enters the Printify queue.
-# Newest editions run first; evergreen and archive inventories follow.
-DATA_FILES = tuple(
+# Accept ISO edition filenames going forward, with migration-free support
+# for December 2026. Pick the latest edition by calendar date, not day number.
+ISO_DAILY_FILE = re.compile(r"daily-data-(\d{4}-\d{2}-\d{2})\.js")
+LEGACY_DAILY_FILE = re.compile(r"daily-data-dec(\d{1,2})\.js")
+
+
+def edition_key(path):
+    iso = ISO_DAILY_FILE.fullmatch(path.name)
+    if iso:
+        return iso.group(1)
+    legacy = LEGACY_DAILY_FILE.fullmatch(path.name)
+    return f"2026-12-{int(legacy.group(1)):02d}" if legacy else ""
+
+
+DATED_DATA_FILES = tuple(
     sorted(
-        Path(".").glob("daily-data-dec*.js"),
-        key=lambda path: int(re.search(r"dec(\d+)", path.name).group(1)),
+        (path for path in Path(".").glob("daily-data-*.js") if edition_key(path)),
+        key=edition_key,
         reverse=True,
     )
-) + (Path("daily-data.js"), Path("archive-data.js"))
+)
+DATA_FILES = DATED_DATA_FILES + (Path("daily-data.js"), Path("archive-data.js"))
 RASTER_SUFFIXES = {".webp", ".jpg", ".jpeg", ".png"}
 ID_PATTERN = re.compile(r'(?:^|[,{]\s*)(?:"id"|\'id\'|id)\s*:\s*(["\'])(.*?)\1', re.MULTILINE)
 
@@ -199,7 +212,7 @@ def main():
     products = state.setdefault("products", {})
     all_stories = stories()
     if args.newest_daily_only:
-        newest_daily = next((path for path in DATA_FILES if re.fullmatch(r"daily-data-dec\d+\.js", path.name)), None)
+        newest_daily = next(iter(DATED_DATA_FILES), None)
         if newest_daily is None:
             raise RuntimeError("No dated daily edition was found")
         all_stories = [story for story in all_stories if story["file"] == newest_daily]

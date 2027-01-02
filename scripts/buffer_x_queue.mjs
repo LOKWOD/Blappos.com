@@ -41,11 +41,12 @@ function loadStories() {
   const context = { window: {} };
   vm.createContext(context);
   const dailyFiles = fs.readdirSync('.')
-    .filter(file => /^daily-data(?:-dec\d+)?\.js$/.test(file))
+    .filter(file => /^daily-data(?:-(?:dec\d{1,2}|\d{4}-\d{2}-\d{2}))?\.js$/.test(file))
     .sort((a, b) => {
       if (a === 'daily-data.js') return -1;
       if (b === 'daily-data.js') return 1;
-      return Number(a.match(/dec(\d+)/)?.[1] || 0) - Number(b.match(/dec(\d+)/)?.[1] || 0);
+      const dateKey = file => file.replace(/^daily-data-/, '').replace(/\.js$/, '').replace(/^dec(\d+)$/, (_, day) => '2026-12-' + day.padStart(2, '0'));
+    return dateKey(a).localeCompare(dateKey(b));
     });
   for (const file of dailyFiles) {
     const source = fs.readFileSync(file, 'utf8');

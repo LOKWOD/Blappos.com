@@ -1037,3 +1037,11 @@ Qualified opportunity only; no outreach sent.
 | NOAA National Ocean Service CO-OPS, media and education | https://www.co-ops.nos.noaa.gov/contact.html | https://blappos.com/verification/#read-a-coastal-tide-gauge | Reader-facing station/time/datum checklist that points to NOAA’s Boston record and helps reporters distinguish excess water at a gauge from a site-specific flood-depth claim. |
 
 Qualified opportunity only; no outreach sent.
+
+## 2027-01-02 — Film-edition verification
+
+| Target | Official contact route | Asset | Honest pitch angle |
+|---|---|---|---|
+| Duke Law Center for the Study of the Public Domain | https://cspd.law.duke.edu/contact/ | https://blappos.com/verification/#verify-a-public-domain-film | A reader worksheet for distinguishing the original 1931 print from later soundtrack or edition additions. It directs readers to Duke’s title notes and the Copyright Office. No ask for endorsement. |
+
+Qualified opportunity only; no outreach sent.
