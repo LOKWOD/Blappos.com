@@ -44,8 +44,8 @@ const jan1EditionStaged = [
     "isoDate": "2027-01-01",
     "date": "Jan 1, 2027",
     "month": "January 2027",
-    "magnetUrl": "",
-    "magnetPrice": ""
+    "magnetUrl": "https://blappos.printify.me/product/37384134",
+    "magnetPrice": "$9.99"
   },
   {
     "id": "jan1-coney-island-plunge",
